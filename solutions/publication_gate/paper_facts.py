@@ -251,7 +251,7 @@ def existence():
     image = max(abs(float(x)) for x in re.findall(r"-?\d\.\d+e-\d+", re.search(r"K-c \{(.*)\}", capd)[1]))
     least = min([2 * math.sqrt(min(map(float, re.search(r"min S (.*)", capd)[1].split())))] + [float(x) for x in arb["min_distance_lower"]])
     down, up = (lambda x, k: math.floor(x * 10**k) / 10**k), (lambda x, k: math.ceil(x * 10**k) / 10**k)
-    return {"ProvenTstar": f"{float(period):.4f}", "ProvenPeriod": period, "ProvenDistance": f"{down(least, 4):.4f}", "ProvenDistanceR": sci(down(least / 6, 5), 3),
+    return {"ProvenTstar": f"{float(period):.4f}", "ProvenPeriod": period, "ProvenDistance": f"{down(least, 5):.5f}", "ProvenDistanceR": sci(down(least / 6, 5), 3),
             "ProvenImage": sci(up(image * 1e27, 1) * 1e-27), **{f"ProvenStart{a}": x[:21] for a, x in zip("XYZ", point["x0"])}}
 
 
