@@ -1,0 +1,632 @@
+{
+ "date": "2026-12-30",
+ "judge": "verifier/verify_hp.py, unchanged, DMIN_TOL 1e-4",
+ "count": 6,
+ "in_main_catalogue": false,
+ "note": "Points of mass families, not independent orbits; never add them to the 68.",
+ "routes": {
+  "standard": "polish_dd.exe (brake error < 1e-26), then verify_hp.py",
+  "direct": "polish_dd.exe stops above its own limit 1e-26 (round-off floor of a close encounter); the double-double branch point was given to verify_hp.py as it is. The judge and its limits are the same."
+ },
+ "orbits": [
+  {
+   "name": "T49_dir1_m1.1",
+   "collection": "d2_mass_bifurcation",
+   "file": "solutions/d2_mass_bifurcation/verified/orbits/T49_dir1_m1.1.json",
+   "sha256": "af0431a59fb0c8e2a7b3ed490eea9ef241330aa909320f9922fc48cd0d39cec8",
+   "masses": [
+    1,
+    1,
+    1.1,
+    1.1
+   ],
+   "masses_hp": [
+    "1.0000000000000000000000000000000",
+    "1.0000000000000000000000000000000",
+    "1.1000000000000000000000000000000",
+    "1.1000000000000000000000000000000"
+   ],
+   "equal_masses": false,
+   "judge": "VALID_3D_BRAKE_HP",
+   "T": 7.020678744621222,
+   "T_star": 55.88180643651657,
+   "T_inv": 4.125193568675668,
+   "d_min_norm": 0.0006585230308989008,
+   "planar_ratio": 0.42673587288240356,
+   "spatial_group": "C2",
+   "half_shift_symmetry": true,
+   "space_time_group": "D2",
+   "half_shift_orders": [
+    2,
+    2
+   ],
+   "stable_pairs": 3,
+   "krein_quartets": 1,
+   "multiplicity_2": 0,
+   "max_mod": 193.21268664796224,
+   "pairs": [
+    {
+     "type": "complex",
+     "modulus": 193.21268664796224,
+     "angle_deg": 76.25822746271017
+    },
+    {
+     "type": "complex",
+     "modulus": 193.21268664796224,
+     "angle_deg": -76.25822746271017
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 74.96757903421494
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 63.95204498020813
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 32.78997925486102
+    }
+   ],
+   "bifurcation": {
+    "parent": "d2_m1_T49.56357649_d0.00012",
+    "direction": 1,
+    "m": 1.1
+   },
+   "route": "standard",
+   "polisher_brake_err": 7.701349929299342e-27,
+   "judge_report": {
+    "closure_pos_err_hp": 1.6940278828771416e-25,
+    "closure_vel_err_hp": 2.9313582885300093e-25,
+    "brake_err_hp": 3.3781004218534173e-26,
+    "energy_rel_drift_hp": 1.512700909625069e-30,
+    "com_err_hp": 1.0859089784473542e-32
+   },
+   "gbs24": {
+    "confirmed": true,
+    "rel_diff": 0,
+    "symp_err": 8.289139885051224e-27,
+    "symp_err_M10": 1.924876451529703e-26,
+    "delta": 1e-15,
+    "stable_pairs": 3,
+    "elliptic_angles_deg": [
+     32.78997925486102,
+     63.95204498020813,
+     74.96757903421495
+    ]
+   },
+   "dd_symp_err_M10": 2.7935363422453463e-24
+  },
+  {
+   "name": "T49_dir2_m1.005",
+   "collection": "d2_mass_bifurcation",
+   "file": "solutions/d2_mass_bifurcation/verified/orbits/T49_dir2_m1.005.json",
+   "sha256": "531c82c8baaeb8f05146ce605a7bac412a9dec41be33f2beeb17ba76398aba25",
+   "masses": [
+    1,
+    1,
+    1.005,
+    1.005
+   ],
+   "masses_hp": [
+    "1.0000000000000000000000000000000",
+    "1.0000000000000000000000000000000",
+    "1.0050000000000000000000000000000",
+    "1.0050000000000000000000000000000"
+   ],
+   "equal_masses": false,
+   "judge": "VALID_3D_BRAKE_HP",
+   "T": 7.704282360888808,
+   "T_star": 49.873829357842126,
+   "T_inv": 4.130298275706928,
+   "d_min_norm": 0.0001223220448077288,
+   "planar_ratio": 0.4346036307673134,
+   "spatial_group": "C2",
+   "half_shift_symmetry": false,
+   "space_time_group": null,
+   "half_shift_orders": [],
+   "stable_pairs": 3,
+   "krein_quartets": 1,
+   "multiplicity_2": 0,
+   "max_mod": 192.93012378483846,
+   "pairs": [
+    {
+     "type": "complex",
+     "modulus": 192.93012378483846,
+     "angle_deg": -72.29365108141798
+    },
+    {
+     "type": "complex",
+     "modulus": 192.93012378483846,
+     "angle_deg": 72.29365108141798
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 61.2235738586539
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 78.2025900598951
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 61.532167290728815
+    }
+   ],
+   "bifurcation": {
+    "parent": "d2_m1_T49.56357649_d0.00012",
+    "direction": 2,
+    "m": 1.005
+   },
+   "route": "standard",
+   "polisher_brake_err": 3.765579621292421e-27,
+   "judge_report": {
+    "closure_pos_err_hp": 5.772890802213244e-25,
+    "closure_vel_err_hp": 1.1481291700030775e-24,
+    "brake_err_hp": 6.963085096689281e-26,
+    "energy_rel_drift_hp": 2.8063504264125594e-30,
+    "com_err_hp": 1.1263216932588675e-32
+   },
+   "gbs24": {
+    "confirmed": true,
+    "rel_diff": 0,
+    "symp_err": 1.248562401087742e-26,
+    "symp_err_M10": 2.53238480586606e-26,
+    "delta": 1e-15,
+    "stable_pairs": 3,
+    "elliptic_angles_deg": [
+     61.22357385865391,
+     61.53216729072882,
+     78.2025900598951
+    ]
+   },
+   "dd_symp_err_M10": 6.878714472396048e-23
+  },
+  {
+   "name": "T43_dir2_m1.15",
+   "collection": "d2_mass_bifurcation",
+   "file": "solutions/d2_mass_bifurcation/verified/orbits/T43_dir2_m1.15.json",
+   "sha256": "a7aaef0dc3b274ca53034105cc1d35f5ce1c5eae0191f8d958002c462ce8754c",
+   "masses": [
+    1,
+    1,
+    1.15,
+    1.15
+   ],
+   "masses_hp": [
+    "1.0000000000000000000000000000000",
+    "1.0000000000000000000000000000000",
+    "1.1500000000000000000000000000000",
+    "1.1500000000000000000000000000000"
+   ],
+   "equal_masses": false,
+   "judge": "VALID_3D_BRAKE_HP",
+   "T": 10.611715339296756,
+   "T_star": 51.79704880814373,
+   "T_inv": 3.608343083761331,
+   "d_min_norm": 0.00013083392839056328,
+   "planar_ratio": 0.8446040252971105,
+   "spatial_group": "C2",
+   "half_shift_symmetry": false,
+   "space_time_group": null,
+   "half_shift_orders": [],
+   "stable_pairs": 1,
+   "krein_quartets": 1,
+   "multiplicity_2": 0,
+   "max_mod": 96.29350946358988,
+   "pairs": [
+    {
+     "type": "complex",
+     "modulus": 96.29350946358988,
+     "angle_deg": -72.42030200482793
+    },
+    {
+     "type": "complex",
+     "modulus": 96.29350946358988,
+     "angle_deg": 72.42030200482793
+    },
+    {
+     "type": "real",
+     "modulus": 23.31489781039101,
+     "angle_deg": 4.4247194415991565e-52
+    },
+    {
+     "type": "real",
+     "modulus": 3.212894497120437,
+     "angle_deg": 180.0
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 167.85380580815828
+    }
+   ],
+   "bifurcation": {
+    "parent": "d2_m1_T43.32138176_d0.00023",
+    "direction": 2,
+    "m": 1.15
+   },
+   "route": "standard",
+   "polisher_brake_err": 6.86443727596976e-27,
+   "judge_report": {
+    "closure_pos_err_hp": 5.01478677441937e-26,
+    "closure_vel_err_hp": 6.680093544689316e-26,
+    "brake_err_hp": 2.2462606829906582e-26,
+    "energy_rel_drift_hp": 2.6987968689064772e-30,
+    "com_err_hp": 1.5271299230748914e-32
+   },
+   "gbs24": {
+    "confirmed": true,
+    "rel_diff": 0,
+    "symp_err": 5.656983740471692e-28,
+    "symp_err_M10": 7.57628799120422e-27,
+    "delta": 1e-15,
+    "stable_pairs": 1,
+    "elliptic_angles_deg": [
+     167.8538058081583
+    ]
+   },
+   "dd_symp_err_M10": 8.890033727657016e-24
+  },
+  {
+   "name": "T43_dir1_m1.335",
+   "collection": "d2_mass_bifurcation",
+   "file": "solutions/d2_mass_bifurcation/verified/orbits/T43_dir1_m1.335.json",
+   "sha256": "b9b78dd546ac9d14aaf582dfe73f9ffb269453d43595b48b1fff01d15ef37666",
+   "masses": [
+    1,
+    1,
+    1.335,
+    1.335
+   ],
+   "masses_hp": [
+    "1.0000000000000000000000000000000",
+    "1.0000000000000000000000000000000",
+    "1.3350000000000000000000000000000",
+    "1.3350000000000000000000000000000"
+   ],
+   "equal_masses": false,
+   "judge": "VALID_3D_BRAKE_HP",
+   "T": 6.209181620085838,
+   "T_star": 62.97517689184727,
+   "T_inv": 3.5878637292814934,
+   "d_min_norm": 0.0013881353189936368,
+   "planar_ratio": 0.6628560158040642,
+   "spatial_group": "C2",
+   "half_shift_symmetry": true,
+   "space_time_group": "C2v",
+   "half_shift_orders": [
+    2,
+    2
+   ],
+   "stable_pairs": 1,
+   "krein_quartets": 1,
+   "multiplicity_2": 0,
+   "max_mod": 91.22431032151064,
+   "pairs": [
+    {
+     "type": "complex",
+     "modulus": 91.22431032151064,
+     "angle_deg": -82.19221235742202
+    },
+    {
+     "type": "complex",
+     "modulus": 91.22431032151064,
+     "angle_deg": 82.19221235742202
+    },
+    {
+     "type": "real",
+     "modulus": 5.60482114621245,
+     "angle_deg": -2.0844825424719845e-49
+    },
+    {
+     "type": "real",
+     "modulus": 4.568959741888353,
+     "angle_deg": -8.732181799130533e-49
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 6.952078624560591
+    }
+   ],
+   "bifurcation": {
+    "parent": "d2_m1_T43.32138176_d0.00023",
+    "direction": 1,
+    "m": 1.335
+   },
+   "route": "standard",
+   "polisher_brake_err": 2.009160076047904e-27,
+   "judge_report": {
+    "closure_pos_err_hp": 7.710462266081525e-27,
+    "closure_vel_err_hp": 1.635501659901817e-26,
+    "brake_err_hp": 3.721939490691644e-27,
+    "energy_rel_drift_hp": 8.036598890409119e-31,
+    "com_err_hp": 4.828665682153205e-33
+   },
+   "gbs24": {
+    "confirmed": true,
+    "rel_diff": 0,
+    "symp_err": 2.5873282754447394e-28,
+    "symp_err_M10": 1.142866308482745e-27,
+    "delta": 1e-15,
+    "stable_pairs": 1,
+    "elliptic_angles_deg": [
+     6.952078624560592
+    ]
+   },
+   "dd_symp_err_M10": 2.4922497679289917e-25
+  },
+  {
+   "name": "T49_dir1_m1.01",
+   "collection": "d2_mass_bifurcation",
+   "file": "solutions/d2_mass_bifurcation/points/T49_dir1_up_direct.json",
+   "sha256": "474766339f80c0c663bb515c0a6df8293fbdb4742a2bb7b19fff082a739439e5",
+   "masses": [
+    1,
+    1,
+    1.01,
+    1.01
+   ],
+   "masses_hp": [
+    "1.0000000000000000000000000000000",
+    "1.0000000000000000000000000000000",
+    "1.0100000000000000088817841970013",
+    "1.0100000000000000088817841970013"
+   ],
+   "equal_masses": false,
+   "judge": "VALID_3D_BRAKE_HP",
+   "T": 6.840157315012263,
+   "T_star": 50.184355308003596,
+   "T_inv": 4.1302423183013675,
+   "d_min_norm": 0.00012912710376786454,
+   "planar_ratio": 0.4339127547421087,
+   "spatial_group": "C2",
+   "half_shift_symmetry": true,
+   "space_time_group": "D2",
+   "half_shift_orders": [
+    2,
+    2
+   ],
+   "stable_pairs": 3,
+   "krein_quartets": 1,
+   "multiplicity_2": 0,
+   "max_mod": 192.93323384071746,
+   "pairs": [
+    {
+     "type": "complex",
+     "modulus": 192.93323384071746,
+     "angle_deg": 72.33731033627707
+    },
+    {
+     "type": "complex",
+     "modulus": 192.93323384071746,
+     "angle_deg": -72.33731033627707
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 62.23502619790603
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 78.35819245437719
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 59.805143697118766
+    }
+   ],
+   "bifurcation": {
+    "parent": "d2_m1_T49.56357649_d0.00012",
+    "direction": 1,
+    "m": 1.01
+   },
+   "route": "direct",
+   "polisher_brake_err": 1.8770190084415796e-25,
+   "judge_report": {
+    "closure_pos_err_hp": 1.972937453225122e-24,
+    "closure_vel_err_hp": 3.816862032988847e-24,
+    "brake_err_hp": 4.3183711433331645e-25,
+    "energy_rel_drift_hp": 3.132733251679936e-30,
+    "com_err_hp": 8.357400686639949e-33
+   },
+   "gbs24": {
+    "confirmed": true,
+    "rel_diff": 0,
+    "symp_err": 1.0517908869859623e-26,
+    "symp_err_M10": 1.9248073615854248e-25,
+    "delta": 1e-15,
+    "stable_pairs": 3,
+    "elliptic_angles_deg": [
+     59.80514369711877,
+     62.23502619790603,
+     78.35819245437719
+    ]
+   },
+   "dd_symp_err_M10": 1.2241977069262166e-22
+  },
+  {
+   "name": "T49_dir2_m1.01",
+   "collection": "d2_mass_bifurcation",
+   "file": "solutions/d2_mass_bifurcation/points/T49_dir2_up_direct.json",
+   "sha256": "7d987229c4c185de90ca4c0b603a6f058f5d53839be17393bab88cf835ab6b91",
+   "masses": [
+    1,
+    1,
+    1.01,
+    1.01
+   ],
+   "masses_hp": [
+    "1.0000000000000000000000000000000",
+    "1.0000000000000000000000000000000",
+    "1.0100000000000000088817841970013",
+    "1.0100000000000000088817841970013"
+   ],
+   "equal_masses": false,
+   "judge": "VALID_3D_BRAKE_HP",
+   "T": 7.687600609813266,
+   "T_star": 50.185043736002314,
+   "T_inv": 4.130298976884225,
+   "d_min_norm": 0.00012141326378307417,
+   "planar_ratio": 0.4346313975191567,
+   "spatial_group": "C2",
+   "half_shift_symmetry": false,
+   "space_time_group": null,
+   "half_shift_orders": [],
+   "stable_pairs": 3,
+   "krein_quartets": 1,
+   "multiplicity_2": 0,
+   "max_mod": 192.93001469898542,
+   "pairs": [
+    {
+     "type": "complex",
+     "modulus": 192.93001469898542,
+     "angle_deg": 72.2951309241706
+    },
+    {
+     "type": "complex",
+     "modulus": 192.93001469898542,
+     "angle_deg": -72.2951309241706
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 77.56998721517458
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 62.757751140017
+    },
+    {
+     "type": "elliptic",
+     "modulus": 1.0,
+     "angle_deg": 61.39564943529556
+    }
+   ],
+   "bifurcation": {
+    "parent": "d2_m1_T49.56357649_d0.00012",
+    "direction": 2,
+    "m": 1.01
+   },
+   "route": "direct",
+   "polisher_brake_err": 8.976195721228699e-26,
+   "judge_report": {
+    "closure_pos_err_hp": 8.125090679139627e-25,
+    "closure_vel_err_hp": 1.5747360173898082e-24,
+    "brake_err_hp": 1.017534269298193e-25,
+    "energy_rel_drift_hp": 2.8088451162814307e-30,
+    "com_err_hp": 1.5419283285841622e-32
+   },
+   "gbs24": {
+    "confirmed": true,
+    "rel_diff": 0,
+    "symp_err": 1.2482753954088365e-26,
+    "symp_err_M10": 4.3298889674496954e-26,
+    "delta": 1e-15,
+    "stable_pairs": 3,
+    "elliptic_angles_deg": [
+     61.39564943529557,
+     62.757751140017,
+     77.56998721517458
+    ]
+   },
+   "dd_symp_err_M10": 1.5679140716263675e-22
+  }
+ ],
+ "critical_masses": [
+  {
+   "name": "T49_dir1_plus1_odd",
+   "m": 1.1270773899219177,
+   "kind": "+1",
+   "block": "odd",
+   "uncertainty": 4.440892098500626e-16
+  },
+  {
+   "name": "T49_dir1_plus1_odd_down",
+   "m": 0.8872505197438714,
+   "kind": "+1",
+   "block": "odd",
+   "uncertainty": 3.771427614651657e-13
+  },
+  {
+   "name": "T49_dir1_plus1_even",
+   "m": 1.4227176591599902,
+   "kind": "+1",
+   "block": "even",
+   "uncertainty": 1.5765166949677223e-14
+  },
+  {
+   "name": "T49_dir1_quartet_to_real",
+   "m": 2.452872414723858,
+   "kind": "disc",
+   "block": "even",
+   "uncertainty": 1.949551631241775e-12
+  },
+  {
+   "name": "T49_dir2_krein",
+   "m": 1.0199245959809748,
+   "kind": "disc",
+   "block": "odd",
+   "uncertainty": 1.8740564655672642e-12
+  },
+  {
+   "name": "T49_dir2_krein_down",
+   "m": 0.9804646382070238,
+   "kind": "disc",
+   "block": "odd",
+   "uncertainty": 7.821410186181765e-12
+  },
+  {
+   "name": "T43_dir1_quartet_to_real",
+   "m": 1.30158321518521,
+   "kind": "disc",
+   "block": "odd",
+   "uncertainty": 3.814726312612038e-12
+  },
+  {
+   "name": "T43_dir1_plus1_in",
+   "m": 1.3228677511138238,
+   "kind": "+1",
+   "block": "odd",
+   "uncertainty": 2.7505264732496926e-10
+  },
+  {
+   "name": "T43_dir1_plus1_out",
+   "m": 1.3447929082109253,
+   "kind": "+1",
+   "block": "odd",
+   "uncertainty": 1.900701818158268e-13
+  },
+  {
+   "name": "T43_dir2_minus1",
+   "m": 1.1318978751856381,
+   "kind": "-1",
+   "block": "even",
+   "uncertainty": 8.30076896107812e-10
+  },
+  {
+   "name": "T43_dir1_min_max_mod",
+   "m": 1.3657392538200537,
+   "kind": "minimum of max_mod",
+   "block": null,
+   "uncertainty": null
+  },
+  {
+   "name": "T43_dir1_fold",
+   "m": 1.5086001272511211,
+   "kind": "fold",
+   "block": null,
+   "uncertainty": 2.0163339886636322e-09
+  }
+ ]
+}

@@ -1,0 +1,3354 @@
+{
+  "date": "2026-12-30",
+  "judge": "verifier/verify_hp.py, unchanged, DMIN_TOL 1e-4",
+  "same_orbit": "Procrustes shape distance < 1e-5 at any pair of brake points",
+  "count": 68,
+  "composition": {
+    "certified": 55,
+    "d2_scan_1024": 13
+  },
+  "count_note": "The 627 of the SHA-256 baseline are files, not orbits. The certified catalogue had 55 orbits.",
+  "orbits": [
+    {
+      "name": "c2_m1_001",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_001.json",
+      "sha256": "05f6bcb0bde1de3b7900f6dabe2efa14f5439385935974548b25b87ba147a96a",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.5487576040380766,
+      "T_star": 32.984726870577333,
+      "T_inv": 2.7487272392147779,
+      "d_min_norm": 0.0077701817132578904,
+      "planar_ratio": 0.82471267531004999,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D2",
+      "half_shift_orders": [2, 2],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 14250046.414054835,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 14250046.414054835,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 249937.27266969485,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 81627.013317444493,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 14631.501850869518,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 128.18202950483524,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_002",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_002.json",
+      "sha256": "85213aab5e70203f02e9dea26328e784cb1f9f3c2efb91d2093a491d28a9d3d3",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.3469573962688539,
+      "T_star": 35.600246507486808,
+      "T_inv": 2.966687208957234,
+      "d_min_norm": 0.022654767449286059,
+      "planar_ratio": 0.42646243733716044,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 523057.80986098968,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 523057.80986098968,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 218058.27612567504,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 194.62501260491749,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 71.361198996565776,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 14.617952447175329,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_003",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_003.json",
+      "sha256": "feddcfb1556b834b828c968ad456267065621df800e20c61f042ce9e63ed9867",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.7032239604836485,
+      "T_star": 36.205891023332256,
+      "T_inv": 3.0171575852776882,
+      "d_min_norm": 0.0048392175312228025,
+      "planar_ratio": 0.70197978965040664,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 4295.4369059761584,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 4295.4369059761584,
+          "angle_deg": -1.6893090064446215e-53
+        },
+        {
+          "type": "real",
+          "modulus": 901.34782484523714,
+          "angle_deg": -9.0382755237992169e-53
+        },
+        {
+          "type": "real",
+          "modulus": 559.85010900874772,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 91.065517510402927,
+          "angle_deg": 2.1009717252517642e-52
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 36.761798599029383
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_004",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_004.json",
+      "sha256": "3d22e5e1bdc4b12c31ff97099ffbf6dd1a1e45472e38f394c8bcbb949f87348c",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.1828448124406972,
+      "T_star": 39.911614443364527,
+      "T_inv": 3.3259678702803774,
+      "d_min_norm": 0.010997859558293147,
+      "planar_ratio": 0.98846220101745319,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "S4",
+      "half_shift_orders": [4, 4],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 1,
+      "max_mod": 380.89952336320101,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 380.89952336320101,
+          "angle_deg": 1.6367373937681923e-51
+        },
+        {
+          "type": "real",
+          "modulus": 70.674953545758456,
+          "angle_deg": 1.8943201972509688e-53
+        },
+        {
+          "type": "real",
+          "modulus": 49.670372264099043,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 49.670372264099043,
+          "angle_deg": -180
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 128.78446130931786
+        }
+      ],
+      "g_squared_in_H": true
+    },
+    {
+      "name": "c2_m1_005",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_005.json",
+      "sha256": "edf104705820faba0e02cf5743d10fa25088c335a97ec236130c6a434252db24",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.5487021070603939,
+      "T_star": 40.566599056115507,
+      "T_inv": 3.3805499213429586,
+      "d_min_norm": 0.01403898529311946,
+      "planar_ratio": 0.83198896517293297,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "C4",
+      "half_shift_orders": [4, 4],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 1,
+      "max_mod": 1202.4695323011285,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1202.4695323011285,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 172.4328228172858,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 51.852708560552095,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 51.852708560552095,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 2.94703945840579,
+          "angle_deg": 0
+        }
+      ],
+      "g_squared_in_H": true
+    },
+    {
+      "name": "c2_m1_006",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_006.json",
+      "sha256": "8b5c1850af7bae9e121f5ed6762f74a41667505206976c67377a00394f13dab1",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.044479572575769,
+      "T_star": 42.78958812525039,
+      "T_inv": 3.5657990104375323,
+      "d_min_norm": 0.0020976637828740595,
+      "planar_ratio": 0.31850304700907339,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 8111.4306270982897,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 8111.4306270982897,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 2816.7248637394982,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 616.18128706942139,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 17.691070120233224,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1.6153734700964331,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T32.89681623_d0.00254",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T32.89681623_d0.00254.json",
+      "sha256": "7b8a34887bd694152f17c091957548b62a685de693a93f5a9afc2ff8b7b25692",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.8795090377033485,
+      "T_star": 32.896816228884759,
+      "T_inv": 2.7414013524070633,
+      "d_min_norm": 0.0025427361379741853,
+      "planar_ratio": 0.77515868408306876,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 251726611.52774036,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 251726611.52774036,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1091561.3567853053,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 742162.61942803522,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 535105.2554073974,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 78.203695522427125,
+          "angle_deg": 0
+        }
+      ],
+      "note": "Full D2 symmetry, not only C2 as the name suggests. Found again by the 1024^2 D2 scan as d2_m1_T32.89681623_d0.00254; counted once."
+    },
+    {
+      "name": "c2_m1_T32.94873067_d0.01108",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T32.94873067_d0.01108.json",
+      "sha256": "920ed674245b2beca8f05bdb774315e385d23488fa9c7704029c55fafa72fe64",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.1762887706317322,
+      "T_star": 32.948730669619181,
+      "T_inv": 2.7457275558015986,
+      "d_min_norm": 0.011079222983238322,
+      "planar_ratio": 0.76983103210376214,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 51254475.652395494,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 51254475.652395494,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3792805.3339555948,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 72603.381307319636,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1109.7332281174561,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 117.16674586235449,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.33831582_d0.00702",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.33831582_d0.00702.json",
+      "sha256": "5e0da3e15eb2a2efc1926b6151e38b5cb2bf0c43a7b81d12f8797e29ef9d927d",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.894021918170596,
+      "T_star": 33.338315820337741,
+      "T_inv": 2.778192985028145,
+      "d_min_norm": 0.007016725738730664,
+      "planar_ratio": 0.74238432441492519,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 6911136.9714148697,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 6911136.9714148697,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1287027.7794432025,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 13610.248728034674,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 150.74428360860259,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 21.360796595823224,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.45913386_d0.00886",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.45913386_d0.00886.json",
+      "sha256": "2ec328f2d5837e348bf9b86fccd8978fbc57568aa8ee351ab6ff8be427df31eb",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.6008850366180098,
+      "T_star": 33.459133861629205,
+      "T_inv": 2.7882611551357672,
+      "d_min_norm": 0.0088632366537634219,
+      "planar_ratio": 0.69072208913200428,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1914933.2853779246,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1914933.2853779246,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 728404.75957582612,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4985.0164168334477,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 51.507426127566696,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 31.26077609464215,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.57898022_d0.00256",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.57898022_d0.00256.json",
+      "sha256": "daa6fcca716f0d91c3867dd7060508271300a118399bf781eb7ebf785b6cdf60",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.0716019149014109,
+      "T_star": 33.578980220177932,
+      "T_inv": 2.7982483516814942,
+      "d_min_norm": 0.002558594752727772,
+      "planar_ratio": 0.80050159101184726,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 47888793.602677174,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 47888793.602677174,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4040631.9851582563,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3757.8394867202778,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 327.27104190011391,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 61.598098066568987,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.57938806_d0.00660",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.57938806_d0.00660.json",
+      "sha256": "8c5299b27d12de5676bc02d92d538422e0f69b147c71f6d3d3f2f6e9c0363a40",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.3543091278821091,
+      "T_star": 33.579388063340247,
+      "T_inv": 2.7982823386116875,
+      "d_min_norm": 0.0066005584794727248,
+      "planar_ratio": 0.61425845177684191,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 34960454.397417799,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 34960454.397417799,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3401361.0228717737,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 113936.11392435367,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3406.943052876441,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 19.395273982676795,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.70933146_d0.01921",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.70933146_d0.01921.json",
+      "sha256": "8fbe96b05eedc402cc5f7fe919208e3a1ee13451830097026fc7eeae58a84943",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.9725608729498303,
+      "T_star": 33.70933145767129,
+      "T_inv": 2.809110954805941,
+      "d_min_norm": 0.019213660938894987,
+      "planar_ratio": 0.65015405522570302,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 22685293.27604552,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 22685293.27604552,
+          "angle_deg": 9.9910779764277056e-64
+        },
+        {
+          "type": "real",
+          "modulus": 1229102.8871064773,
+          "angle_deg": 1.173029838349008e-62
+        },
+        {
+          "type": "real",
+          "modulus": 70.786742664708981,
+          "angle_deg": 7.0341173528053842e-52
+        },
+        {
+          "type": "real",
+          "modulus": 9.305365204840669,
+          "angle_deg": 0
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 132.72146002064582
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.81564689_d0.02162",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.81564689_d0.02162.json",
+      "sha256": "4aeea856e86a0632dabafaf6a568617af9073fc0ec03fce12ac4e8ac0452e7cd",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.1660591659523813,
+      "T_star": 33.815646887663135,
+      "T_inv": 2.8179705739719276,
+      "d_min_norm": 0.021621310460109719,
+      "planar_ratio": 0.65929272834976449,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 5069183.2857243847,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 5069183.2857243847,
+          "angle_deg": -8.0445020286397148e-51
+        },
+        {
+          "type": "real",
+          "modulus": 3077598.1993942275,
+          "angle_deg": 6.4706313449946031e-51
+        },
+        {
+          "type": "real",
+          "modulus": 169.57101143833617,
+          "angle_deg": -7.5801978650294963e-49
+        },
+        {
+          "type": "real",
+          "modulus": 49.903457753253861,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 3.0912836449808156,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.97314405_d0.02577",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.97314405_d0.02577.json",
+      "sha256": "221f0064648208ade0f2cf2dd535a29837dde1b6db76d922d01822aca1458b70",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.4427578176090723,
+      "T_star": 33.973144050438194,
+      "T_inv": 2.831095337536516,
+      "d_min_norm": 0.025765724533095124,
+      "planar_ratio": 0.45714841428244096,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 1,
+      "multiplicity_2": 0,
+      "max_mod": 12649462.676973687,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 12649462.676973687,
+          "angle_deg": -4.1456625446912086e-50
+        },
+        {
+          "type": "real",
+          "modulus": 919455.34878049325,
+          "angle_deg": -1.7576075704591106e-51
+        },
+        {
+          "type": "complex",
+          "modulus": 36.711039007957957,
+          "angle_deg": -103.9220565215147
+        },
+        {
+          "type": "complex",
+          "modulus": 36.711039007957957,
+          "angle_deg": 103.9220565215147
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 147.71847084165131
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T34.18521131_d0.00593",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T34.18521131_d0.00593.json",
+      "sha256": "348f6e38946ea192fdebc90df6866eb13cdd20eee492ee5b413e2cd41136a8f6",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.408759722141979,
+      "T_star": 34.185211305770984,
+      "T_inv": 2.8487676088142484,
+      "d_min_norm": 0.0059252838130781733,
+      "planar_ratio": 0.45845424014094288,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 14442520.110094046,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 14442520.110094046,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 57851.718682445913,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 219.86896778940357,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 32.556946399729277,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 13.233701482361104,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T34.20728837_d0.00767",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T34.20728837_d0.00767.json",
+      "sha256": "c9746b13c47cfa22bde91613f5f3fed4c5028eb489afc98c74ec8b379d6dfdbc",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.8243810412326118,
+      "T_star": 34.207288368972769,
+      "T_inv": 2.8506073640810641,
+      "d_min_norm": 0.0076733408775317693,
+      "planar_ratio": 0.30997275167046323,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 10022489.241716444,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 10022489.241716444,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 57510.853358173437,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1222.8923116442397,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 56.101122526095821,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 34.115814150670381,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T34.92841164_d0.00386",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T34.92841164_d0.00386.json",
+      "sha256": "8f98fa377f622cfefe9c23ee067039c9148cc5aeb39a7c1c16785d294b1681ae",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.7503232291719257,
+      "T_star": 34.928411643971984,
+      "T_inv": 2.9107009703309985,
+      "d_min_norm": 0.0038572592210549361,
+      "planar_ratio": 0.22684335871186639,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1397285.2768516948,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1397285.2768516948,
+          "angle_deg": 8.5119572260668588e-51
+        },
+        {
+          "type": "real",
+          "modulus": 280912.39926724037,
+          "angle_deg": 1.327201753884174e-49
+        },
+        {
+          "type": "real",
+          "modulus": 99.037863708360305,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 97.623843305010695,
+          "angle_deg": -6.3898023049898323e-48
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 24.181485701666656
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T35.17851931_d0.00850",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T35.17851931_d0.00850.json",
+      "sha256": "8db43b31ccf99a76821c47e192cf2cc22d536b031a19e2c3f2c565c1f0ca8253",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.5587240067161616,
+      "T_star": 35.178519312804632,
+      "T_inv": 2.9315432760670528,
+      "d_min_norm": 0.0084994961973209326,
+      "planar_ratio": 0.56072294880102236,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 837812.69693769643,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 837812.69693769643,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 56569.65927519861,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1105.7958854267961,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 944.53128619898735,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 26.536371895575623,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T35.19181920_d0.02996",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T35.19181920_d0.02996.json",
+      "sha256": "e901f2d404d6a068bc0aaa9bf25c555f9465eeebe53b21e2ae523ecefbfe10b5",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.0269437204094567,
+      "T_star": 35.191819195831521,
+      "T_inv": 2.9326515996526266,
+      "d_min_norm": 0.029959895549841617,
+      "planar_ratio": 0.49851233908882137,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1690005.9146757117,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1690005.9146757117,
+          "angle_deg": 7.8099332602625344e-62
+        },
+        {
+          "type": "real",
+          "modulus": 454670.88110522507,
+          "angle_deg": 3.8919774446027324e-61
+        },
+        {
+          "type": "real",
+          "modulus": 1217.7992868309386,
+          "angle_deg": 1.5959930508869419e-58
+        },
+        {
+          "type": "real",
+          "modulus": 29.589649452478913,
+          "angle_deg": -8.0527118329174456e-57
+        },
+        {
+          "type": "real",
+          "modulus": 24.603396163945188,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T35.43691791_d0.05649",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T35.43691791_d0.05649.json",
+      "sha256": "bc6dd54c9d795f9c5adc482b2559fb8372029b1201b257f250b190d02c099f5b",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.1306079845508048,
+      "T_star": 35.436917913833334,
+      "T_inv": 2.9530764928194446,
+      "d_min_norm": 0.056487679750615229,
+      "planar_ratio": 0.45198811809770728,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D2",
+      "half_shift_orders": [2, 2],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 5629519.4783510929,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 5629519.4783510929,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1221945.1270615936,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3229.9863730923371,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 12.638035440366952,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 6.1295740096577758,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T35.88105020_d0.01258",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T35.88105020_d0.01258.json",
+      "sha256": "bd6752208f214b43c24d03973ec34752f444ba9ddbf2537817f850658f3236fa",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.578557874742005,
+      "T_star": 35.881050204649029,
+      "T_inv": 2.9900875170540857,
+      "d_min_norm": 0.012575834637730146,
+      "planar_ratio": 0.3543573663696723,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 23177947.924122225,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 23177947.924122225,
+          "angle_deg": 2.9624194411985785e-50
+        },
+        {
+          "type": "real",
+          "modulus": 2714451.0928358561,
+          "angle_deg": 8.0024796304817861e-50
+        },
+        {
+          "type": "real",
+          "modulus": 2272.863216667688,
+          "angle_deg": 1.436872037253308e-47
+        },
+        {
+          "type": "real",
+          "modulus": 185.4369789779474,
+          "angle_deg": -6.0267277141876944e-48
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 163.31760047704378
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T35.91737845_d0.00737",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T35.91737845_d0.00737.json",
+      "sha256": "3ce8bdc0299c4c2c80759a7e1bd0943283ad441dbfbee84fe5ec11d964bd70a0",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.6152151472757401,
+      "T_star": 35.917378454442286,
+      "T_inv": 2.9931148712035238,
+      "d_min_norm": 0.0073720962180153808,
+      "planar_ratio": 0.73707827874308018,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "C2v",
+      "half_shift_orders": [2, 2],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1376996.3003068287,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1376996.3003068287,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 9595.1139193261279,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 2076.9553249392325,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 37.462617875788787,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 11.005627574319368,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T36.84712644_d0.00264",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T36.84712644_d0.00264.json",
+      "sha256": "1bcf2d73edba0417c33b818369bb2abc4c3434f23076112c18177b990b21f8a4",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.4049668519727012,
+      "T_star": 36.847126437020641,
+      "T_inv": 3.0705938697517201,
+      "d_min_norm": 0.0026395058487456401,
+      "planar_ratio": 0.67376850267711708,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 271678.11793834239,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 271678.11793834239,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 203395.03068408073,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 2237.9266304949383,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 371.05515147437393,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 16.165466060271349,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T36.89955794_d0.00493",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T36.89955794_d0.00493.json",
+      "sha256": "3a5b156e04dfdba5b380117990cdc69c6c28d2e593bc05d5c36a7148a8b792e4",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.6418961810487955,
+      "T_star": 36.899557936977587,
+      "T_inv": 3.0749631614147988,
+      "d_min_norm": 0.0049320181145017534,
+      "planar_ratio": 0.61772895738478595,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 997460.86037259828,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 997460.86037259828,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 36406.644855701299,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1982.8108350292871,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 30.941456356267548,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 15.429144046630459,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T37.07516865_d0.00219",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T37.07516865_d0.00219.json",
+      "sha256": "2a3698d1f237a03eb324472ed14df388eeab052a8e2d18074101605d8a6ea008",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.9579400335646548,
+      "T_star": 37.07516865144688,
+      "T_inv": 3.0895973876205738,
+      "d_min_norm": 0.0021898104560054048,
+      "planar_ratio": 0.74545010364465236,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 117930.26230739195,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 117930.26230739195,
+          "angle_deg": 7.9883915023542577e-57
+        },
+        {
+          "type": "real",
+          "modulus": 32405.946749309744,
+          "angle_deg": 2.6108090169914876e-56
+        },
+        {
+          "type": "real",
+          "modulus": 542.35118544618763,
+          "angle_deg": 1.540850754827612e-52
+        },
+        {
+          "type": "real",
+          "modulus": 8.2026191007495015,
+          "angle_deg": -7.245500610004591e-51
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 40.967051896700056
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T37.07944786_d0.00411",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T37.07944786_d0.00411.json",
+      "sha256": "76623cddbe793ddb5dc1c7aad2a2be9f773f45ccbe3a580b7d8c9e7a7814c915",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 2.7352296663210947,
+      "T_star": 37.079447860247029,
+      "T_inv": 3.0899539883539191,
+      "d_min_norm": 0.0041120344303776949,
+      "planar_ratio": 0.46000330923090382,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 110892834.44704366,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 110892834.44704366,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 12700943.36301747,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1426.6461620892346,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 197.88363839674321,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 26.855885616604013,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T38.06691444_d0.03445",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T38.06691444_d0.03445.json",
+      "sha256": "6e96713fdb57cd44281d3a6e2ba40acbbaa1d5a105e8cd35de0f72202535eb03",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.0745323802159223,
+      "T_star": 38.066914440286133,
+      "T_inv": 3.1722428700238448,
+      "d_min_norm": 0.034447549966348572,
+      "planar_ratio": 0.33543283012822506,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 13077722.114850806,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 13077722.114850806,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1156807.7110221109,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 5261.9140681630215,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 176.80054945149195,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 6.1839454084486993,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T38.89138007_d0.01734",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T38.89138007_d0.01734.json",
+      "sha256": "d31431df75ba2dd489a0a80c677c9ef46511459f625200ff89e828a5c2dfb3ce",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.1712406880554505,
+      "T_star": 38.891380071337316,
+      "T_inv": 3.2409483392781095,
+      "d_min_norm": 0.017343983564102109,
+      "planar_ratio": 0.25439881460289948,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 2307702.3884311314,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 2307702.3884311314,
+          "angle_deg": -3.5043933339753568e-51
+        },
+        {
+          "type": "real",
+          "modulus": 195772.40754421256,
+          "angle_deg": -1.1321542646251877e-49
+        },
+        {
+          "type": "real",
+          "modulus": 275.21799551862136,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 8.3170154625698665,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 4.1059122891679767,
+          "angle_deg": -180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T38.91237741_d0.09344",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T38.91237741_d0.09344.json",
+      "sha256": "139cac936fe64527160cebba071bf2bd78bdb6f3c0af7ffa56aa927f075f3706",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.9980051461520825,
+      "T_star": 38.912377410137211,
+      "T_inv": 3.2426981175114342,
+      "d_min_norm": 0.093440022174937437,
+      "planar_ratio": 0.25628888832975061,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "C2h",
+      "half_shift_orders": [2, 2],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1882009.9416508144,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1882009.9416508144,
+          "angle_deg": 3.2131979064231652e-50
+        },
+        {
+          "type": "real",
+          "modulus": 1373683.9334357216,
+          "angle_deg": 3.1816857953442006e-50
+        },
+        {
+          "type": "real",
+          "modulus": 37.900281658804253,
+          "angle_deg": -9.4429826602152897e-46
+        },
+        {
+          "type": "real",
+          "modulus": 33.461656222497233,
+          "angle_deg": 3.5333217208192714e-46
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 112.30707316448147
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T39.29142724_d0.00345",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T39.29142724_d0.00345.json",
+      "sha256": "3d7c0e4e25012d5e91409ef1433023bfe24d2668dda2362e020384422e3d09cf",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.7822914383952111,
+      "T_star": 39.291427244470022,
+      "T_inv": 3.2742856037058354,
+      "d_min_norm": 0.0034514525057035266,
+      "planar_ratio": 0.32908944405218932,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 3137993.3233452947,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 3137993.3233452947,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1322619.1476327633,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 620.02905209988592,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 32.28689041549498,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 1.1718797933731275,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T40.40357594_d0.01232",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T40.40357594_d0.01232.json",
+      "sha256": "d1f34dcb7bfd4d9968bbd475edcb5439e78d4b2474f359091f92ba356e6083e2",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.1560319277118669,
+      "T_star": 40.403575944162966,
+      "T_inv": 3.3669646620135807,
+      "d_min_norm": 0.012318439072536033,
+      "planar_ratio": 0.1258616851411041,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 610305.40796214482,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 610305.40796214482,
+          "angle_deg": 8.934692413393869e-51
+        },
+        {
+          "type": "real",
+          "modulus": 27829.271213421172,
+          "angle_deg": 5.2372780051622621e-50
+        },
+        {
+          "type": "real",
+          "modulus": 998.33947302373417,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 79.645937793235063,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 38.624924087844512,
+          "angle_deg": -1.5887255145711009e-49
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T41.27337842_d0.00240",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T41.27337842_d0.00240.json",
+      "sha256": "f7de12cf07d1ed6ec7de463b625dfe851be21666dff41a60b01f0c5b98756f94",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.215036648104836,
+      "T_star": 41.273378416641101,
+      "T_inv": 3.4394482013867584,
+      "d_min_norm": 0.0023967402258038826,
+      "planar_ratio": 0.5234608140267224,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 380029.21092011058,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 380029.21092011058,
+          "angle_deg": 8.8550110322569541e-50
+        },
+        {
+          "type": "real",
+          "modulus": 6336.8442784287463,
+          "angle_deg": 4.0974024019449216e-51
+        },
+        {
+          "type": "real",
+          "modulus": 48.424661940587988,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 7.613998308082194,
+          "angle_deg": 180
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 39.646394723014453
+        }
+      ]
+    },
+    {
+      "name": "bridge_m004_s0_1",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/bridge_m004_s0_1.json",
+      "sha256": "31bd74362be216ee8fa2730c2de54f3a979e111e24853ad8e0af39c90cc07290",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.2909695245408459,
+      "T_star": 39.776929688582854,
+      "T_inv": 3.3147441407152378,
+      "d_min_norm": 0.016526012762267672,
+      "planar_ratio": 0.46354444470148248,
+      "spatial_group": "C1",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 48156.573796869132,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 48156.573796869132,
+          "angle_deg": 4.8026748608109742e-50
+        },
+        {
+          "type": "real",
+          "modulus": 1125.9708231556594,
+          "angle_deg": 8.7547749504832612e-51
+        },
+        {
+          "type": "real",
+          "modulus": 97.783210996275727,
+          "angle_deg": 2.4657127300642062e-50
+        },
+        {
+          "type": "real",
+          "modulus": 13.076428180950549,
+          "angle_deg": 180
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 123.01315122829909
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.29983650_d0.00621",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.29983650_d0.00621.json",
+      "sha256": "57985d5dd737edb44defd661da9ba8303b7a1b69f6a52084bfeb52cd1a425b4f",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.4399773988696412,
+      "T_star": 33.299836504371491,
+      "T_inv": 2.7749863753642909,
+      "d_min_norm": 0.0062136053032485032,
+      "planar_ratio": 0.66278110303687199,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 43387829.432288893,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 43387829.432288893,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 27597444.923694253,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 557030.27594693657,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 272735.59363064158,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 55.575355304916499,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.59019953_d0.00305",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.59019953_d0.00305.json",
+      "sha256": "43e0103d25574f500f7e5374544998684e7774603a5d362e21276dd4d662b9f9",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.4260352898205078,
+      "T_star": 33.590199534859096,
+      "T_inv": 2.7991832945715918,
+      "d_min_norm": 0.0030469932586622548,
+      "planar_ratio": 0.62179562198839211,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 57047253.307339266,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 57047253.307339266,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 42166215.319578201,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 38459.089865150047,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3304.591466418904,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 114.53589219210652,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T33.92526647_d0.00890",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T33.92526647_d0.00890.json",
+      "sha256": "6f95c17c1b8495e632f1b378304738e03aabf87de834539adf20b62cb62ec2e6",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.7219874917563107,
+      "T_star": 33.925266467030006,
+      "T_inv": 2.827105538919167,
+      "d_min_norm": 0.0089008654239047715,
+      "planar_ratio": 0.55224076011660916,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 30658577.98484084,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 30658577.98484084,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4543083.9964060737,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 602.9108278571648,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 133.73395716217493,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 9.698421803636613,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T36.31330691_d0.00754",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T36.31330691_d0.00754.json",
+      "sha256": "525b6cc97bbfc21283e940ca10385c065c4e7e5baa3470cbd36f6b0dbc9c0eb9",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.2459256564262891,
+      "T_star": 36.313306914151404,
+      "T_inv": 3.0261089095126166,
+      "d_min_norm": 0.0075366934549146308,
+      "planar_ratio": 0.21839872384586728,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 19541195.0674842,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 19541195.0674842,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 606738.29696073278,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 23756.402906748441,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 198.55961191833606,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 49.156370092945394,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T36.53031067_d0.00174",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T36.53031067_d0.00174.json",
+      "sha256": "72071ce2eab2ebc6aa5ec3a0c149d6faf30a094cf12e5e9637bce098b9b7a714",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.8743455890183025,
+      "T_star": 36.530310673664673,
+      "T_inv": 3.0441925561387229,
+      "d_min_norm": 0.0017436705146649189,
+      "planar_ratio": 0.28008183464228342,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 501068761.99598277,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 501068761.99598277,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1652006.186884678,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 662.78382048091908,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 244.71660535625213,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 10.389842876048458,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T36.53709162_d0.05213",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T36.53709162_d0.05213.json",
+      "sha256": "73008c7ff34f239cccde377b0ae25c23bd2150a1d0463604cf135a7d4d584506",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.5366767370158603,
+      "T_star": 36.537091616890244,
+      "T_inv": 3.0447576347408538,
+      "d_min_norm": 0.05212755747252433,
+      "planar_ratio": 0.18195441685087005,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "C4",
+      "half_shift_orders": [4, 4],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 1,
+      "max_mod": 8228.4875234919691,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 8228.4875234919691,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 8228.4875234919691,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 6307.3359502127005,
+          "angle_deg": -5.706363300809934e-50
+        },
+        {
+          "type": "real",
+          "modulus": 390.63534095849315,
+          "angle_deg": -6.851311660232798e-49
+        },
+        {
+          "type": "real",
+          "modulus": 4.0998318918513332,
+          "angle_deg": 6.1919629851608245e-48
+        }
+      ],
+      "g_squared_in_H": true
+    },
+    {
+      "name": "c2_m1_T36.68666655_d0.02776",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T36.68666655_d0.02776.json",
+      "sha256": "d5e24dd6c921f5c189a1f55648b2592d305db532c60a3da765f6c6861f962d73",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.9629913125782457,
+      "T_star": 36.686666554391728,
+      "T_inv": 3.0572222128659772,
+      "d_min_norm": 0.027761903987810636,
+      "planar_ratio": 0.4195532837301193,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D2",
+      "half_shift_orders": [2, 2],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 10762875.452561984,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 10762875.452561984,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1628854.890565234,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 327.45588013433974,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 35.615558294280213,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 5.1977886412533376,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T37.30722909_d0.00576",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T37.30722909_d0.00576.json",
+      "sha256": "338bb53518f7ad5df50dab6274e13443997c0ccef21a4777525b5067402b88c3",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.2485258637687009,
+      "T_star": 37.307229088216786,
+      "T_inv": 3.1089357573513987,
+      "d_min_norm": 0.0057581929471442845,
+      "planar_ratio": 0.55800112688550607,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 471673763.78729075,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 471673763.78729075,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 29939337.249385353,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 257.19140648266415,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 195.2945334630729,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 9.5304754124983848,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T39.05357279_d0.01557",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T39.05357279_d0.01557.json",
+      "sha256": "6a5680b21da118e5f921aa48df3937ddf0a0dac6304eb267ae9567253fbf304a",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 2.5826535400161084,
+      "T_star": 39.053572790751026,
+      "T_inv": 3.2544643992292523,
+      "d_min_norm": 0.015570947825113502,
+      "planar_ratio": 0.21726227194986975,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 57785018.738711171,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 57785018.738711171,
+          "angle_deg": -2.1261556477764852e-60
+        },
+        {
+          "type": "real",
+          "modulus": 2358409.3581081238,
+          "angle_deg": 4.8909657971307214e-59
+        },
+        {
+          "type": "real",
+          "modulus": 288.93445951652728,
+          "angle_deg": 1.2178222050861807e-52
+        },
+        {
+          "type": "real",
+          "modulus": 13.177621467581034,
+          "angle_deg": -7.9348906736387354e-52
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 49.298833682704057
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T41.43914816_d0.00945",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T41.43914816_d0.00945.json",
+      "sha256": "26ec323dd90d418c48df276b339f15ee781ed8fa8397ca71a92c2bb0ed4b7e8f",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 3.3024944681999164,
+      "T_star": 41.439148161753515,
+      "T_inv": 3.4532623468127928,
+      "d_min_norm": 0.0094455411134237131,
+      "planar_ratio": 0.16429259750856628,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 163154323.21307346,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 163154323.21307346,
+          "angle_deg": 4.2153477284745276e-50
+        },
+        {
+          "type": "real",
+          "modulus": 4685616.624797482,
+          "angle_deg": 2.8089111999205608e-50
+        },
+        {
+          "type": "real",
+          "modulus": 232.63860715547798,
+          "angle_deg": -1.7878063384065872e-49
+        },
+        {
+          "type": "real",
+          "modulus": 11.261752799698982,
+          "angle_deg": 0
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 123.98948832102187
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T42.36663018_d0.00196",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T42.36663018_d0.00196.json",
+      "sha256": "16adafe50906a955dac2af63586a2163c76661ec819a83ae0e85026e6581e24d",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.1468252584898231,
+      "T_star": 42.366630180926194,
+      "T_inv": 3.5305525150771828,
+      "d_min_norm": 0.0019560332024828094,
+      "planar_ratio": 0.38099523747053166,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 486861.16415606259,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 486861.16415606259,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 31915.568371561621,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 804.79082952759677,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 42.987311576850097,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 9.0749762162628542,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T42.77859386_d0.00142",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T42.77859386_d0.00142.json",
+      "sha256": "a3264de45dbfe220887ff61170e52194d845fd387a350031a460755247f0439d",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.6209921566443768,
+      "T_star": 42.778593858525852,
+      "T_inv": 3.5648828215438209,
+      "d_min_norm": 0.0014217829651601884,
+      "planar_ratio": 0.43350606724597729,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 305466.38483417896,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 305466.38483417896,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 55613.603875103334,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 105.9753606290754,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 25.25396773947416,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 15.246548273304871,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T43.39557288_d0.04419",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T43.39557288_d0.04419.json",
+      "sha256": "bf339ddfb2e2492f5c53727982c821ad063b90d2efcf909c6461437bf67d9ac3",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.5353096673931992,
+      "T_star": 43.395572877460268,
+      "T_inv": 3.6162977397883558,
+      "d_min_norm": 0.044185998786703005,
+      "planar_ratio": 0.55356515233803749,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 2039.0017760789694,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 2039.0017760789694,
+          "angle_deg": -4.5887354029377521e-54
+        },
+        {
+          "type": "real",
+          "modulus": 55.572068800198906,
+          "angle_deg": -180
+        },
+        {
+          "type": "real",
+          "modulus": 24.720768354894556,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 5.7484130179951958,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 5.6094910439720493,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T43.39610660_d0.04693",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T43.39610660_d0.04693.json",
+      "sha256": "b93caf11a7300f05af12537eb22e380a3f1de1b71cea9e89b0d40083dd62cfc4",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.1968521640387539,
+      "T_star": 43.396106597050448,
+      "T_inv": 3.6163422164208709,
+      "d_min_norm": 0.046927709467015438,
+      "planar_ratio": 0.54234857112868984,
+      "spatial_group": "C2",
+      "half_shift_symmetry": true,
+      "space_time_group": "C2v",
+      "half_shift_orders": [2, 2],
+      "stable_pairs": 0,
+      "krein_quartets": 1,
+      "multiplicity_2": 0,
+      "max_mod": 2272.6778556064928,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 2272.6778556064928,
+          "angle_deg": -5.0982075787954684e-52
+        },
+        {
+          "type": "complex",
+          "modulus": 59.231893662699981,
+          "angle_deg": -168.42138097217051
+        },
+        {
+          "type": "complex",
+          "modulus": 59.231893662699981,
+          "angle_deg": 168.42138097217051
+        },
+        {
+          "type": "real",
+          "modulus": 25.563186543023367,
+          "angle_deg": 4.7134845217225498e-54
+        },
+        {
+          "type": "real",
+          "modulus": 2.9011137968637044,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T45.95098958_d0.00181",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T45.95098958_d0.00181.json",
+      "sha256": "620bc64402e7fd6cd0671a0b02b048d71bc5b3c09603eae49c9bfcabb45c6869",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 2.9851250855801728,
+      "T_star": 45.950989579264451,
+      "T_inv": 3.8292491316053705,
+      "d_min_norm": 0.0018136320326156989,
+      "planar_ratio": 0.26180916889448025,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 193198.72928290046,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 193198.72928290046,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1908.671071933755,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 54.580038913866744,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 12.626974927937505,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 11.5639023186027,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T46.05903211_d0.00105",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T46.05903211_d0.00105.json",
+      "sha256": "52d681e674561aeee7267aa26d3dfd4bf88902b1aee61351df1e427c67507656",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.961173001190252,
+      "T_star": 46.059032105657053,
+      "T_inv": 3.8382526754714212,
+      "d_min_norm": 0.0010502017198757475,
+      "planar_ratio": 0.14008418966006547,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 847295.0129481937,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 847295.0129481937,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 19565.5136447697,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1388.7843321704606,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 127.49548241419713,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 15.357775797299196,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T48.74318489_d0.00265",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T48.74318489_d0.00265.json",
+      "sha256": "61d6a3275adfb73b12bc5da8f962aa148890e2f8bbd7836bbfdf0eee944a5e15",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.2313796672914776,
+      "T_star": 48.743184894726554,
+      "T_inv": 4.0619320745605458,
+      "d_min_norm": 0.0026480563290364441,
+      "planar_ratio": 0.61037168013555732,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 14047.337945666121,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 14047.337945666121,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1985.55368801188,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 611.36738185639774,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 168.8515646948984,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1.5398464745253555,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T52.11948913_d0.00220",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T52.11948913_d0.00220.json",
+      "sha256": "27363a44147938f8b0055b5ee2dc610c42b0ce256e6857c1a97b912b9b506a37",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.8231919530416461,
+      "T_star": 52.119489127672317,
+      "T_inv": 4.34329076063936,
+      "d_min_norm": 0.0021976937853622563,
+      "planar_ratio": 0.37843063874702926,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 15801.500565621551,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 15801.500565621551,
+          "angle_deg": 3.034687641601333e-54
+        },
+        {
+          "type": "real",
+          "modulus": 1801.8069755825334,
+          "angle_deg": -3.7879391040288917e-53
+        },
+        {
+          "type": "real",
+          "modulus": 129.60985946013056,
+          "angle_deg": 7.8908966710729568e-52
+        },
+        {
+          "type": "real",
+          "modulus": 14.666040755869819,
+          "angle_deg": 180
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 80.163348340080859
+        }
+      ]
+    },
+    {
+      "name": "c2_m1_T55.38606029_d0.01143",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/c2_m1_T55.38606029_d0.01143.json",
+      "sha256": "cec8fcea39414b38a96e2d77a20dfe5387e4315882b7c5f50ce6dc70a091379b",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 4.3588827728369433,
+      "T_star": 55.386060286036461,
+      "T_inv": 4.6155050238363717,
+      "d_min_norm": 0.011433516630806814,
+      "planar_ratio": 0.29142605322519993,
+      "spatial_group": "C2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1647.1562111331004,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1647.1562111331004,
+          "angle_deg": 3.0635606586773709e-50
+        },
+        {
+          "type": "real",
+          "modulus": 321.78223519736957,
+          "angle_deg": 1.10258363342656e-50
+        },
+        {
+          "type": "real",
+          "modulus": 23.237711805205912,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 8.1454664450684273,
+          "angle_deg": 180
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 104.86390288160833
+        }
+      ]
+    },
+    {
+      "name": "asym_m004_10_09_08_07",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/asym_m004_10_09_08_07.json",
+      "sha256": "98032fe0c9e0bbc8c53cb834205f8e408da104ebe8a713f5f51fce77d290e700",
+      "masses": [1, 0.90000000000000002, 0.80000000000000004, 0.69999999999999996],
+      "equal_masses": false,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.2343030764089509,
+      "T_star": 26.343538345632552,
+      "T_inv": 3.3148003676806228,
+      "d_min_norm": 0.0085181300216195174,
+      "planar_ratio": 0.50803298069365832,
+      "spatial_group": "C1",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 2455.1148625653477,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 2455.1148625653477,
+          "angle_deg": -2.7190213443230486e-53
+        },
+        {
+          "type": "real",
+          "modulus": 105.63739976392459,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 70.4108919558483,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 6.4471968591097122,
+          "angle_deg": -180
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 130.7108827558616
+        }
+      ]
+    },
+    {
+      "name": "asym_m005_10_09_08_07",
+      "collection": "certified",
+      "file": "solutions/certified/orbits/asym_m005_10_09_08_07.json",
+      "sha256": "7a674da2d8f69be2465bd6b745654236be5af699149cc477f58c80a868e1ee19",
+      "masses": [1, 0.90000000000000002, 0.80000000000000004, 0.69999999999999996],
+      "equal_masses": false,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 5.5027599158692473,
+      "T_star": 26.739833746347539,
+      "T_inv": 3.3646661117110925,
+      "d_min_norm": 0.012799448283106522,
+      "planar_ratio": 0.67663146269437668,
+      "spatial_group": "C1",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 1341.3229167362913,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 1341.3229167362913,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 220.27833437100324,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 103.05363930404899,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 14.628549511325414,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 2.0247820310480322,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T32.65472479_d0.00035",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T32.65472479_d0.00035.json",
+      "sha256": "3a3e689d782780ad1593558434c55c8402b84dc181b9a2696c421502a4aba03d",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.3302823726028352,
+      "T_star": 32.65472478522144,
+      "T_inv": 2.7212270654351198,
+      "d_min_norm": 0.00034566010785575587,
+      "planar_ratio": 0.98192808101561013,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 106022419818.65181,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 106022419818.65181,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4061511956.2568359,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1406437227.0943646,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 365695595.49740142,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 264.09752213845212,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T32.72684466_d0.00063",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T32.72684466_d0.00063.json",
+      "sha256": "7d32e80bdc25a3ef37822bf2bfee579b84844bb2cdec6f3975d087d5f970d5c4",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.4908595313366702,
+      "T_star": 32.726844657127728,
+      "T_inv": 2.7272370547606442,
+      "d_min_norm": 0.00063399010881927409,
+      "planar_ratio": 0.92912048959300053,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 10435274844.854029,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 10435274844.854029,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 10489240.169496078,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4693786.726381883,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1913684.7812230031,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 35.460021048550331,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.01942211_d0.00020",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.01942211_d0.00020.json",
+      "sha256": "7262759334b073d1e30523bb0ed7b7ec6a9fd6a50a16d1291e29510ef3fd8e65",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.0805963411439077,
+      "T_star": 33.019422110043052,
+      "T_inv": 2.7516185091702545,
+      "d_min_norm": 0.00019848781513845333,
+      "planar_ratio": 0.72658975244080948,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 594103370.13000298,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 594103370.13000298,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 16182483.454347057,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 9903633.3950534798,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4103678.0024300092,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 229.17172748073315,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.26610103_d0.00167",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.26610103_d0.00167.json",
+      "sha256": "97448620de8c1fda0474de74c365d079251f038b533622053fdc82f8b49c52ec",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.3993713009120352,
+      "T_star": 33.266101031182245,
+      "T_inv": 2.7721750859318539,
+      "d_min_norm": 0.0016737426343170002,
+      "planar_ratio": 0.64512923692098856,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 220051418523.90466,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 220051418523.90466,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 288349103.1118387,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 85164862.564799264,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 56973.068907672765,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 36.407456290221639,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.27609369_d0.00014",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.27609369_d0.00014.json",
+      "sha256": "680140a6a08255ff6031ba1d10049594778caa9591354d58dd420b4beee9eb57",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.4147001527964989,
+      "T_star": 33.276093689682,
+      "T_inv": 2.7730078074734998,
+      "d_min_norm": 0.0001354340945448216,
+      "planar_ratio": 0.626779650698297,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 527172490129.80084,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 527172490129.80084,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 100196734533.31789,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 40600679527.3536,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 914297471.14651,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 487.49129050266498,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.32666184_d0.00894",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.32666184_d0.00894.json",
+      "sha256": "9540323bb76417fe4247bd99446e0148d43c26df1641f0cf4426cc02d8cada48",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.1178114836803346,
+      "T_star": 33.326661840717257,
+      "T_inv": 2.7772218200597716,
+      "d_min_norm": 0.0089424979295127088,
+      "planar_ratio": 0.80312393720552633,
+      "spatial_group": "D2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D2d",
+      "half_shift_orders": [2, 2, 4, 4],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 1,
+      "max_mod": 2342323937.5782084,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 2342323937.5782084,
+          "angle_deg": -1.0769456041501102e-51
+        },
+        {
+          "type": "real",
+          "modulus": 976549.14940562099,
+          "angle_deg": -2.093885017065833e-48
+        },
+        {
+          "type": "real",
+          "modulus": 18982.057404961986,
+          "angle_deg": -2.0802922389572533e-47
+        },
+        {
+          "type": "real",
+          "modulus": 18982.057404961986,
+          "angle_deg": 1.9992484944021301e-47
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 102.05142459929537
+        }
+      ],
+      "g_squared_in_H": true
+    },
+    {
+      "name": "d2_m1_T33.40743880_d0.00286",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.40743880_d0.00286.json",
+      "sha256": "ceda65c56bfaa09f03c129fe799a7ac4947359c9b873a1c0926bc1f77ad8cb45",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 6.7782069129702682,
+      "T_star": 33.407438804057037,
+      "T_inv": 2.7839532336714199,
+      "d_min_norm": 0.0028641164906070748,
+      "planar_ratio": 0.50501132987254127,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 862367613.83863914,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 862367613.83863914,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 7045546.2259467812,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 73955.830122579791,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 49836.132541538856,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 6.259440641408327,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.55389773_d0.00034",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.55389773_d0.00034.json",
+      "sha256": "03e9437a180126d3b151a4bf17403211e1792eef95d2fcf23c1b7a166bf3b775",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.5428374794633957,
+      "T_star": 33.55389772897378,
+      "T_inv": 2.796158144081148,
+      "d_min_norm": 0.0003377607564091405,
+      "planar_ratio": 0.65416965041457531,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 19335056.943226848,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 19335056.943226848,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1885568.2475051438,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 1760388.1520196106,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 14952.769242542116,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 163.63683452954109,
+          "angle_deg": 0
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.63298829_d0.00091",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.63298829_d0.00091.json",
+      "sha256": "b39689de65fdb50d34a5998b8639a6361b9b2e84b232f033ffb72c192baf4da5",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.2185762286272377,
+      "T_star": 33.632988285200057,
+      "T_inv": 2.8027490237666717,
+      "d_min_norm": 0.0009099645560703718,
+      "planar_ratio": 0.36326831315322389,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 5420748323.3685169,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 5420748323.3685169,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 99844183.053833887,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 367141.89497441147,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 26483.099609042605,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3.1069983697287373,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T33.69275709_d0.00229",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.69275709_d0.00229.json",
+      "sha256": "331d52586a5d0e44f19e847b3a6bb90f33592c0d3731ff99e1254a6d091349ab",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.4019659699994822,
+      "T_star": 33.69275708930099,
+      "T_inv": 2.8077297574417495,
+      "d_min_norm": 0.0022946868126634853,
+      "planar_ratio": 0.74510996450754774,
+      "spatial_group": "D2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D4",
+      "half_shift_orders": [2, 2, 4, 4],
+      "stable_pairs": 1,
+      "krein_quartets": 0,
+      "multiplicity_2": 1,
+      "max_mod": 269094950459.60492,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 269094950459.60492,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 394923068.36562842,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 14363813.599075414,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 14363813.599075414,
+          "angle_deg": 0
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 154.90270504190693
+        }
+      ],
+      "g_squared_in_H": true
+    },
+    {
+      "name": "d2_m1_T33.69908807_d0.00014",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T33.69908807_d0.00014.json",
+      "sha256": "f29e8d21c621a6ed1fb02c1b5cea2d4f789e4183c74bf5a36ee3d3dd2cd3ecf6",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.2887652736887567,
+      "T_star": 33.699088071874144,
+      "T_inv": 2.8082573393228452,
+      "d_min_norm": 0.00013947630801258064,
+      "planar_ratio": 0.32444008260881896,
+      "spatial_group": "D2",
+      "half_shift_symmetry": false,
+      "space_time_group": null,
+      "half_shift_orders": [],
+      "stable_pairs": 0,
+      "krein_quartets": 0,
+      "multiplicity_2": 0,
+      "max_mod": 8925260698.2934704,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 8925260698.2934704,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 247103097.70469248,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 4740314.5424483307,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 41036.513547301387,
+          "angle_deg": 0
+        },
+        {
+          "type": "real",
+          "modulus": 3.2904978229406243,
+          "angle_deg": 180
+        }
+      ]
+    },
+    {
+      "name": "d2_m1_T43.32138176_d0.00023",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T43.32138176_d0.00023.json",
+      "sha256": "d73ec54a3ecd703e3aefcb33c3d75415a53bdd3faa64d62cb9ec9c5018984ad0",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 12.676397156800412,
+      "T_star": 43.321381761732155,
+      "T_inv": 3.6101151468110126,
+      "d_min_norm": 0.0002309439204185552,
+      "planar_ratio": 0.8490762518208359,
+      "spatial_group": "D2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D2d",
+      "half_shift_orders": [2, 2, 4, 4],
+      "stable_pairs": 0,
+      "krein_quartets": 1,
+      "multiplicity_2": 1,
+      "max_mod": 94.030552339596625,
+      "pairs": [
+        {
+          "type": "complex",
+          "modulus": 94.030552339596625,
+          "angle_deg": -81.60178080218175
+        },
+        {
+          "type": "complex",
+          "modulus": 94.030552339596625,
+          "angle_deg": 81.60178080218175
+        },
+        {
+          "type": "real",
+          "modulus": 8.6041918595050415,
+          "angle_deg": 3.260051565707465e-49
+        },
+        {
+          "type": "real",
+          "modulus": 2.0773834608367268,
+          "angle_deg": 180
+        },
+        {
+          "type": "real",
+          "modulus": 2.0773834608367268,
+          "angle_deg": -180
+        }
+      ],
+      "g_squared_in_H": true
+    },
+    {
+      "name": "d2_m1_T49.56357649_d0.00012",
+      "collection": "d2_scan_1024",
+      "file": "solutions/d2_scan_1024/polished/d2_m1_T49.56357649_d0.00012.json",
+      "sha256": "a8d06d3db9b5ffe12ed004d35ad812ddcae1c8448adb7b9da2e3d132654a541f",
+      "masses": [1, 1, 1, 1],
+      "equal_masses": true,
+      "judge": "VALID_3D_BRAKE_HP",
+      "T": 7.7209826323382753,
+      "T_star": 49.563576486176657,
+      "T_inv": 4.1302980405147212,
+      "d_min_norm": 0.00012324119127684333,
+      "planar_ratio": 0.43459442720076352,
+      "spatial_group": "D2",
+      "half_shift_symmetry": true,
+      "space_time_group": "D4",
+      "half_shift_orders": [2, 2, 4, 4],
+      "stable_pairs": 3,
+      "krein_quartets": 1,
+      "multiplicity_2": 1,
+      "max_mod": 192.9301635390926,
+      "pairs": [
+        {
+          "type": "complex",
+          "modulus": 192.9301635390926,
+          "angle_deg": 72.293157799705469
+        },
+        {
+          "type": "complex",
+          "modulus": 192.9301635390926,
+          "angle_deg": -72.293157799705469
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 61.139135529736393
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 78.39522971017935
+        },
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 61.139135529736393
+        }
+      ],
+      "note": "'in pilot = no' in SCAN_REPORT.md means 'not VERIFIED in the pilot'. All three pilot grids found it; polish_dd.exe stopped at 1.45e-26 (limit 1e-26).",
+      "g_squared_in_H": true
+    }
+  ]
+}

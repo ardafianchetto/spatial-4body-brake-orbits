@@ -1,0 +1,29 @@
+{
+ "settings": {
+  "radius": "1e-20",
+  "dps": 45,
+  "order": 30,
+  "theta": 0.05,
+  "shift": 0,
+  "audit": false,
+  "out": "real_remainder_r1e-20.json"
+ },
+ "verdict": "CONTAINED",
+ "K_minus_x0_abs_upper": [
+  "1.10475e-29",
+  "1.14934e-29",
+  "2.44831e-29"
+ ],
+ "contraction_norm_upper": 2.4482759292121514e-09,
+ "F_x0_radius": [
+  1.5426692423832887e-35,
+  2.3437621830432765e-35,
+  1.9637106881471132e-35
+ ],
+ "DF_max_radius": 5.972838239623468e-11,
+ "min_S_lower": "0.000704527999166",
+ "min_S_lower_positive": true,
+ "largest_step_remainder": 1.0267621408878755e-52,
+ "steps": 1628,
+ "seconds": 56.3
+}

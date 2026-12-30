@@ -1,0 +1,358 @@
+{
+ "T49": {
+  "name": "d2_m1_T49.56357649_d0.00012",
+  "group": "D4",
+  "axes": [
+   {
+    "axis": "B1",
+    "perm": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "seed_order": "1,2,3,4",
+    "is_g_squared": false,
+    "irrep_pair": {
+     "type": "elliptic",
+     "modulus": 1,
+     "angle_deg": 61.13913552973639,
+     "lambda": [
+      "0.4826842899044023134332444",
+      "0.8757944258097803758384616"
+     ]
+    },
+    "surviving_half_shifts": [],
+    "swaps_pairs_spatially": [
+     [
+      3,
+      2,
+      1,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      1
+     ]
+    ],
+    "swaps_pairs_with_half_shift": []
+   },
+   {
+    "axis": "B2",
+    "perm": [
+     3,
+     2,
+     1,
+     0
+    ],
+    "pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "seed_order": "1,4,2,3",
+    "is_g_squared": true,
+    "irrep_pair": {
+     "type": "elliptic",
+     "modulus": 1,
+     "angle_deg": 78.39522971017935,
+     "lambda": [
+      "0.2011594772037731198784315",
+      "0.9795585050067732848257168"
+     ]
+    },
+    "surviving_half_shifts": [
+     [
+      [
+       0,
+       2,
+       1,
+       3
+      ],
+      2,
+      1
+     ],
+     [
+      [
+       3,
+       1,
+       2,
+       0
+      ],
+      2,
+      1
+     ]
+    ],
+    "swaps_pairs_spatially": [
+     [
+      1,
+      0,
+      3,
+      2
+     ],
+     [
+      2,
+      3,
+      0,
+      1
+     ]
+    ],
+    "swaps_pairs_with_half_shift": [
+     [
+      1,
+      3,
+      0,
+      2
+     ],
+     [
+      2,
+      0,
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "axis": "B3",
+    "perm": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "seed_order": "1,3,2,4",
+    "is_g_squared": false,
+    "irrep_pair": {
+     "type": "elliptic",
+     "modulus": 1,
+     "angle_deg": 61.13913552973639,
+     "lambda": [
+      "0.4826842899044023135053379",
+      "0.8757944258097803757981963"
+     ]
+    },
+    "surviving_half_shifts": [],
+    "swaps_pairs_spatially": [
+     [
+      1,
+      0,
+      3,
+      2
+     ],
+     [
+      3,
+      2,
+      1,
+      0
+     ]
+    ],
+    "swaps_pairs_with_half_shift": []
+   }
+  ]
+ },
+ "T43": {
+  "name": "d2_m1_T43.32138176_d0.00023",
+  "group": "D2d",
+  "axes": [
+   {
+    "axis": "B1",
+    "perm": [
+     3,
+     2,
+     1,
+     0
+    ],
+    "pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "seed_order": "1,4,2,3",
+    "is_g_squared": false,
+    "irrep_pair": {
+     "type": "real",
+     "modulus": 2.0773834608367268,
+     "angle_deg": 180,
+     "lambda": [
+      "-2.077383460836726662967748",
+      "0.0"
+     ]
+    },
+    "surviving_half_shifts": [],
+    "swaps_pairs_spatially": [
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      3,
+      2
+     ]
+    ],
+    "swaps_pairs_with_half_shift": []
+   },
+   {
+    "axis": "B2",
+    "perm": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "seed_order": "1,3,2,4",
+    "is_g_squared": true,
+    "irrep_pair": {
+     "type": "real",
+     "modulus": 8.604191859505042,
+     "angle_deg": 0,
+     "lambda": [
+      "8.604191859505041513960695",
+      "0.0"
+     ]
+    },
+    "surviving_half_shifts": [
+     [
+      [
+       0,
+       3,
+       2,
+       1
+      ],
+      2,
+      -1
+     ],
+     [
+      [
+       2,
+       1,
+       0,
+       3
+      ],
+      2,
+      -1
+     ]
+    ],
+    "swaps_pairs_spatially": [
+     [
+      3,
+      2,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      3,
+      2
+     ]
+    ],
+    "swaps_pairs_with_half_shift": [
+     [
+      1,
+      2,
+      3,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "axis": "B3",
+    "perm": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "seed_order": "1,2,3,4",
+    "is_g_squared": false,
+    "irrep_pair": {
+     "type": "real",
+     "modulus": 2.0773834608367268,
+     "angle_deg": 180,
+     "lambda": [
+      "-2.077383460836726662958134",
+      "0.0"
+     ]
+    },
+    "surviving_half_shifts": [],
+    "swaps_pairs_spatially": [
+     [
+      3,
+      2,
+      1,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      1
+     ]
+    ],
+    "swaps_pairs_with_half_shift": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "orbit": "asym_m005_s2p5",
+  "runs": [
+    {
+      "a": 1,
+      "b": 1,
+      "valid": true,
+      "T": 5.848059806219684,
+      "energy": -1.5222967224647486,
+      "closure_hp": 1.7643958291516735e-27,
+      "T_inv": 3.1757236831988691,
+      "T_inv_rel_change": 0,
+      "T_star_ratio": 1,
+      "T_star_ratio_minus_b^2.5": 0
+    },
+    {
+      "a": 2.7000000000000002,
+      "b": 1,
+      "valid": true,
+      "T": 25.945225615397074,
+      "energy": -0.56381360091286992,
+      "closure_hp": 1.7824532959334105e-27,
+      "T_inv": 3.1757236831988691,
+      "T_inv_rel_change": 0,
+      "T_star_ratio": 1,
+      "T_star_ratio_minus_b^2.5": 0
+    },
+    {
+      "a": 1,
+      "b": 3.5,
+      "valid": true,
+      "T": 3.1259194531768095,
+      "energy": -18.64813485019317,
+      "closure_hp": 1.7504095476066582e-27,
+      "T_inv": 3.1757236831988691,
+      "T_inv_rel_change": 0,
+      "T_star_ratio": 22.917651493990391,
+      "T_star_ratio_minus_b^2.5": 1.1882564518857275e-43
+    },
+    {
+      "a": 2.7000000000000002,
+      "b": 3.5,
+      "valid": true,
+      "T": 13.868306439338134,
+      "energy": -6.9067166111826559,
+      "closure_hp": 1.7587959333311569e-27,
+      "T_inv": 3.1757236831988691,
+      "T_inv_rel_change": 0,
+      "T_star_ratio": 22.917651493990391,
+      "T_star_ratio_minus_b^2.5": 1.1882564518857275e-43
+    }
+  ],
+  "json_files": 241,
+  "T_star_values": 349,
+  "T_star_worst_rel": 2.2204460492503131e-16,
+  "T_inv_values": 117,
+  "T_inv_worst_rel": 4.4408920985006262e-16,
+  "T_inv_without_masses": 0,
+  "csv_files": 14,
+  "csv_rows": 872,
+  "csv_worst_rel": 0,
+  "orbit_names": 46,
+  "name_against_T_star": 4.8590962364869483e-09,
+  "markdown_cells": {
+    "ASYMMETRY_EXTREME.md": 3,
+    "AUDIT_v1.md": 55,
+    "solutions\\polished_m1\\RESCUE.md": 34,
+    "solutions\\polished_m1_trig1\\RESCUE.md": 73,
+    "solutions\\polished_m1_trig1\\STABILITY.md": 104,
+    "catalog\\m1\\CATALOG.md": 12
+  },
+  "markdown_wrong": []
+}

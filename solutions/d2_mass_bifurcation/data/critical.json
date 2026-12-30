@@ -1,0 +1,782 @@
+[
+  {
+    "name": "T49_dir1_plus1_odd",
+    "branch": "T49_dir1_up",
+    "block": "odd",
+    "kind": "+1",
+    "mu": 1.1270773899219177,
+    "last_step": 4.4408920985006262e-16,
+    "residual": -4.7825455028202004e-16,
+    "iterations": 5,
+    "point": {
+      "file": "T49_dir1_up_T49_dir1_plus1_odd_x.json",
+      "mu": 1.1270773899219177,
+      "c2_residual": 2.2995828196334202e-26,
+      "symp_M10": 1.706048061242101e-25,
+      "d_min_norm": 0.0009622533839093655,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 193.37596860889914,
+          "angle_deg": 78.467226759409868,
+          "re": 38.661351799992062,
+          "im": 189.47180558707726,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 193.37596860889914,
+          "angle_deg": -78.467226759409868,
+          "re": 38.661351799992062,
+          "im": -189.47180558707726,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 72.965490363344841,
+          "re": 0.29294764049698319,
+          "im": 0.95612848505169545,
+          "krein": -1
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 1.0000000246556149,
+          "angle_deg": -2.9002605690794943e-42,
+          "re": 1.0000000246556149,
+          "im": -5.0619097344246555e-44,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 62.51391057603292,
+          "re": 0.4615332463904126,
+          "im": 0.88712291283470224,
+          "krein": 1
+        }
+      ],
+      "T_inv": 4.122263863467051,
+      "stable_pairs": 2,
+      "quartets": 1,
+      "max_mod": 193.37596860889914
+    }
+  },
+  {
+    "name": "T49_dir1_plus1_odd_down",
+    "branch": "T49_dir1_down",
+    "block": "odd",
+    "kind": "+1",
+    "mu": 0.88725051974387137,
+    "last_step": 3.7714276146516568e-13,
+    "residual": -3.3028259242461671e-12,
+    "iterations": 5,
+    "point": {
+      "file": "T49_dir1_down_T49_dir1_plus1_odd_down_x.json",
+      "mu": 0.88725051974387137,
+      "c2_residual": 7.3444703847053528e-27,
+      "symp_M10": 1.3212742542301311e-25,
+      "d_min_norm": 0.00096225340312534598,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 193.37596860890073,
+          "angle_deg": -78.467226759431114,
+          "re": 38.661351799922109,
+          "im": -189.47180558709317,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 193.37596860890073,
+          "angle_deg": 78.467226759431114,
+          "re": 38.661351799922109,
+          "im": 189.47180558709317,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 72.965490363325245,
+          "re": 0.29294764049731015,
+          "im": 0.95612848505159531,
+          "krein": -1
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 1.0000017512248991,
+          "angle_deg": 4.7724977401356349e-44,
+          "re": 1.0000017512248991,
+          "im": 8.3295944979032953e-46,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 62.513910576017508,
+          "re": 0.46153324639065124,
+          "im": 0.88712291283457811,
+          "krein": 1
+        }
+      ],
+      "T_inv": 4.1222638634670217,
+      "stable_pairs": 2,
+      "quartets": 1,
+      "max_mod": 193.37596860890073
+    }
+  },
+  {
+    "name": "T49_dir1_plus1_even",
+    "branch": "T49_dir1_up",
+    "block": "even",
+    "kind": "+1",
+    "mu": 1.4227176591599902,
+    "last_step": 1.5765166949677223e-14,
+    "residual": 0,
+    "iterations": 5,
+    "point": {
+      "file": "T49_dir1_up_T49_dir1_plus1_even_x.json",
+      "mu": 1.4227176591599902,
+      "c2_residual": 5.2860891187454882e-28,
+      "symp_M10": 7.8220769107902977e-26,
+      "d_min_norm": 0.0067440736683643081,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 196.91194557437242,
+          "angle_deg": -117.73855274049259,
+          "re": -91.650242510518453,
+          "im": -174.28295199946484,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 196.91194557437242,
+          "angle_deg": 117.73855274049259,
+          "re": -91.650242510518453,
+          "im": 174.28295199946484,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "real",
+          "modulus": 1,
+          "angle_deg": 4.8651482525391487e-07,
+          "re": 1,
+          "im": 8.4912855604456721e-09,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 9.6233347868827899,
+          "angle_deg": 2.220326903580713e-50,
+          "re": 9.6233347868827899,
+          "im": 3.7292361341556265e-51,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 32.862011885362193,
+          "re": 0.83997981422480394,
+          "im": 0.54261764779157695,
+          "krein": 1
+        }
+      ],
+      "T_inv": 4.061826743232154,
+      "stable_pairs": 1,
+      "quartets": 1,
+      "max_mod": 196.91194557437242
+    }
+  },
+  {
+    "name": "T49_dir1_quartet_to_real",
+    "branch": "T49_dir1_up",
+    "block": "even",
+    "kind": "disc",
+    "mu": 2.4528724147238581,
+    "last_step": 1.9495516312417749e-12,
+    "residual": -1.7572121415132032,
+    "iterations": 5,
+    "point": {
+      "file": "T49_dir1_up_T49_dir1_quartet_to_real_x.json",
+      "mu": 2.4528724147238581,
+      "c2_residual": 2.5515916455577855e-29,
+      "symp_M10": 4.768503415146055e-30,
+      "d_min_norm": 0.031194025408407877,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 233.34269128839705,
+          "angle_deg": -3.2030388436305585e-06,
+          "re": 233.34269128839668,
+          "im": -1.3044690384278208e-05,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 233.34269128839705,
+          "angle_deg": 3.2030388436305585e-06,
+          "re": 233.34269128839668,
+          "im": 1.3044690384278208e-05,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "real",
+          "modulus": 7.8062942823690369,
+          "angle_deg": 2.1210618957503375e-50,
+          "re": 7.8062942823690369,
+          "im": 2.8898521828411628e-51,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 195.16664186377568,
+          "angle_deg": -5.6746232903056105e-52,
+          "re": 195.16664186377568,
+          "im": -1.9329472097644489e-51,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 68.314606762283645,
+          "re": 0.36950987583159162,
+          "im": 0.92922680313415507,
+          "krein": 1
+        }
+      ],
+      "T_inv": 3.7332309082863886,
+      "stable_pairs": 1,
+      "quartets": 1,
+      "max_mod": 233.34269128839705
+    }
+  },
+  {
+    "name": "T49_dir2_krein",
+    "branch": "T49_dir2_up",
+    "block": "odd",
+    "kind": "disc",
+    "mu": 1.0199245959809748,
+    "last_step": 1.8740564655672642e-12,
+    "residual": -2.8961313637722371e-11,
+    "iterations": 6,
+    "point": {
+      "file": "T49_dir2_up_T49_dir2_krein_x.json",
+      "mu": 1.0199245959809748,
+      "c2_residual": 6.7612215173777289e-26,
+      "symp_M10": 1.1596224162545746e-22,
+      "d_min_norm": 0.00011963964278793488,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 192.92965922556107,
+          "angle_deg": 72.301035146464713,
+          "re": 58.653674226478252,
+          "im": 183.79771464472915,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 192.92965922556107,
+          "angle_deg": -72.301035146464713,
+          "re": 58.653674226478252,
+          "im": -183.79771464472915,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 61.901570228069417,
+          "re": 0.47098770578254601,
+          "im": 0.88213977407307387,
+          "krein": 1
+        },
+        {
+          "block": "odd",
+          "type": "complex",
+          "modulus": 1.0000014204089342,
+          "angle_deg": 71.29596580586427,
+          "re": 0.3206801383347333,
+          "im": 0.94718904644083712,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "complex",
+          "modulus": 1.0000014204089342,
+          "angle_deg": -71.29596580586427,
+          "re": 0.3206801383347333,
+          "im": -0.94718904644083712,
+          "krein": null
+        }
+      ],
+      "T_inv": 4.1303017244031262,
+      "stable_pairs": 1,
+      "quartets": 2,
+      "max_mod": 192.92965922556107
+    }
+  },
+  {
+    "name": "T49_dir2_krein_down",
+    "branch": "T49_dir2_down",
+    "block": "odd",
+    "kind": "disc",
+    "mu": 0.98046463820702379,
+    "last_step": 7.8214101861817653e-12,
+    "residual": -1.257283454432564e-10,
+    "iterations": 5,
+    "point": {
+      "file": "T49_dir2_down_T49_dir2_krein_down_x.json",
+      "mu": 0.98046463820702379,
+      "c2_residual": 5.3831066974044278e-26,
+      "symp_M10": 1.9759149217190315e-22,
+      "d_min_norm": 0.00011963960014375661,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 192.92965922556093,
+          "angle_deg": -72.301035146467214,
+          "re": 58.653674226470201,
+          "im": -183.79771464473157,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 192.92965922556093,
+          "angle_deg": 72.301035146467214,
+          "re": 58.653674226470201,
+          "im": 183.79771464473157,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 61.901570228256723,
+          "re": 0.4709877057796622,
+          "im": 0.88213977407461364,
+          "krein": 1
+        },
+        {
+          "block": "odd",
+          "type": "complex",
+          "modulus": 1.0000029595194688,
+          "angle_deg": -71.295965806327587,
+          "re": 0.32068063188855211,
+          "im": -0.94719050426999929,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "complex",
+          "modulus": 1.0000029595194688,
+          "angle_deg": 71.295965806327587,
+          "re": 0.32068063188855211,
+          "im": 0.94719050426999929,
+          "krein": null
+        }
+      ],
+      "T_inv": 4.1303017244031279,
+      "stable_pairs": 1,
+      "quartets": 2,
+      "max_mod": 192.92965922556093
+    }
+  },
+  {
+    "name": "T43_dir1_quartet_to_real",
+    "branch": "T43_dir1_up",
+    "block": "odd",
+    "kind": "disc",
+    "mu": 1.30158321518521,
+    "last_step": 3.8147263126120379e-12,
+    "residual": 1.2532482914832664e-14,
+    "iterations": 5,
+    "point": {
+      "file": "T43_dir1_up_T43_dir1_quartet_to_real_x.json",
+      "mu": 1.30158321518521,
+      "c2_residual": 1.4503031064459312e-25,
+      "symp_M10": 7.0626173510184442e-25,
+      "d_min_norm": 0.0011407483973746213,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.459715203690763,
+          "angle_deg": -82.126744119291303,
+          "re": 12.528351908812612,
+          "im": -90.597571179304651,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.459715203690763,
+          "angle_deg": 82.126744119291303,
+          "re": 12.528351908812612,
+          "im": 90.597571179304651,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "real",
+          "modulus": 6.0828980515971756,
+          "angle_deg": -1.194534109323742e-48,
+          "re": 6.0828980515971756,
+          "im": -1.2681962385227106e-49,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 2.0830960203532927,
+          "angle_deg": -5.1127055134845684e-43,
+          "re": 2.0830960203532927,
+          "im": -1.8588204225315188e-44,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 2.0830958748800441,
+          "angle_deg": 5.1127048419322664e-43,
+          "re": 2.0830958748800441,
+          "im": 1.8588200485651065e-44,
+          "krein": null
+        }
+      ],
+      "T_inv": 3.5915800135530431,
+      "stable_pairs": 0,
+      "quartets": 1,
+      "max_mod": 91.459715203690763
+    }
+  },
+  {
+    "name": "T43_dir1_plus1_in",
+    "branch": "T43_dir1_up",
+    "block": "odd",
+    "kind": "+1",
+    "mu": 1.3228677511138238,
+    "last_step": 2.7505264732496926e-10,
+    "residual": -2.2571105957559785e-13,
+    "iterations": 7,
+    "point": {
+      "file": "T43_dir1_up_T43_dir1_plus1_in_x.json",
+      "mu": 1.3228677511138238,
+      "c2_residual": 3.2531996225299269e-14,
+      "symp_M10": 3.263352804515441e-25,
+      "d_min_norm": 0.0012926293668230236,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.295999240248577,
+          "angle_deg": -82.168424956608291,
+          "re": 12.440133590042418,
+          "im": -90.444472211060898,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.295999240248577,
+          "angle_deg": 82.168424956608291,
+          "re": 12.440133590042418,
+          "im": 90.444472211060898,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "real",
+          "modulus": 5.7816974137505044,
+          "angle_deg": 3.436301311202899e-49,
+          "re": 5.7816974137505044,
+          "im": 3.467559839955209e-50,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 3.9167189694986142,
+          "angle_deg": 0,
+          "re": 3.9167189694986142,
+          "im": 0,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 1.8471681468374152e-05,
+          "re": 0.99999999999994804,
+          "im": 3.2239166000274418e-07,
+          "krein": 0
+        }
+      ],
+      "T_inv": 3.589240596229351,
+      "stable_pairs": 1,
+      "quartets": 1,
+      "max_mod": 91.295999240248577
+    }
+  },
+  {
+    "name": "T43_dir1_plus1_out",
+    "branch": "T43_dir1_up",
+    "block": "odd",
+    "kind": "+1",
+    "mu": 1.3447929082109253,
+    "last_step": 1.900701818158268e-13,
+    "residual": -4.2436555964918845e-102,
+    "iterations": 9,
+    "point": {
+      "file": "T43_dir1_up_T43_dir1_plus1_out_x.json",
+      "mu": 1.3447929082109253,
+      "c2_residual": 1.2383564561800029e-25,
+      "symp_M10": 2.2027913241326287e-25,
+      "d_min_norm": 0.0014706156833953633,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.180580643667028,
+          "angle_deg": 82.211733972112995,
+          "re": 12.35612374837706,
+          "im": 90.339495750369679,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.180580643667028,
+          "angle_deg": -82.211733972112995,
+          "re": 12.35612374837706,
+          "im": -90.339495750369679,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "real",
+          "modulus": 5.459193679970582,
+          "angle_deg": 0,
+          "re": 5.459193679970582,
+          "im": 0,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 5.0643358641406646,
+          "angle_deg": -3.2283437512048469e-50,
+          "re": 5.0643358641406646,
+          "im": -2.8535115814713814e-51,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 1.0000000084614988,
+          "angle_deg": -5.2393570415476354e-42,
+          "re": 1.0000000084614988,
+          "im": -9.1444031836309142e-44,
+          "krein": null
+        }
+      ],
+      "T_inv": 3.5867302755888737,
+      "stable_pairs": 0,
+      "quartets": 1,
+      "max_mod": 91.180580643667028
+    }
+  },
+  {
+    "name": "T43_dir2_minus1",
+    "branch": "T43_dir2_up",
+    "block": "even",
+    "kind": "-1",
+    "mu": 1.1318978751856381,
+    "last_step": 8.3007689610781199e-10,
+    "residual": 3.8649141355054569e-06,
+    "iterations": 6,
+    "point": {
+      "file": "T43_dir2_up_T43_dir2_minus1_x.json",
+      "mu": 1.1318978751856381,
+      "c2_residual": 2.4135304018995276e-27,
+      "symp_M10": 4.9234879038303593e-24,
+      "d_min_norm": 0.0001422124085773568,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 95.665806355957429,
+          "angle_deg": -74.221422229432676,
+          "re": 26.013490628907391,
+          "im": -92.061092819036702,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 95.665806355957429,
+          "angle_deg": 74.221422229432676,
+          "re": 26.013490628907391,
+          "im": 92.061092819036702,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 179.99882935100857,
+          "re": -0.99999999979127319,
+          "im": 2.0431679284439521e-05,
+          "krein": 1
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 22.30990137492293,
+          "angle_deg": 0,
+          "re": 22.30990137492293,
+          "im": 0,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 3.0341846338904523,
+          "angle_deg": 180,
+          "re": -3.0341846338904523,
+          "im": 0,
+          "krein": null
+        }
+      ],
+      "T_inv": 3.60874081214472,
+      "stable_pairs": 1,
+      "quartets": 1,
+      "max_mod": 95.665806355957429
+    }
+  },
+  {
+    "name": "T43_dir1_min_max_mod",
+    "branch": "T43_dir1_up",
+    "mu": 1.3657392538200537,
+    "point": {
+      "file": "T43_dir1_up_min.json",
+      "mu": 1.3657392538200537,
+      "c2_residual": 3.3542117164237153e-26,
+      "symp_M10": 2.1429995576146102e-25,
+      "d_min_norm": 0.0016657373516606646,
+      "pairs": [
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.139323948402776,
+          "angle_deg": -82.255818093173403,
+          "re": 12.281052357380752,
+          "im": -90.308095554978763,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "complex",
+          "modulus": 91.139323948402776,
+          "angle_deg": 82.255818093173403,
+          "re": 12.281052357380752,
+          "im": 90.308095554978763,
+          "krein": null
+        },
+        {
+          "block": "even",
+          "type": "real",
+          "modulus": 5.1385302801895705,
+          "angle_deg": -1.2722898954835096e-48,
+          "re": 5.1385302801895705,
+          "im": -1.1410439318010303e-49,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 6.0844163921716099,
+          "angle_deg": 0,
+          "re": 6.0844163921716099,
+          "im": 0,
+          "krein": null
+        },
+        {
+          "block": "odd",
+          "type": "real",
+          "modulus": 1.3097610889343725,
+          "angle_deg": 0,
+          "re": 1.3097610889343725,
+          "im": 0,
+          "krein": null
+        }
+      ],
+      "T_inv": 3.5842422694464835,
+      "stable_pairs": 0,
+      "quartets": 1,
+      "max_mod": 91.139323948402776
+    }
+  },
+  {
+    "name": "T49_dir1_mirror",
+    "mu": 0.92000000000000004,
+    "max_rel_diff_b": 7.174513724206045e-17,
+    "rel_diff_T_inv": 4.4408920985006262e-16,
+    "rel_diff_d_min_norm": 5.2046579268605342e-09,
+    "same_type": [true, true]
+  },
+  {
+    "name": "T49_dir2_mirror",
+    "mu": 0.96999999999999997,
+    "max_rel_diff_b": 1.7936201880845449e-15,
+    "rel_diff_T_inv": 2.2204460492503131e-16,
+    "rel_diff_d_min_norm": 2.7422227177886782e-07,
+    "same_type": [true, true]
+  },
+  {
+    "name": "T43_dir1_mirror",
+    "mu": 0.95999999999999996,
+    "max_rel_diff_b": 1.3497504002066151e-16,
+    "rel_diff_T_inv": 2.2204460492503131e-16,
+    "rel_diff_d_min_norm": 1.7779939742723627e-08,
+    "same_type": [true, true]
+  },
+  {
+    "name": "T43_dir2_mirror",
+    "mu": 0.96999999999999997,
+    "max_rel_diff_b": 7.1076137601001272e-16,
+    "rel_diff_T_inv": 3.3306690738754696e-16,
+    "rel_diff_d_min_norm": 6.5335249654907557e-07,
+    "same_type": [true, true]
+  },
+  {
+    "name": "T43_dir1_fold",
+    "mu": 1.5086001272511211,
+    "fit_difference": 2.0163339886636322e-09
+  }
+]

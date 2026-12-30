@@ -1,0 +1,20 @@
+{
+ "445": {
+  "files": 445,
+  "changed": []
+ },
+ "575": {
+  "files": 575,
+  "changed": []
+ },
+ "baseline": {
+  "files": 627,
+  "changed": []
+ },
+ "new_files_by_folder": {
+  "solutions/catalog_merge": 90,
+  "solutions/d2_mass_bifurcation": 761,
+  "solutions/publication_gate": 13
+ },
+ "DMIN_TOL": "DMIN_TOL = 1e-4"
+}

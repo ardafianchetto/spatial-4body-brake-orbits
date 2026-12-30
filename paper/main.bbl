@@ -1,0 +1,201 @@
+\begin{thebibliography}{25}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Barutello et~al.(2026)Barutello, Canneori, Ciccarelli, Terracini,
+  Bergomi, Vertechi, and Ferrario]{Barutello2024}
+V.~Barutello, G.~M. Canneori, R.~Ciccarelli, S.~Terracini, M.~G. Bergomi,
+  P.~Vertechi, and D.~L. Ferrario.
+\newblock Equivariant optimisation for the gravitational {$n$}-body problem: a
+  computational factory of symmetric orbits.
+\newblock \emph{Commun. Nonlinear Sci. Numer. Simul.}, 152:\penalty0 109180,
+  2026.
+\newblock \doi{10.1016/j.cnsns.2025.109180}.
+\newblock arXiv:2410.17861.
+
+\bibitem[Berti et~al.(2026)Berti, Canneori, Ciccarelli, De~Blasi, Introna, and
+  Polimeni]{Berti2025}
+D.~Berti, G.~M. Canneori, R.~Ciccarelli, I.~De~Blasi, M.~Introna, and
+  D.~Polimeni.
+\newblock Symmetric solutions of the {$n$}-body problem: a numerical study of
+  {F}loquet multipliers and {M}orse indices.
+\newblock \emph{Astron. Comput.}, 55:\penalty0 101085, 2026.
+\newblock \doi{10.1016/j.ascom.2026.101085}.
+\newblock arXiv:2511.17234.
+
+\bibitem[Chen(2013)]{Chen2013}
+N.-C. Chen.
+\newblock Periodic brake orbits in the planar isosceles three-body problem.
+\newblock \emph{Nonlinearity}, 26\penalty0 (10):\penalty0 2875--2898, 2013.
+\newblock \doi{10.1088/0951-7715/26/10/2875}.
+
+\bibitem[Chen(2014)]{Chen2014}
+N.-C. Chen.
+\newblock Symmetric periodic orbits in three sub-problems of the {$N$}-body
+  problem.
+\newblock \emph{Discrete Contin. Dyn. Syst. Ser. B}, 19\penalty0 (6):\penalty0
+  1523--1548, 2014.
+\newblock \doi{10.3934/dcdsb.2014.19.1523}.
+\newblock arXiv:1311.4209.
+
+\bibitem[Delgado and Vidal(1999)]{DelgadoVidal1999}
+J.~Delgado and C.~Vidal.
+\newblock The tetrahedral 4-body problem.
+\newblock \emph{J. Dyn. Differ. Equ.}, 11:\penalty0 735--780, 1999.
+\newblock \doi{10.1023/A:1022667613764}.
+
+\bibitem[Fa{\ss}bender et~al.(1999)Fa{\ss}bender, Mackey, Mackey, and
+  Xu]{Fassbender1999}
+H.~Fa{\ss}bender, D.~S. Mackey, N.~Mackey, and H.~Xu.
+\newblock Hamiltonian square roots of skew-{H}amiltonian matrices.
+\newblock \emph{Linear Algebra Appl.}, 287\penalty0 (1--3):\penalty0 125--159,
+  1999.
+\newblock \doi{10.1016/S0024-3795(98)10137-4}.
+
+\bibitem[Ferrario and Portaluri(2008)]{FerrarioPortaluri2008}
+D.~Ferrario and A.~Portaluri.
+\newblock On the dihedral n-body problem.
+\newblock \emph{Nonlinearity}, 21:\penalty0 1307--1321, 2008.
+\newblock arXiv:0707.3598.
+
+\bibitem[Ferrario and Portaluri(2013)]{FerrarioPortaluri2011}
+D.~Ferrario and A.~Portaluri.
+\newblock Dynamics of the dihedral four-body problem.
+\newblock \emph{Discrete Contin. Dyn. Syst. Ser. S}, 6\penalty0 (4):\penalty0
+  925--974, 2013.
+\newblock \doi{10.3934/dcdss.2013.6.925}.
+\newblock arXiv:1112.4623.
+
+\bibitem[Frauenfelder and Moreno(2023)]{FrauenfelderMoreno2023}
+U.~Frauenfelder and A.~Moreno.
+\newblock On doubly symmetric periodic orbits.
+\newblock \emph{Celest. Mech. Dyn. Astron.}, 135\penalty0 (2):\penalty0 20,
+  2023.
+\newblock \doi{10.1007/s10569-023-10135-6}.
+\newblock arXiv:2301.01803.
+
+\bibitem[Hairer et~al.(1993)Hairer, N{\o}rsett, and
+  Wanner]{HairerNorsettWanner1993}
+E.~Hairer, S.~P. N{\o}rsett, and G.~Wanner.
+\newblock \emph{Solving Ordinary Differential Equations {I}: Nonstiff
+  Problems}, volume~8 of \emph{Springer Series in Computational Mathematics}.
+\newblock Springer, Berlin, 2nd revised edition, 1993.
+\newblock ISBN 978-3-540-56670-0.
+\newblock \doi{10.1007/978-3-540-78862-1}.
+
+\bibitem[Hida et~al.(2001)Hida, Li, and Bailey]{HidaLiBailey2001}
+Y.~Hida, X.~S. Li, and D.~H. Bailey.
+\newblock Algorithms for quad-double precision floating point arithmetic.
+\newblock In \emph{Proceedings 15th IEEE Symposium on Computer Arithmetic
+  (ARITH-15)}, pages 155--162, 2001.
+\newblock \doi{10.1109/ARITH.2001.930115}.
+
+\bibitem[Hristov et~al.(2024)Hristov, Hristova, Dmitra{\v s}inovi{\'c}, and
+  Tanikawa]{Hristov2024}
+I.~Hristov, R.~Hristova, V.~Dmitra{\v s}inovi{\'c}, and K.~Tanikawa.
+\newblock Three-body periodic collisionless equal-mass free-fall orbits
+  revisited.
+\newblock \emph{Celest. Mech. Dyn. Astron.}, 136\penalty0 (1):\penalty0 7,
+  2024.
+\newblock \doi{10.1007/s10569-023-10177-w}.
+\newblock arXiv:2308.16159.
+
+\bibitem[Hristov et~al.(2026)Hristov, Hristova, Montgomery, and
+  Trettel]{Hristov2026}
+I.~Hristov, R.~Hristova, R.~Montgomery, and S.~Trettel.
+\newblock Surveying three-body brake orbits, 2026.
+\newblock arXiv:2612.31057.
+
+\bibitem[Johansson(2017)]{Johansson2017}
+F.~Johansson.
+\newblock {Arb}: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock \emph{IEEE Trans. Comput.}, 66\penalty0 (8):\penalty0 1281--1292,
+  2017.
+\newblock \doi{10.1109/TC.2017.2690633}.
+
+\bibitem[Jorba and Zou(2005)]{JorbaZou2005}
+{\`A}.~Jorba and M.~Zou.
+\newblock A software package for the numerical integration of {ODE}s by means
+  of high-order {T}aylor methods.
+\newblock \emph{Exp. Math.}, 14\penalty0 (1):\penalty0 99--117, 2005.
+\newblock \doi{10.1080/10586458.2005.10128904}.
+
+\bibitem[Kapela et~al.(2021)Kapela, Mrozek, Wilczak, and
+  Zgliczy{\'n}ski]{Kapela2021}
+T.~Kapela, M.~Mrozek, D.~Wilczak, and P.~Zgliczy{\'n}ski.
+\newblock {CAPD::DynSys}: a flexible {C++} toolbox for rigorous numerical
+  analysis of dynamical systems.
+\newblock \emph{Commun. Nonlinear Sci. Numer. Simul.}, 101:\penalty0 105578,
+  2021.
+\newblock \doi{10.1016/j.cnsns.2020.105578}.
+
+\bibitem[Keller(1977)]{Keller1977}
+H.~B. Keller.
+\newblock Numerical solution of bifurcation and nonlinear eigenvalue problems.
+\newblock In P.~H. Rabinowitz, editor, \emph{Applications of Bifurcation
+  Theory}, pages 359--384. Academic Press, New York, 1977.
+\newblock Zbl 0581.65043.
+
+\bibitem[Lamb and Roberts(1998)]{LambRoberts1998}
+J.~S.~W. Lamb and J.~A.~G. Roberts.
+\newblock Time-reversal symmetry in dynamical systems: a survey.
+\newblock \emph{Physica D}, 112\penalty0 (1--2):\penalty0 1--39, 1998.
+\newblock \doi{10.1016/S0167-2789(97)00199-1}.
+
+\bibitem[Li and Liao(2019)]{LiLiao2019}
+X.~Li and S.~Liao.
+\newblock Collisionless periodic orbits in the free-fall three-body problem.
+\newblock \emph{New Astron.}, 70:\penalty0 22--26, 2019.
+\newblock \doi{10.1016/j.newast.2019.01.003}.
+
+\bibitem[Li and Liao(2026)]{LiLiao2026}
+X.~Li and S.~Liao.
+\newblock Discovery of massive three-dimensional periodic orbits for the
+  general three-body problem.
+\newblock \emph{Sci. China Phys. Mech. Astron.}, 69\penalty0 (11):\penalty0
+  119515, 2026.
+\newblock \doi{10.1007/s11433-026-3056-8}.
+\newblock arXiv:2508.08568.
+
+\bibitem[Meyer et~al.(2009)Meyer, Hall, and Offin]{MeyerHallOffin2009}
+K.~R. Meyer, G.~R. Hall, and D.~Offin.
+\newblock \emph{Introduction to {H}amiltonian Dynamical Systems and the
+  {N}-Body Problem}, volume~90 of \emph{Applied Mathematical Sciences}.
+\newblock Springer, New York, 2nd edition, 2009.
+\newblock ISBN 978-0-387-09723-7.
+\newblock \doi{10.1007/978-0-387-09724-4}.
+
+\bibitem[Montgomery(2019)]{Montgomery2019}
+R.~Montgomery.
+\newblock Oscillating about coplanarity in the 4 body problem.
+\newblock \emph{Invent. Math.}, 218:\penalty0 113--144, 2019.
+\newblock arXiv:1811.00608.
+
+\bibitem[Montgomery(2023)]{Montgomery2023}
+R.~Montgomery.
+\newblock Brake orbits fill the {N}-body {H}ill region.
+\newblock \emph{Regul. Chaotic Dyn.}, 28\penalty0 (4--5):\penalty0 374--394,
+  2023.
+\newblock \doi{10.1134/S1560354723520027}.
+
+\bibitem[Moore and Nauenberg(2006)]{MooreNauenberg2006}
+C.~Moore and M.~Nauenberg.
+\newblock New periodic orbits for the n-body problem.
+\newblock \emph{J. Comput. Nonlinear Dyn.}, 1\penalty0 (4):\penalty0 307--311,
+  2006.
+\newblock \doi{10.1115/1.2338323}.
+\newblock arXiv:math/0511219.
+
+\bibitem[Roberts(2007)]{Roberts2007}
+G.~E. Roberts.
+\newblock Linear stability analysis of the figure-eight orbit in the three-body
+  problem.
+\newblock \emph{Ergod. Theory Dyn. Syst.}, 27\penalty0 (6):\penalty0
+  1947--1963, 2007.
+\newblock \doi{10.1017/S0143385707000284}.
+
+\end{thebibliography}

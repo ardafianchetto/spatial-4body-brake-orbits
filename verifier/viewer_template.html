@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; overflow:hidden; background:#07090f; color:#d5dbe8; font:13px/1.5 system-ui,sans-serif; }
+  canvas { display:block; }
+  #hud { position:fixed; top:14px; left:16px; pointer-events:none; }
+  #hud h1 { margin:0 0 6px; font-size:14px; font-weight:600; overflow-wrap:anywhere; max-width:80vw; }
+  #hud dl:not([hidden]) { margin:0; display:grid; grid-template-columns:auto auto; gap:0 12px; justify-content:start; }
+  #hud dt { color:#8792a8; }
+  #hud dd { margin:0; font-family:ui-monospace,Consolas,monospace; font-variant-numeric:tabular-nums; }
+  #bar { position:fixed; left:0; right:0; bottom:0; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center;
+         padding:10px 16px; background:#0c101acc; }
+  #time { flex:1 1 200px; min-width:120px; }
+  #speed { width:100px; }
+  input { accent-color:#7aa8ff; }
+  label { display:flex; gap:8px; align-items:center; color:#8792a8; }
+  #speedv { width:3.6em; color:#d5dbe8; font-family:ui-monospace,Consolas,monospace; }
+  button { font:inherit; color:inherit; background:#1a2233; border:1px solid #2c3850; border-radius:6px;
+           padding:5px 12px; cursor:pointer; }
+  button:hover { background:#243049; }
+  #play { width:74px; }
+  :focus-visible { outline:2px solid #7aa8ff; outline-offset:2px; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="hud">
+  <h1>__TITLE__</h1>
+  <div id="loading">Loading three.js from jsDelivr (needs internet)...</div>
+  <dl id="stats" hidden>
+    <dt>t / T</dt><dd id="h-t"></dd>
+    <dt>max speed</dt><dd id="h-v"></dd>
+    <dt>min distance</dt><dd id="h-d"></dd>
+    <dt>T*</dt><dd id="h-T"></dd>
+    <dt>|dE/E|</dt><dd id="h-e"></dd>
+  </dl>
+</div>
+<div id="bar">
+  <button id="play">Pause</button>
+  <input id="time" type="range" min="0" max="1" step="any" value="0" aria-label="Time">
+  <label>Speed <input id="speed" type="range" min="-4" max="2" step="0.25" value="0"><span id="speedv">1.00x</span></label>
+  <button id="reset">Reset camera</button>
+</div>
+<script id="data" type="application/json">__DATA__</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
+
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const COLORS = [0xffb454, 0x4cc9f0, 0xff5d8f, 0x8ce99a];
+const LOOP_SECONDS = 12;          // wall time of one period at 1x
+const TRAIL = 0.22, SEG = 260;    // trail length (fraction of T) and segment count
+const N = D.t.length;
+
+// ---- trajectory lookup: cubic Hermite between stored samples
+function frameAt(t) {
+  let lo = 0, hi = N - 1;
+  while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (D.t[mid] <= t) lo = mid; else hi = mid; }
+  return lo;
+}
+function sample(t, out, vout) {   // out, vout: arrays of 12
+  const k = frameAt(t), h = D.t[k + 1] - D.t[k], s = Math.min(1, Math.max(0, (t - D.t[k]) / h));
+  const s2 = s * s, s3 = s2 * s;
+  const a = 2*s3 - 3*s2 + 1, b = (s3 - 2*s2 + s) * h, c = 3*s2 - 2*s3, d = (s3 - s2) * h;
+  for (let i = 0, p = 12*k; i < 12; i++, p++) {
+    out[i] = a*D.p[p] + b*D.v[p] + c*D.p[p+12] + d*D.v[p+12];
+    if (vout) vout[i] = (1 - s)*D.v[p] + s*D.v[p+12];
+  }
+  return s < 0.5 ? k : k + 1;
+}
+
+// ---- scene
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x07090f);
+
+const box = new THREE.Box3();
+for (let i = 0; i < D.p.length; i += 3) box.expandByPoint(new THREE.Vector3(D.p[i], D.p[i+1], D.p[i+2]));
+const center = box.getCenter(new THREE.Vector3());
+const radius = Math.max(box.getSize(new THREE.Vector3()).length() / 2, 1e-6);
+
+const camera = new THREE.PerspectiveCamera(45, 1, radius / 200, radius * 100);
+camera.up.set(0, 0, 1);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+function resetCamera() {
+  const fit = Math.max(1, 1 / camera.aspect);
+  camera.position.copy(center).add(new THREE.Vector3(1.6, -2.1, 1.2).multiplyScalar(radius * 0.95 * fit));
+  controls.target.copy(center);
+  controls.update();
+}
+
+const grid = new THREE.GridHelper(radius * 4, 16, 0x2a3650, 0x151c2b);
+grid.rotation.x = Math.PI / 2;    // xy-plane, z is up
+grid.position.set(center.x, center.y, box.min.z - radius * 0.15);
+scene.add(grid);
+
+const glowCanvas = document.createElement('canvas');
+glowCanvas.width = glowCanvas.height = 128;
+const g2d = glowCanvas.getContext('2d');
+const grad = g2d.createRadialGradient(64, 64, 0, 64, 64, 64);
+grad.addColorStop(0, 'rgba(255,255,255,0.9)');
+grad.addColorStop(0.25, 'rgba(255,255,255,0.28)');
+grad.addColorStop(1, 'rgba(255,255,255,0)');
+g2d.fillStyle = grad; g2d.fillRect(0, 0, 128, 128);
+const glow = new THREE.CanvasTexture(glowCanvas);
+
+const lineMaterials = [];
+function fatLine(points, colors, options) {
+  const geometry = new LineGeometry();
+  geometry.setPositions(points);
+  if (colors) geometry.setColors(colors);
+  const material = new LineMaterial({ transparent: true, depthWrite: false, vertexColors: !!colors, ...options });
+  lineMaterials.push(material);
+  const line = new Line2(geometry, material);
+  line.frustumCulled = false;
+  scene.add(line);
+  return line;
+}
+
+const mMax = Math.max(...D.masses);
+const bodies = COLORS.map((hex, b) => {
+  const color = new THREE.Color(hex), size = radius * 0.035 * Math.cbrt(D.masses[b] / mMax);
+  const star = new THREE.Mesh(new THREE.SphereGeometry(size, 32, 20), new THREE.MeshBasicMaterial({ color }));
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glow, color, blending: THREE.AdditiveBlending, depthWrite: false }));
+  halo.scale.setScalar(size * 8);
+  star.add(halo);
+  scene.add(star);
+
+  const path = [];
+  for (let k = 0; k < N; k++) path.push(...D.p.slice(12*k + 3*b, 12*k + 3*b + 3));
+  fatLine(path, null, { color: hex, linewidth: 1.2, opacity: 0.22 });
+
+  const fade = [];                // MAX blending: black = transparent, overlaps do not saturate
+  for (let i = 0; i <= SEG; i++) { const f = (i / SEG) ** 1.6; fade.push(color.r*f, color.g*f, color.b*f); }
+  const trail = fatLine(new Float32Array(3 * (SEG + 1)), fade, {
+    linewidth: 3.2, blending: THREE.CustomBlending, blendEquation: THREE.MaxEquation,
+    blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor });
+  return { star, trail };
+});
+
+// ---- per-frame update
+const now = new Array(12), vnow = new Array(12), past = new Array(12);
+const trailPts = bodies.map(() => new Float32Array(3 * (SEG + 1)));
+function render(t) {
+  const k = sample(t, now, vnow);
+  bodies.forEach(({ star }, b) => star.position.set(now[3*b], now[3*b+1], now[3*b+2]));
+  for (let i = 0; i <= SEG; i++) {
+    let u = t - TRAIL * D.T * (1 - i / SEG);
+    if (u < 0) u = D.periodic ? u + D.T : 0;
+    sample(u, past, null);
+    for (let b = 0; b < 4; b++) for (let c = 0; c < 3; c++) trailPts[b][3*i + c] = past[3*b + c];
+  }
+  bodies.forEach(({ trail }, b) => {
+    const buffer = trail.geometry.attributes.instanceStart.data, q = trailPts[b];
+    for (let i = 0; i < SEG; i++) for (let c = 0; c < 6; c++) buffer.array[6*i + c] = q[3*i + c];
+    buffer.needsUpdate = true;
+  });
+
+  let v = 0, d = Infinity;
+  for (let a = 0; a < 4; a++) {
+    v = Math.max(v, Math.hypot(vnow[3*a], vnow[3*a+1], vnow[3*a+2]));
+    for (let b = a + 1; b < 4; b++)
+      d = Math.min(d, Math.hypot(now[3*a]-now[3*b], now[3*a+1]-now[3*b+1], now[3*a+2]-now[3*b+2]));
+  }
+  $('h-t').textContent = (t / D.T).toFixed(4);
+  $('h-v').textContent = v.toFixed(5);
+  $('h-d').textContent = d.toFixed(5);
+  $('h-e').textContent = D.dE[k].toExponential(2);
+}
+
+// ---- controls
+let phase = 0, playing = true, rate = 1, last = performance.now();
+function setPlaying(p) { playing = p; $('play').textContent = p ? 'Pause' : 'Play'; }
+$('play').onclick = () => setPlaying(!playing);
+$('time').oninput = e => { phase = +e.target.value; setPlaying(false); };
+$('speed').oninput = e => { rate = 2 ** +e.target.value; $('speedv').textContent = rate.toFixed(2) + 'x'; };
+$('reset').onclick = resetCamera;
+addEventListener('keydown', e => {
+  if (e.code === 'Space' && e.target.tagName !== 'BUTTON') { e.preventDefault(); setPlaying(!playing); }
+});
+function resize() {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  lineMaterials.forEach(mat => mat.resolution.set(innerWidth, innerHeight));
+}
+addEventListener('resize', resize);
+resize();
+resetCamera();
+$('h-T').textContent = D.Tstar.toFixed(6);
+$('loading').remove();
+$('stats').hidden = false;
+
+renderer.setAnimationLoop(ms => {
+  const dt = Math.min(0.1, Math.max(0, (ms - last) / 1000));
+  last = ms;
+  if (playing) { phase = (phase + dt * rate / LOOP_SECONDS) % 1; $('time').value = phase; }
+  render(phase * D.T);
+  controls.update();
+  renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>

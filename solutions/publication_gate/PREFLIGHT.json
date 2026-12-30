@@ -1,0 +1,52 @@
+{
+ "passed": true,
+ "date": "2026-12-31 01:24",
+ "orbits": 68,
+ "addendum": 1,
+ "extra": 6,
+ "frozen_unchanged": {
+  "445": 445,
+  "575": 575,
+  "627": 627
+ },
+ "manifest_sha256": "ae5fbd42612ba3f2d307fc00c1777476445f34f7a304057e1e0a916cf851c6c2",
+ "extra_manifest_sha256": "1153cca57334bad8b60d258175f146ce05d11adbd1a2ff1795cc723d672d7516",
+ "paper_checked": true,
+ "problems": {
+  "files": [],
+  "judge": [],
+  "dedup": [],
+  "spectra": [],
+  "extra": [],
+  "selftest": [],
+  "frozen": [],
+  "gbs24": [],
+  "rendered": [],
+  "paper": []
+ },
+ "closest_distinct_pair": {
+  "d": 0.0036409511394683426,
+  "pair": [
+   "d2_m1_T32.65472479_d0.00035",
+   "d2_m1_T33.26610103_d0.00167"
+  ]
+ },
+ "gbs24_confirmed": {
+  "c2_m1_T32.89681623_d0.00254": true,
+  "d2_m1_T32.65472479_d0.00035": true,
+  "d2_m1_T32.72684466_d0.00063": true,
+  "d2_m1_T33.01942211_d0.00020": true,
+  "d2_m1_T33.26610103_d0.00167": true,
+  "d2_m1_T33.27609369_d0.00014": true,
+  "d2_m1_T33.32666184_d0.00894": true,
+  "d2_m1_T33.40743880_d0.00286": true,
+  "d2_m1_T33.55389773_d0.00034": true,
+  "d2_m1_T33.63298829_d0.00091": true,
+  "d2_m1_T33.69275709_d0.00229": true,
+  "d2_m1_T33.69908807_d0.00014": true,
+  "d2_m1_T43.32138176_d0.00023": true,
+  "d2_m1_T49.56357649_d0.00012": true,
+  "d2_m1_T54.83913358_d0.00006": true
+ },
+ "wall_s": 135.4977584999997
+}

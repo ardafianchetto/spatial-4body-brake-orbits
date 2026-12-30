@@ -1,0 +1,23 @@
+{
+ "settings": {
+  "radius": "1e-20",
+  "dps": 45,
+  "order": 30,
+  "theta": 0.05,
+  "shift": 0,
+  "audit": true,
+  "out": "bound_audit.json"
+ },
+ "ball_constructor_encloses": true,
+ "coefficient_bounds": {
+  "checked": 186480,
+  "violations": 0,
+  "largest_ratio": 0.9935864110965476,
+  "states": 148
+ },
+ "box_enclosure": {
+  "starts": 8,
+  "outside": 0
+ },
+ "passed": true
+}

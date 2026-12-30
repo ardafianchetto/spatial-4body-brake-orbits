@@ -1,0 +1,2690 @@
+[
+  {
+    "file": "solutions/asymmetric_extreme/family_B/B_m1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0136486695747153e-15,
+    "smallest_rejected": 0.51668048379911402
+  },
+  {
+    "file": "solutions/asymmetric_extreme/orbits/asym_m004_s1p25.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.2099416197918166e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/orbits/asym_m005_s2p5.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 7.6896595579745346e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/orbits/asym_T55_s2p5.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 4.45226166713117e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/certified/orbits/asym_m004_10_09_08_07.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.6195494811777575e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/certified/orbits/asym_m005_10_09_08_07.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.8710590662641148e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/certified/orbits/bridge_m004_s0_1.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.6916737747248889e-16,
+    "smallest_rejected": 0.052919789883910273
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_001.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0404709722440588e-16,
+    "smallest_rejected": 0.029306850854226664
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_002.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.237947172763335e-16,
+    "smallest_rejected": 0.15563453477773892
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_003.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 7.0559727377460552e-15,
+    "smallest_rejected": 0.19511889740342883
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_004.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.2605070461138287e-16,
+    "smallest_rejected": 0.35404687471268076
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_005.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0077890021198757e-15,
+    "smallest_rejected": 0.48659295248638895
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_006.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 9.0471167314745972e-16,
+    "smallest_rejected": 0.30523035549596683
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T32.89681623_d0.00254.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.6583634933241784e-16,
+    "smallest_rejected": 0.0054527444524435443
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T32.94873067_d0.01108.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7772239894833365e-16,
+    "smallest_rejected": 0.018208547663619012
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.29983650_d0.00621.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8775575011717741e-15,
+    "smallest_rejected": 0.0067839597362201005
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.33831582_d0.00702.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.02841343423905102
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.45913386_d0.00886.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4998449174646039e-16,
+    "smallest_rejected": 0.073648027305197483
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.57898022_d0.00256.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.1868196797010497e-16,
+    "smallest_rejected": 0.11485132707895564
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.57938806_d0.00660.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.6806143096802606e-16,
+    "smallest_rejected": 0.013323963098892158
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.59019953_d0.00305.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.9364686280156153e-16,
+    "smallest_rejected": 0.0067723576148229379
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.70933146_d0.01921.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3606249148983825e-16,
+    "smallest_rejected": 0.11131182974990973
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.81564689_d0.02162.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1138016631127878e-16,
+    "smallest_rejected": 0.15392957785784514
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.92526647_d0.00890.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.8273960192929641e-16,
+    "smallest_rejected": 0.026565897785223138
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T33.97314405_d0.02577.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.0898290388478518e-16,
+    "smallest_rejected": 0.078711388616705749
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T34.18521131_d0.00593.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.165937622143462e-15,
+    "smallest_rejected": 0.11244561601702727
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T34.20728837_d0.00767.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.295815268852339e-15,
+    "smallest_rejected": 0.068449813274207863
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T34.92841164_d0.00386.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5108368095733414e-16,
+    "smallest_rejected": 0.1273787723266136
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T35.17851931_d0.00850.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2605418710725892e-16,
+    "smallest_rejected": 0.082916145080153492
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T35.19181920_d0.02996.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1138016631127878e-16,
+    "smallest_rejected": 0.14740182785907649
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T35.43691791_d0.05649.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5327080320384938e-16,
+    "smallest_rejected": 0.21370466337257674
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T35.88105020_d0.01258.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2703017450696591e-16,
+    "smallest_rejected": 0.024760064081748013
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T35.91737845_d0.00737.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.3633021048361517e-16,
+    "smallest_rejected": 0.31800507532886058
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T36.31330691_d0.00754.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2813847737465633e-16,
+    "smallest_rejected": 0.020174633210252861
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T36.53031067_d0.00174.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9626155733547189e-16,
+    "smallest_rejected": 0.024143041559473912
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T36.53709162_d0.05213.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9674758848653134e-16,
+    "smallest_rejected": 0.16021675956490872
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T36.68666655_d0.02776.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6157659914215092e-16,
+    "smallest_rejected": 0.3427670788441593
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T36.84712644_d0.00264.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.3439668903588075e-16,
+    "smallest_rejected": 0.054330134968930376
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T36.89955794_d0.00493.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6612118776349399e-16,
+    "smallest_rejected": 0.30727069434964294
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T37.07516865_d0.00219.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5131377543900074e-16,
+    "smallest_rejected": 0.35931312276966304
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T37.07944786_d0.00411.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.798766884999431e-16,
+    "smallest_rejected": 0.062506165606032518
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T37.30722909_d0.00576.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5018572262077836e-16,
+    "smallest_rejected": 0.066520546342357725
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T38.06691444_d0.03445.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4902799884605145e-16,
+    "smallest_rejected": 0.21202403226793878
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T38.89138007_d0.01734.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.7152228177742574e-16,
+    "smallest_rejected": 0.12796326996022614
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T38.91237741_d0.09344.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7568317189631741e-16,
+    "smallest_rejected": 0.3973524141312364
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T39.05357279_d0.01557.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.0607463520224546e-16,
+    "smallest_rejected": 0.22926955146890482
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T39.29142724_d0.00345.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4786969016138426e-16,
+    "smallest_rejected": 0.29486278598730281
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T40.40357594_d0.01232.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4219371797089426e-16,
+    "smallest_rejected": 0.04450412315124623
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T41.27337842_d0.00240.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.6111025347562034e-16,
+    "smallest_rejected": 0.15098548188728608
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T41.43914816_d0.00945.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6302709355362946e-16,
+    "smallest_rejected": 0.51668048379911413
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T42.36663018_d0.00196.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3086240022644773e-15,
+    "smallest_rejected": 0.13472586150090421
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T42.77859386_d0.00142.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.5352514793784149e-15,
+    "smallest_rejected": 0.14256341347772236
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T43.39557288_d0.04419.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0966145657678844e-15,
+    "smallest_rejected": 0.48194728736198567
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T43.39610660_d0.04693.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4666702832799591e-16,
+    "smallest_rejected": 0.5319823644132935
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T45.95098958_d0.00181.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.7485166373491886e-16,
+    "smallest_rejected": 0.18910698728716435
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T46.05903211_d0.00105.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2657225420658371e-16,
+    "smallest_rejected": 0.052688097635348048
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T48.74318489_d0.00265.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6835152910276398e-16,
+    "smallest_rejected": 0.32910253973906417
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T52.11948913_d0.00220.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8410966031475738e-16,
+    "smallest_rejected": 0.29869152841390034
+  },
+  {
+    "file": "solutions/certified/orbits/c2_m1_T55.38606029_d0.01143.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8292140419798367e-16,
+    "smallest_rejected": 0.45521214688415768
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/0312/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 8.9509041826236192e-16,
+    "smallest_rejected": 0.39329742444112831
+  },
+  {
+    "file": "solutions/d2_pilot/verified/polished/d2_m1_T33.01942211_d0.00020.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.8542889505965986e-16,
+    "smallest_rejected": 0.0035032592096955707
+  },
+  {
+    "file": "solutions/d2_pilot/verified/polished/d2_m1_T33.40743880_d0.00286.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 5.7152228177742574e-16,
+    "smallest_rejected": 0.0034785185934493299
+  },
+  {
+    "file": "solutions/d2_pilot/verified/polished/d2_m1_T33.55389773_d0.00034.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.2548736224414669e-16,
+    "smallest_rejected": 0.0025751917757644372
+  },
+  {
+    "file": "solutions/d2_pilot/verified_relabel/polished/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 8.9509041826236192e-16,
+    "smallest_rejected": 0.39329742444112831
+  },
+  {
+    "file": "solutions/polished/asym_m005_10_09_08_07_hp.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.8710590662641148e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/polished/bridge_m004_s0_1_hp.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.6916737747248889e-16,
+    "smallest_rejected": 0.052919789883910273
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T32.89681623_d0.00254.json",
+    "precision": "hp",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.6583634933241784e-16,
+    "smallest_rejected": 0.0054527444524435443
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T32.94873067_d0.01108.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7772239894833365e-16,
+    "smallest_rejected": 0.018208547663619012
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.33831582_d0.00702.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.02841343423905102
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.45913386_d0.00886.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4998449174646039e-16,
+    "smallest_rejected": 0.073648027305197483
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.57898022_d0.00256.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.1868196797010497e-16,
+    "smallest_rejected": 0.11485132707895564
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.57938806_d0.00660.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.6806143096802606e-16,
+    "smallest_rejected": 0.013323963098892158
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.70933146_d0.01921.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3606249148983825e-16,
+    "smallest_rejected": 0.11131182974990973
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.81564689_d0.02162.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1138016631127878e-16,
+    "smallest_rejected": 0.15392957785784514
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T33.97314405_d0.02577.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.0898290388478518e-16,
+    "smallest_rejected": 0.078711388616705749
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T34.18521131_d0.00593.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.165937622143462e-15,
+    "smallest_rejected": 0.11244561601702727
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T34.20728837_d0.00767.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.295815268852339e-15,
+    "smallest_rejected": 0.068449813274207863
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T34.92841164_d0.00386.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5108368095733414e-16,
+    "smallest_rejected": 0.1273787723266136
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T35.17851931_d0.00850.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2605418710725892e-16,
+    "smallest_rejected": 0.082916145080153492
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T35.19181920_d0.02996.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1138016631127878e-16,
+    "smallest_rejected": 0.14740182785907649
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T35.43691791_d0.05649.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5327080320384938e-16,
+    "smallest_rejected": 0.21370466337257674
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T35.88105020_d0.01258.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2703017450696591e-16,
+    "smallest_rejected": 0.024760064081748013
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T35.91737845_d0.00737.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.3633021048361517e-16,
+    "smallest_rejected": 0.31800507532886058
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T36.84712644_d0.00264.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.3439668903588075e-16,
+    "smallest_rejected": 0.054330134968930376
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T36.89955794_d0.00493.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6612118776349399e-16,
+    "smallest_rejected": 0.30727069434964294
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T37.07516865_d0.00219.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5131377543900074e-16,
+    "smallest_rejected": 0.35931312276966304
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T37.07944786_d0.00411.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.798766884999431e-16,
+    "smallest_rejected": 0.062506165606032518
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T38.06691444_d0.03445.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4902799884605145e-16,
+    "smallest_rejected": 0.21202403226793878
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T38.89138007_d0.01734.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.7152228177742574e-16,
+    "smallest_rejected": 0.12796326996022614
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T38.91237741_d0.09344.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7568317189631741e-16,
+    "smallest_rejected": 0.3973524141312364
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T39.29142724_d0.00345.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4786969016138426e-16,
+    "smallest_rejected": 0.29486278598730281
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T40.40357594_d0.01232.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4219371797089426e-16,
+    "smallest_rejected": 0.04450412315124623
+  },
+  {
+    "file": "solutions/polished_m1/c2_m1_T41.27337842_d0.00240.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.6111025347562034e-16,
+    "smallest_rejected": 0.15098548188728608
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T32.94873067_d0.01108.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7772239894833365e-16,
+    "smallest_rejected": 0.018208547663619012
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T32.98472687_d0.00777.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0404709722440588e-16,
+    "smallest_rejected": 0.029306850854226664
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.29983650_d0.00621.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8775575011717741e-15,
+    "smallest_rejected": 0.0067839597362201005
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.33831582_d0.00702.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.02841343423905102
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.45913386_d0.00886.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4998449174646039e-16,
+    "smallest_rejected": 0.073648027305197483
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.57938806_d0.00660.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8048247013918662e-16,
+    "smallest_rejected": 0.013323963098892099
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.59019953_d0.00305.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.9364686280156153e-16,
+    "smallest_rejected": 0.0067723576148229379
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.70933146_d0.01921.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3606249148983825e-16,
+    "smallest_rejected": 0.11131182974990973
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.81564689_d0.02162.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1138016631127878e-16,
+    "smallest_rejected": 0.15392957785784514
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.92526647_d0.00890.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.8273960192929641e-16,
+    "smallest_rejected": 0.026565897785223138
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T33.97314405_d0.02577.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 9.1422185210727739e-16,
+    "smallest_rejected": 0.07871138861670586
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T34.18521131_d0.00593.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.165937622143462e-15,
+    "smallest_rejected": 0.11244561601702727
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T34.92841164_d0.00386.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.9642642895451016e-15,
+    "smallest_rejected": 0.12737877232661363
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T35.17851931_d0.00850.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2605418710725892e-16,
+    "smallest_rejected": 0.082916145080153492
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T35.19181920_d0.02996.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1138016631127878e-16,
+    "smallest_rejected": 0.14740182785907649
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T35.60024651_d0.02265.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.3179443405793343e-16,
+    "smallest_rejected": 0.15563453477773909
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T35.88105020_d0.01258.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2703017450696591e-16,
+    "smallest_rejected": 0.024760064081748013
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T35.91737845_d0.00737.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.3633021048361517e-16,
+    "smallest_rejected": 0.31800507532886058
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.20589102_d0.00484.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.9824834442967345e-15,
+    "smallest_rejected": 0.19511889740342883
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.31330691_d0.00754.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2813847737465633e-16,
+    "smallest_rejected": 0.020174633210252861
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.53031067_d0.00174.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9626155733547189e-16,
+    "smallest_rejected": 0.024143041559473912
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.53709162_d0.05213.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9674758848653134e-16,
+    "smallest_rejected": 0.16021675956490872
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.68666655_d0.02776.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6157659914215092e-16,
+    "smallest_rejected": 0.3427670788441593
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.84712644_d0.00264.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 7.4191022240286728e-16,
+    "smallest_rejected": 0.05433013496893041
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T36.89955794_d0.00493.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6612118776349399e-16,
+    "smallest_rejected": 0.30727069434964294
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T37.07516865_d0.00219.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.5767023727435193e-15,
+    "smallest_rejected": 0.35931312276966293
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T37.30722909_d0.00576.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5018572262077836e-16,
+    "smallest_rejected": 0.066520546342357725
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T38.89138007_d0.01734.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.7152228177742574e-16,
+    "smallest_rejected": 0.12796326996022614
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T38.91237741_d0.09344.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7568317189631741e-16,
+    "smallest_rejected": 0.3973524141312364
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T39.05357279_d0.01557.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.0607463520224546e-16,
+    "smallest_rejected": 0.22926955146890482
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T39.29142724_d0.00345.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4902799884605145e-16,
+    "smallest_rejected": 0.29486278598730292
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T39.91161444_d0.01100.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.2605070461138223e-16,
+    "smallest_rejected": 0.35404687471268076
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T40.40357594_d0.01232.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4219371797089426e-16,
+    "smallest_rejected": 0.04450412315124623
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T40.56659906_d0.01404.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0077890021198757e-15,
+    "smallest_rejected": 0.48659295248638895
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T41.27337842_d0.00240.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.2642609524273661e-16,
+    "smallest_rejected": 0.15098548188728608
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T41.43914816_d0.00945.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6302709355362946e-16,
+    "smallest_rejected": 0.51668048379911413
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T42.36663018_d0.00196.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3086240022644773e-15,
+    "smallest_rejected": 0.13472586150090421
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T42.77859386_d0.00142.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.5352514793784149e-15,
+    "smallest_rejected": 0.14256341347772236
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T42.78958813_d0.00210.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 9.0471167314745972e-16,
+    "smallest_rejected": 0.30523035549596683
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T43.39557288_d0.04419.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0966145657678844e-15,
+    "smallest_rejected": 0.48194728736198567
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T43.39610660_d0.04693.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4666702832799591e-16,
+    "smallest_rejected": 0.5319823644132935
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T45.95098958_d0.00181.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.7485166373491886e-16,
+    "smallest_rejected": 0.18910698728716435
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T46.05903211_d0.00105.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2657225420658371e-16,
+    "smallest_rejected": 0.052688097635348048
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T48.74318489_d0.00265.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6835152910276398e-16,
+    "smallest_rejected": 0.32910253973906417
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T52.11948913_d0.00220.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8410966031475738e-16,
+    "smallest_rejected": 0.29869152841390034
+  },
+  {
+    "file": "solutions/polished_m1_trig1/c2_m1_T55.38606029_d0.01143.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8292140419798367e-16,
+    "smallest_rejected": 0.45521214688415768
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_004_h12_mu0.32336297.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6441581770907819e-16,
+    "smallest_rejected": 0.39671426725899611
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_004_h12_mu0.93037491.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2021306439465015e-16,
+    "smallest_rejected": 0.24516160226234024
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_004_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.2605070461138253e-16,
+    "smallest_rejected": 0.35404687471268076
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_005_h12_mu0.34542047.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.3976865691736897e-16,
+    "smallest_rejected": 0.32654435013281968
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_005_h12_mu0.42780616.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.0550960861466745e-15,
+    "smallest_rejected": 0.3495155751076211
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_005_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0077890021198757e-15,
+    "smallest_rejected": 0.48659295248638895
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43a_h12_mu0.018460899.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0894286725029858e-16,
+    "smallest_rejected": 0.011045914988748374
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43a_h12_mu0.68478259.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5387895722583156e-15,
+    "smallest_rejected": 0.57249071460950141
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43a_h12_mu0.69267775.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 7.0640955735114595e-16,
+    "smallest_rejected": 0.57713388519422271
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43a_h34_mu0.97105094.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.8576114088871287e-16,
+    "smallest_rejected": 0.76757864819322807
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43a_h34_return1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.708818617308431e-16,
+    "smallest_rejected": 0.48194728736198578
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43b_h12_mu0.015321099.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8804233602234699e-16,
+    "smallest_rejected": 0.013958535474259499
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43b_h12_mu0.16593985.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6911552168311002e-16,
+    "smallest_rejected": 0.1622929693675963
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43b_h12_mu0.49033558.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 8.9434127132215101e-16,
+    "smallest_rejected": 0.44715177842435777
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43b_h34_mu0.66288096.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0758951301698007e-16,
+    "smallest_rejected": 0.91131709063240385
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43b_h34_mu0.73474152.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3986325689920107e-16,
+    "smallest_rejected": 0.88524099930535172
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T43b_h34_mu0.75030879.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.0487122939480227e-16,
+    "smallest_rejected": 0.88400958180424694
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h12_mu0.30430459.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0562657329293362e-16,
+    "smallest_rejected": 0.12310613502014511
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h12_mu0.88193898.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9285087821185981e-16,
+    "smallest_rejected": 0.52942176773367911
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8292140419798365e-16,
+    "smallest_rejected": 0.45521214688415768
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h34_mu0.97548694.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2633986948989007e-16,
+    "smallest_rejected": 0.61271088099192206
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h34_mu0.97555665.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5106275695511477e-16,
+    "smallest_rejected": 0.6143112447897261
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h34_mu0.99779826.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 7.9072472760336629e-17,
+    "smallest_rejected": 0.63603115335745553
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h34_return1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9626155733547189e-16,
+    "smallest_rejected": 0.47268452932402144
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h34_return2.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9626155733547189e-16,
+    "smallest_rejected": 0.47268452932402139
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/A_T55_h34_return3.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9424973712221419e-16,
+    "smallest_rejected": 0.45521214688415768
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_004_h12_mu0.83135627.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 5.0123603346658442e-16,
+    "smallest_rejected": 0.12141200846337719
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_004_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.2605070461138253e-16,
+    "smallest_rejected": 0.35404687471268076
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_004_h12_return1.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.8241383433170622e-16,
+    "smallest_rejected": 0.052919789883910252
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_005_h12_mu0.67528437.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.2487068343022356e-16,
+    "smallest_rejected": 0.31821166346503121
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_005_h12_mu0.91767415.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.2842672538610136e-16,
+    "smallest_rejected": 0.46129516106871993
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_005_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0077890021198757e-15,
+    "smallest_rejected": 0.48659295248638895
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h12_mu0.19703259.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.742325723448911e-15,
+    "smallest_rejected": 0.23413802504014494
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h12_mu0.19763048.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 4.5712514584740916e-16,
+    "smallest_rejected": 0.23344415165617738
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0966145657678844e-15,
+    "smallest_rejected": 0.48194728736198567
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h34_mu0.95097416.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.4062291842047221e-16,
+    "smallest_rejected": 0.53182438055888326
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h34_mu0.9928404.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 4.1457951714885727e-16,
+    "smallest_rejected": 0.52348776852900847
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h34_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1154379742333491e-16,
+    "smallest_rejected": 0.48194728736198555
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43a_h34_return1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.708818617308431e-16,
+    "smallest_rejected": 0.48194728736198578
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43b_h12_mu0.16348734.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.4805314752485309e-16,
+    "smallest_rejected": 0.25460867567804801
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43b_h12_mu0.25886021.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.83060593881747e-16,
+    "smallest_rejected": 0.27198952181958924
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43b_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4666702832799591e-16,
+    "smallest_rejected": 0.5319823644132935
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43b_h34_mu0.78311299.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 7.0667788601286394e-16,
+    "smallest_rejected": 0.36471367309794595
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43b_h34_mu0.78491461.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.9185556439503138e-16,
+    "smallest_rejected": 0.3625461381888202
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T43b_h34_mu0.79150356.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.4818285671965341e-15,
+    "smallest_rejected": 0.53550337070143728
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T55_h12_mu0.40825536.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.0688430113079398e-16,
+    "smallest_rejected": 0.45293154147855813
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T55_h12_mu1.json",
+    "precision": "hp",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8292140419798365e-16,
+    "smallest_rejected": 0.45521214688415768
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T55_h34_mu0.71728804.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.0635432688705488e-16,
+    "smallest_rejected": 0.50106529323081417
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T55_h34_mu0.71826267.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 4.6525064520939879e-16,
+    "smallest_rejected": 0.48591751906269781
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/orbits/B_T55_h34_mu0.94349656.json",
+    "precision": "hp",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.6433452112213395e-16,
+    "smallest_rejected": 0.47965200323299673
+  },
+  {
+    "file": "catalog/m1/orbits/c2_m1_001.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2704733472757906e-16,
+    "smallest_rejected": 0.029306850854227556
+  },
+  {
+    "file": "catalog/m1/orbits/c2_m1_002.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8831330596457502e-17,
+    "smallest_rejected": 0.31825992876205583
+  },
+  {
+    "file": "catalog/m1/orbits/c2_m1_003.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5685532472983479e-15,
+    "smallest_rejected": 0.22534715030131663
+  },
+  {
+    "file": "catalog/m1/orbits/c2_m1_004.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.1646072435698743e-16,
+    "smallest_rejected": 0.35404687471268148
+  },
+  {
+    "file": "catalog/m1/orbits/c2_m1_005.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 6.8583465096350928e-16,
+    "smallest_rejected": 0.48659295248639084
+  },
+  {
+    "file": "catalog/m1/orbits/c2_m1_006.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.7617343661374981e-16,
+    "smallest_rejected": 0.30523035549596661
+  },
+  {
+    "file": "solutions/asym_m004_10_09_08_07.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.2877472246012713e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asym_m005_10_09_08_07.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.4356343430860634e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/branches/A_s3_s0_1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 7.9382887186313872e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/branches/B_s3_partial.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.0110825152671372e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/branches/B_s3_s0_1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.1810655567030701e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/family_B/reverse_partial.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.3956776148459464e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/family_B/reverse_s0_1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.815438919242456e-16,
+    "smallest_rejected": 0.48659295248638995
+  },
+  {
+    "file": "solutions/asymmetric_extreme/seeds/asym_m004_s1p25.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 3.9178644255214178e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/seeds/asym_m005_s2p5.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.4473745375492291e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/asymmetric_extreme/seeds/asym_T55_s2p5.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 8.7359819973930066e-16,
+    "smallest_rejected": null
+  },
+  {
+    "file": "solutions/bridge_m004_s0_1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.1364755910069911e-16,
+    "smallest_rejected": 0.052919789883910127
+  },
+  {
+    "file": "solutions/c2_m1_T32.98472687_d0.00777.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2704733472757906e-16,
+    "smallest_rejected": 0.029306850854227556
+  },
+  {
+    "file": "solutions/c2_m1_T35.19181920_d0.02996.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.409158111366601e-16,
+    "smallest_rejected": 0.3155958397933803
+  },
+  {
+    "file": "solutions/d2_pilot/grid128/d2_m1_T33.01942211_d0.00020.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.4152622167509189e-16,
+    "smallest_rejected": 0.0035032592096954306
+  },
+  {
+    "file": "solutions/d2_pilot/grid128/d2_m1_T33.40743880_d0.00286.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 7.8504622934188758e-17,
+    "smallest_rejected": 0.0034785185934492592
+  },
+  {
+    "file": "solutions/d2_pilot/grid128/d2_m1_T33.55389773_d0.00034.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 0,
+    "smallest_rejected": 0.0025751917757648136
+  },
+  {
+    "file": "solutions/d2_pilot/grid128/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.2334185805537978e-16,
+    "smallest_rejected": 0.39329742444106286
+  },
+  {
+    "file": "solutions/d2_pilot/grid128/d2_m1_T49.56357649_d0.00012.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 0,
+    "smallest_rejected": 0.24762564862843706
+  },
+  {
+    "file": "solutions/d2_pilot/grid256/d2_m1_T33.01942211_d0.00020.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 3.6821932062951477e-16,
+    "smallest_rejected": 0.0035032592096955095
+  },
+  {
+    "file": "solutions/d2_pilot/grid256/d2_m1_T33.40743880_d0.00286.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 9.6148134319178191e-17,
+    "smallest_rejected": 0.0034785185934494158
+  },
+  {
+    "file": "solutions/d2_pilot/grid256/d2_m1_T33.55389773_d0.00034.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.2258604587745758e-16,
+    "smallest_rejected": 0.0025751917757655201
+  },
+  {
+    "file": "solutions/d2_pilot/grid256/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.1527756336890508e-16,
+    "smallest_rejected": 0.39329742444143712
+  },
+  {
+    "file": "solutions/d2_pilot/grid256/d2_m1_T49.56357649_d0.00012.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.24762564862833492
+  },
+  {
+    "file": "solutions/d2_pilot/grid256_trig025/d2_m1_T33.01942211_d0.00020.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.4152622167509189e-16,
+    "smallest_rejected": 0.0035032592096954306
+  },
+  {
+    "file": "solutions/d2_pilot/grid256_trig025/d2_m1_T33.40743880_d0.00286.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 7.8504622934188758e-17,
+    "smallest_rejected": 0.0034785185934492592
+  },
+  {
+    "file": "solutions/d2_pilot/grid256_trig025/d2_m1_T33.55389773_d0.00034.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 4.9065389333867974e-18,
+    "smallest_rejected": 0.0025751917757631652
+  },
+  {
+    "file": "solutions/d2_pilot/grid256_trig025/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.1527756336890508e-16,
+    "smallest_rejected": 0.39329742444143712
+  },
+  {
+    "file": "solutions/d2_pilot/grid256_trig025/d2_m1_T49.56357649_d0.00012.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.4946834900704541e-16,
+    "smallest_rejected": 0.24762564862881564
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/0213/raw/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.1527756336890508e-16,
+    "smallest_rejected": 0.39329742444143712
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/0213/raw/d2_m1_T49.56357649_d0.00012.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.24762564862833492
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/0312/raw/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.6243534171511178e-16,
+    "smallest_rejected": 0.39329742444143712
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/0312/raw/d2_m1_T49.56357649_d0.00012.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.24762564862833492
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/2301/raw/d2_m1_T43.32138176_d0.00023.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 1.1527756336890508e-16,
+    "smallest_rejected": 0.39329742444143712
+  },
+  {
+    "file": "solutions/d2_pilot/relabel/2301/raw/d2_m1_T49.56357649_d0.00012.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 8.7770836714417531e-17,
+    "smallest_rejected": 0.24762564862833492
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T32.89681623_d0.00254.json",
+    "precision": "64",
+    "spatial": "D2",
+    "spatial_at_half": "D2",
+    "largest_accepted": 2.0134070740166499e-16,
+    "smallest_rejected": 0.0054527444524434289
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T32.94873067_d0.01108.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.3307827642377141e-16,
+    "smallest_rejected": 0.055791439231902919
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T32.98472687_d0.00777.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2704733472757906e-16,
+    "smallest_rejected": 0.029306850854227556
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.33831582_d0.00702.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4497760273961934e-16,
+    "smallest_rejected": 0.028413434239052092
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.45913386_d0.00886.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.1884609469635781e-16,
+    "smallest_rejected": 0.07364802730519808
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.57898022_d0.00256.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.3915333440503888e-16,
+    "smallest_rejected": 0.11485132707900281
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.57938806_d0.00660.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.1717709448007059e-16,
+    "smallest_rejected": 0.055395259235577775
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.70933146_d0.01921.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5179965425786099e-16,
+    "smallest_rejected": 0.12392417468509871
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.81564689_d0.02162.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9004425999031727e-16,
+    "smallest_rejected": 0.20597433990871061
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T33.97314405_d0.02577.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7482028303652506e-16,
+    "smallest_rejected": 0.16778288043374862
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T34.18521131_d0.00593.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.9522923424616328e-15,
+    "smallest_rejected": 0.11244561601703097
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T34.20728837_d0.00767.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.366793615631886e-15,
+    "smallest_rejected": 0.068449813274226445
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T34.92841164_d0.00386.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7664154076836942e-16,
+    "smallest_rejected": 0.20236791024291784
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T35.17851931_d0.00850.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.8409926568336112e-16,
+    "smallest_rejected": 0.082916145080154352
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T35.19181920_d0.02996.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.409158111366601e-16,
+    "smallest_rejected": 0.3155958397933803
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T35.43691791_d0.05649.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6087959073327445e-16,
+    "smallest_rejected": 0.21370466337268951
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T35.60024651_d0.02265.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8831330596457502e-17,
+    "smallest_rejected": 0.31825992876205583
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T35.88105020_d0.01258.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6325354050243214e-16,
+    "smallest_rejected": 0.37196520360805596
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T35.91737845_d0.00737.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6650424244911331e-16,
+    "smallest_rejected": 0.31800507532885941
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T36.20589102_d0.00484.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5685532472983479e-15,
+    "smallest_rejected": 0.22534715030131663
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T36.84712644_d0.00264.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.0873764821711371e-16,
+    "smallest_rejected": 0.44375084407057175
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T36.89955794_d0.00493.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.2311685204305394e-16,
+    "smallest_rejected": 0.30727069434964327
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T37.07516865_d0.00219.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.8313334797583396e-16,
+    "smallest_rejected": 0.35931312276968014
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T37.07944786_d0.00411.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.2357685170611302e-17,
+    "smallest_rejected": 0.55365596318735621
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T38.06691444_d0.03445.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2541160590582729e-16,
+    "smallest_rejected": 0.21202403226789307
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T38.89138007_d0.01734.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.1371088186161235e-17,
+    "smallest_rejected": 0.51534471344600297
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T38.91237741_d0.09344.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5034130672796141e-16,
+    "smallest_rejected": 0.39735241413123212
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T39.29142724_d0.00345.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0903152541071687e-16,
+    "smallest_rejected": 0.53567597441875103
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T39.91161444_d0.01100.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.1646072435698743e-16,
+    "smallest_rejected": 0.35404687471268148
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T40.40357594_d0.01232.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 8.122765320053011e-17,
+    "smallest_rejected": 0.044504123151245342
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T40.56659906_d0.01404.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 6.8583465096350928e-16,
+    "smallest_rejected": 0.48659295248639084
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T41.27337842_d0.00240.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.8560035698435045e-16,
+    "smallest_rejected": 0.15098548188727656
+  },
+  {
+    "file": "solutions/raw_m1/c2_m1_T42.78958813_d0.00210.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.7617343661374981e-16,
+    "smallest_rejected": 0.30523035549596661
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T32.94873067_d0.01108.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.27448029366901e-16,
+    "smallest_rejected": 0.055791439231928829
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T32.98472687_d0.00777.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2704733472757906e-16,
+    "smallest_rejected": 0.029306850854227556
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.29983650_d0.00621.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.2111956551797164e-15,
+    "smallest_rejected": 0.0067839597362254166
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.33831582_d0.00702.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4497760273961934e-16,
+    "smallest_rejected": 0.028413434239052092
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.45913386_d0.00886.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8170301474191151e-16,
+    "smallest_rejected": 0.073648027305197886
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.57938806_d0.00660.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.2995952538961764e-16,
+    "smallest_rejected": 0.013323963098892385
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.59019953_d0.00305.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5209622032372523e-16,
+    "smallest_rejected": 0.0067723576148240629
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.70933146_d0.01921.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5179965425786099e-16,
+    "smallest_rejected": 0.12392417468509871
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.81564689_d0.02162.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 8.8346052896959348e-17,
+    "smallest_rejected": 0.20597433990871147
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.92526647_d0.00890.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.693488801334024e-16,
+    "smallest_rejected": 0.026565897785220532
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T33.97314405_d0.02577.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7160940415768697e-15,
+    "smallest_rejected": 0.078711388616706415
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T34.18521131_d0.00593.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.6916961222044605e-16,
+    "smallest_rejected": 0.11244561601706879
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T34.92841164_d0.00386.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.0204247295164389e-16,
+    "smallest_rejected": 0.12737877232660821
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T35.17851931_d0.00850.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.1375044806760245e-16,
+    "smallest_rejected": 0.082916145080155781
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T35.19181920_d0.02996.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.409158111366601e-16,
+    "smallest_rejected": 0.3155958397933803
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T35.60024651_d0.02265.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.3584877520909828e-16,
+    "smallest_rejected": 0.15563453477774364
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T35.88105020_d0.01258.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.5752278084026092e-17,
+    "smallest_rejected": 0.37196520360805541
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T35.91737845_d0.00737.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.6594884423842123e-16,
+    "smallest_rejected": 0.31800507532885902
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.20589102_d0.00484.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.3654209396751751e-15,
+    "smallest_rejected": 0.22534715030131952
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.31330691_d0.00754.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8008497657210709e-16,
+    "smallest_rejected": 0.3633255113705835
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.53031067_d0.00174.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.3510704175397604e-16,
+    "smallest_rejected": 0.02414304155950682
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.53709162_d0.05213.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7779544616887481e-16,
+    "smallest_rejected": 0.16021675956493489
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.68666655_d0.02776.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3937280543679384e-17,
+    "smallest_rejected": 0.34276707884416119
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.84712644_d0.00264.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6401420918781288e-16,
+    "smallest_rejected": 0.054330134968932152
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T36.89955794_d0.00493.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.010070986253117e-16,
+    "smallest_rejected": 0.30727069434964827
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T37.07516865_d0.00219.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9489140018770979e-16,
+    "smallest_rejected": 0.38730869053571937
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T37.30722909_d0.00576.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.8737460965554461e-16,
+    "smallest_rejected": 0.066520546342357378
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T38.89138007_d0.01734.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1843245306654118e-17,
+    "smallest_rejected": 0.51534471344600297
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T38.91237741_d0.09344.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.237591662541715e-16,
+    "smallest_rejected": 0.39735241413123612
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T39.05357279_d0.01557.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6716664575656077e-17,
+    "smallest_rejected": 0.51656718630701037
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T39.29142724_d0.00345.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.9756073990589387e-18,
+    "smallest_rejected": 0.29486278598713883
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T39.91161444_d0.01100.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.1411717334843122e-16,
+    "smallest_rejected": 0.35404687471268048
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T40.40357594_d0.01232.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.7672243896017063e-16,
+    "smallest_rejected": 0.044504123151246661
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T40.56659906_d0.01404.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.3101711539414801e-15,
+    "smallest_rejected": 0.48659295248638879
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T41.27337842_d0.00240.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8699277549678348e-16,
+    "smallest_rejected": 0.51347498611430142
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T41.43914816_d0.00945.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.5509517360222444e-17,
+    "smallest_rejected": 0.51668048379911391
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T42.36663018_d0.00196.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.1364026448615958e-16,
+    "smallest_rejected": 0.29770767277570054
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T42.77859386_d0.00142.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.7531494407132154e-15,
+    "smallest_rejected": 0.14256341347772328
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T42.78958813_d0.00210.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9946535319231859e-16,
+    "smallest_rejected": 0.30523035549596667
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T43.39557288_d0.04419.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.0574878510311914e-15,
+    "smallest_rejected": 0.48194728736204662
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T43.39610660_d0.04693.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 7.6776052948835239e-16,
+    "smallest_rejected": 0.53198236441332991
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T45.95098958_d0.00181.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.9744349262995932e-17,
+    "smallest_rejected": 0.18910698728715425
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T46.05903211_d0.00105.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2407981926100887e-16,
+    "smallest_rejected": 0.052688097635342858
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T48.74318489_d0.00265.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.0825731942634059e-16,
+    "smallest_rejected": 0.53748439646567781
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T52.11948913_d0.00220.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5154664855440201e-16,
+    "smallest_rejected": 0.42260501781593762
+  },
+  {
+    "file": "solutions/raw_m1_trig1/c2_m1_T55.38606029_d0.01143.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.8292193827043434e-16,
+    "smallest_rejected": 0.48700189744134981
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_004_h12/leg1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.1178854744019207e-14,
+    "smallest_rejected": 0.38571323427635951
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_005_h12/leg1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.5665633372348867e-15,
+    "smallest_rejected": 0.30914842588908048
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43a_h12/leg1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4226118255813745e-15,
+    "smallest_rejected": 0.36128362103223088
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43a_h12/leg2.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.8258748716946238e-16,
+    "smallest_rejected": 0.10757319872277603
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43a_h12/leg3.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 5.0066546860999379e-16,
+    "smallest_rejected": 0.03564319483431129
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43a_h12/leg4_partial.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.4699438296713867e-16,
+    "smallest_rejected": 0.0083259494964968896
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43a_h34/leg1_partial.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.318760722656445e-15,
+    "smallest_rejected": 0.50323446517209058
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43a_h34/leg1_s0_1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9335740323171539e-15,
+    "smallest_rejected": 0.52325055235080786
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43b_h12/leg1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 4.6412072481850046e-16,
+    "smallest_rejected": 0.29735594279582866
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43b_h12/leg2.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.1604280301790066e-16,
+    "smallest_rejected": 0.084883946541826072
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43b_h12/leg3.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.2484134732258269e-16,
+    "smallest_rejected": 0.036316085643833811
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T43b_h12/leg4_partial.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.6580331520723494e-16,
+    "smallest_rejected": 0.011399001484659416
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T55_h34/leg1_s0_1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.3624509441327738e-15,
+    "smallest_rejected": 0.47501463604859961
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T55_h34/leg1_s0_2.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.270701622973762e-15,
+    "smallest_rejected": 0.47268452932401561
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/A_T55_h34/leg1_s0_3.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 1.9443010902475311e-14,
+    "smallest_rejected": 0.45521214688414158
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_004_h12/leg1_partial.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.3677191798696551e-15,
+    "smallest_rejected": 0.35264234729827593
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_004_h12/leg1_s0_1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.1508161292404774e-16,
+    "smallest_rejected": 0.052919789883910065
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 4.8755297495348606e-16,
+    "smallest_rejected": 0.36593227350076207
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg2_partial.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 7.7443309700989512e-17,
+    "smallest_rejected": 0.36843115208117011
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg2_s0_1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.3024165939129838e-16,
+    "smallest_rejected": 0.42443929607259717
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg2_s0_2.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.19536777917256e-16,
+    "smallest_rejected": 0.36049517146194382
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg2_s0_3.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.1997497551478281e-16,
+    "smallest_rejected": 0.2653969694912317
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg3.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 2.4434548669411183e-15,
+    "smallest_rejected": 0.52325055235080908
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg3_s0_1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.9620213321935213e-16,
+    "smallest_rejected": 0.37223236748093447
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h12/leg3_s0_2.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.7764247878179431e-16,
+    "smallest_rejected": 0.35030682252275364
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h34/leg1_partial.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 1.3767643537150172e-16,
+    "smallest_rejected": 0.54654394509986459
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43a_h34/leg1_s0_1.json",
+    "precision": "64",
+    "spatial": "C2",
+    "spatial_at_half": "C2",
+    "largest_accepted": 3.5321352018762748e-15,
+    "smallest_rejected": 0.52325055235080731
+  },
+  {
+    "file": "solutions/stability_hunt/stage1_hierarchical/continuation/B_T43b_h12/leg1.json",
+    "precision": "64",
+    "spatial": "C1",
+    "spatial_at_half": "C1",
+    "largest_accepted": 2.1231768122512486e-16,
+    "smallest_rejected": 0.28170633694221808
+  }
+]

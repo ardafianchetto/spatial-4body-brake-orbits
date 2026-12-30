@@ -1,0 +1,99 @@
+{
+ "fixedpoint": {
+  "passed": true,
+  "seconds": 0.3,
+  "details": {
+   "samples": 15000,
+   "violations": 0
+  }
+ },
+ "kepler": {
+  "passed": true,
+  "seconds": 9.1,
+  "details": {
+   "steps": 2626,
+   "inside": 2626,
+   "max_radius": 1.1188939839926203e-19
+  }
+ },
+ "kepler_box": {
+  "passed": true,
+  "seconds": 11.4,
+  "details": {
+   "steps": 781,
+   "inside": 781,
+   "max_box_radius": 2.5756139191909777e-10
+  }
+ },
+ "homothetic": {
+  "passed": true,
+  "seconds": 1.6,
+  "details": {
+   "steps": 188,
+   "inside": 188,
+   "max_radius": 3.0023861123892683e-34,
+   "note": "overlap test, exact solution known to about 1e-32"
+  }
+ },
+ "identities": {
+  "passed": true,
+  "seconds": 44.3,
+  "details": {
+   "flow": true,
+   "scaling": true,
+   "symplectic": true,
+   "energy": true,
+   "ball_radii": [
+    6.298078952525024e-25,
+    1.1766602781112962e-23,
+    1.5265592557220375e-19
+   ],
+   "energy_value": "[-0.9999999999999999999973738 +/- 1.65e-27]",
+   "steps": 1622
+  }
+ },
+ "full24": {
+  "passed": true,
+  "seconds": 0.6,
+  "details": {
+   "t_end": 3.0,
+   "steps": 20,
+   "max_difference": 2.9647422445486855e-36,
+   "max_speed_component_at_end_24D": 0.13534016200038604
+  }
+ },
+ "full24_half": {
+  "passed": true,
+  "seconds": 37.0,
+  "details": {
+   "t_end": 16.66333092035863,
+   "steps": 1768,
+   "max_difference": 2.0115193384091427e-28,
+   "max_speed_component_at_end_24D": 8.671201541138386e-42
+  }
+ },
+ "accel": {
+  "passed": true,
+  "seconds": 0.0,
+  "details": {
+   "samples": 50,
+   "passed": 50
+  }
+ },
+ "broken": {
+  "passed": true,
+  "seconds": 1.9,
+  "details": {
+   "honest": {
+    "steps": 466,
+    "inside": 466,
+    "max_radius": 6.466013710570984e-09
+   },
+   "sabotaged": {
+    "steps": 466,
+    "inside": 13,
+    "max_radius": 6.394111902677376e-37
+   }
+  }
+ }
+}

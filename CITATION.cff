@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use the orbits or the programs, please cite this work."
+title: "Collisionless periodic brake orbits of the spatial four-body problem: a numerical catalogue, forced double Floquet multipliers, and symmetry-breaking mass families"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-31"
+authors:
+  - family-names: "Dirice"
+    given-names: "Arda"
+    affiliation: "Istanbul, Turkey"
+    orcid: "https://orcid.org/0009-0001-6356-2911"
+doi: "10.5281/zenodo.25804209"
+repository-code: "https://github.com/ardafianchetto/spatial-4body-brake-orbits"

@@ -1,0 +1,205 @@
+{
+  "title": "Verified Sub-Threshold Close-Approach Addendum (d_min < 1e-4)",
+  "in_main_catalogue": false,
+  "judge_verdict": "INVALID: d_min_norm is not > 1e-4; every other condition of verify_hp.py holds",
+  "orbit": {
+    "name": "d2_m1_T54.83913358_d0.00006",
+    "collection": "sub_threshold",
+    "file": "solutions/d2_scan_1024/rescue_T54/polished/d2_m1_T54.83913358_d0.00006.json",
+    "sha256": "a1d9221b60121bf7da35d1be99a99c74852f7744dfefa9ceec7bef14f52d884c",
+    "masses": [1, 1, 1, 1],
+    "equal_masses": true,
+    "judge": "INVALID",
+    "T": 17.408500579149958,
+    "T_star": 54.83913357753169,
+    "T_inv": 4.5699277981276403,
+    "d_min_norm": 5.9871274012571581e-05,
+    "planar_ratio": 0.44763103247107344,
+    "spatial_group": "D2",
+    "half_shift_symmetry": true,
+    "space_time_group": "D2d",
+    "half_shift_orders": [2, 2, 4, 4],
+    "stable_pairs": 3,
+    "krein_quartets": 0,
+    "multiplicity_2": 1,
+    "max_mod": 532.1888921446282,
+    "pairs": [
+      {
+        "type": "real",
+        "modulus": 532.1888921446282,
+        "angle_deg": -1.0276655563073493e-50
+      },
+      {
+        "type": "real",
+        "modulus": 217.14847682108874,
+        "angle_deg": -8.4513734935055409e-51
+      },
+      {
+        "type": "elliptic",
+        "modulus": 1,
+        "angle_deg": 64.784860387622672
+      },
+      {
+        "type": "elliptic",
+        "modulus": 1,
+        "angle_deg": 64.784860387622672
+      },
+      {
+        "type": "elliptic",
+        "modulus": 1,
+        "angle_deg": 92.580936880403769
+      }
+    ],
+    "g_squared_in_H": true
+  },
+  "report_50_digit": {
+    "name": "d2_m1_T54.83913358_d0.00006",
+    "status": "INVALID",
+    "T": 17.408500579149958,
+    "T_star": 54.83913357753169,
+    "T_inv": 4.5699277981276403,
+    "energy": -2.1489161949696607,
+    "closure_pos_err_hp": 5.4707922590834828e-27,
+    "closure_vel_err_hp": 1.5675307508175037e-26,
+    "brake_err_hp": 1.7830504117089327e-27,
+    "energy_rel_drift_hp": 4.8771955482594836e-30,
+    "com_err_hp": 1.0199467006225478e-32,
+    "initial_momentum_hp": 0,
+    "d_min_norm": 5.9871274012571581e-05,
+    "planar_ratio": 0.44763103247107344,
+    "max_tetra_volume_norm": 0.084023218040698996,
+    "is_3d_spatial": true,
+    "min_interior_speed": 0.80646083902178822,
+    "primitive_period": true,
+    "gbs_steps": 895,
+    "VALID_3D_BRAKE_HP": false,
+    "wall_s": 16.381524299969897
+  },
+  "brake_err_dd": 1.377e-27,
+  "complex_pairs": [
+    {
+      "type": "real",
+      "modulus": 532.1888921446282,
+      "angle_deg": -1.0276655563073493e-50,
+      "lambda": ["532.188892144628231595352", "-9.545418502972370620999401e-50"]
+    },
+    {
+      "type": "real",
+      "modulus": 217.14847682108874,
+      "angle_deg": -8.4513734935055409e-51,
+      "lambda": ["217.1484768210887421142524", "-3.203033271834308000092638e-50"]
+    },
+    {
+      "type": "elliptic",
+      "modulus": 1,
+      "angle_deg": 64.784860387622672,
+      "lambda": ["0.4260183646547370840387261", "0.9047145146270747549836915"]
+    },
+    {
+      "type": "elliptic",
+      "modulus": 1,
+      "angle_deg": 64.784860387622672,
+      "lambda": ["0.4260183646547370840387066", "0.9047145146270747549836995"]
+    },
+    {
+      "type": "elliptic",
+      "modulus": 1,
+      "angle_deg": 92.580936880403769,
+      "lambda": ["-0.04503061392796863939505183", "0.9989856074084702431631669"]
+    }
+  ],
+  "irrep_blocks": [
+    {
+      "irrep": "A",
+      "dim": 4,
+      "pairs": [
+        {
+          "type": "real",
+          "modulus": 532.1888921446282,
+          "angle_deg": -1.1544199057621913e-51,
+          "lambda": ["532.188892144628231595352", "-1.072276973868569108937069e-50"]
+        },
+        {
+          "type": "real",
+          "modulus": 217.14847682108874,
+          "angle_deg": -7.368627296913287e-52,
+          "lambda": ["217.1484768210887421142524", "-2.792677239728747793651948e-51"]
+        }
+      ],
+      "stable_pairs": 0,
+      "quartets": 0,
+      "n_doubles": 0
+    },
+    {
+      "irrep": "B1",
+      "dim": 2,
+      "pairs": [
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 64.784860387622672,
+          "lambda": ["0.4260183646547370840387084", "0.9047145146270747549836967"]
+        }
+      ],
+      "stable_pairs": 1,
+      "quartets": 0,
+      "n_doubles": 0
+    },
+    {
+      "irrep": "B2",
+      "dim": 2,
+      "pairs": [
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 64.784860387622672,
+          "lambda": ["0.4260183646547370840387244", "0.9047145146270747549836942"]
+        }
+      ],
+      "stable_pairs": 1,
+      "quartets": 0,
+      "n_doubles": 0
+    },
+    {
+      "irrep": "B3",
+      "dim": 2,
+      "pairs": [
+        {
+          "type": "elliptic",
+          "modulus": 1,
+          "angle_deg": 92.580936880403769,
+          "lambda": ["-0.04503061392796863939505183", "0.9989856074084702431631669"]
+        }
+      ],
+      "stable_pairs": 1,
+      "quartets": 0,
+      "n_doubles": 0
+    }
+  ],
+  "cross_check_24x24_GBS": {
+    "delta": 1.0000000000000001e-15,
+    "pair_moduli": [532.1888921446282, 217.14847682108874, 1, 1, 1],
+    "pairing_error": 1.4664639245384763e-21,
+    "rel_symp_err": 1.9218663601789604e-26,
+    "rel_symp_err_M10": 1.2571850614123559e-26,
+    "invariance_err": 1.7902995377777849e-25,
+    "n_elliptic_pairs": 3,
+    "n_hyperbolic_pairs": 2,
+    "n_loxodromic_quartets": 0,
+    "elliptic_angles_deg": [64.784860387622686, 64.784860387622686, 92.580936880403769],
+    "spectrum_warning": null,
+    "max_rel_diff": 0,
+    "same_type": true,
+    "confirmed": true,
+    "wall_s": 123.45089059998281
+  },
+  "symplectic_errors": {
+    "dd_M_t0": 1.6764520312748644e-24,
+    "dd_M10_t0": 4.0838285629691393e-24,
+    "dd_M_half": 2.0337423025715913e-24,
+    "GBS_M": 1.9218663601789604e-26,
+    "GBS_M10": 1.2571850614123559e-26,
+    "limit": 9.9999999999999992e-25
+  },
+  "evidence": "solutions/d2_scan_1024/rescue_T54/"
+}

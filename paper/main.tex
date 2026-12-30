@@ -1,0 +1,438 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,textwidth=6.6in,textheight=9.6in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Arda Dirice},pdftitle={Collisionless periodic brake orbits of the spatial four-body problem}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Numbers: generated files only, never typed here (checked by preflight.py --paper).
+\input{../solutions/publication_gate/tables/macros.tex}
+\input{../solutions/publication_gate/tables/macros_bifurcation.tex}
+\input{../solutions/publication_gate/macros_chirality.tex}
+\input{../solutions/publication_gate/macros_paper.tex}
+
+\newcommand{\Tinv}{T_{\mathrm{inv}}}
+\newcommand{\Sfour}{\mathfrak{S}_4}
+\newcommand{\orbA}{$T^*\!=\TstarA$}
+\newcommand{\orbB}{$T^*\!=\TstarB$}
+\newcommand{\orbC}{$T^*\!=\TstarC$}
+\newcommand{\maxlam}{\max|\lambda|}
+\DeclareMathOperator{\spn}{span}
+
+\hyphenation{multi-plier multi-pliers}
+\emergencystretch=1.5em
+\setlength{\belowcaptionskip}{3pt}
+\setlength{\extrarowheight}{1pt}
+
+\title{Collisionless periodic brake orbits of the spatial four-body problem:\\
+a numerical catalogue, forced double Floquet multipliers,\\ and symmetry-breaking mass families}
+\author{Arda Dirice\\ {\small Istanbul, Turkey}\\ {\small ORCID: \href{https://orcid.org/0009-0001-6356-2911}{0009-0001-6356-2911}}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+A brake orbit starts from rest and comes to rest again after half a period. We report \NOrbits{} such orbits of the spatial Newtonian four-body problem, \NEqualMass{} of them with equal masses. To our knowledge, they are the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions; Chen (2014) proved the existence of brake orbits with collisions in the tetrahedral subproblem, and a short concavity argument shows that collisions cannot be avoided there. Every orbit is accepted by an integrator that uses 50 digits and no symmetry assumption. For one orbit, with $T^*=\ProvenTstar$, we give a computer-assisted existence proof (CAPD::DynSys), which also covers its minimal period and the absence of collisions. All orbits are linearly unstable. An orbit with $T^*=T|E|^{3/2}=\TstarA$ has three of its five multiplier pairs on the unit circle, but $\maxlam=\MaxModA$. We prove that a symmetry $g$ of order four between the two rest points forces double Floquet multipliers: on the subspace odd under $g^2$ the characteristic polynomial is a perfect square. For four bodies in space this subspace has dimension four, so exactly one multiplier pair is doubled. If the symmetry has order two, a simple negative multiplier is impossible. We follow the two orbits with the smallest $\maxlam$ into the mass families $(1,1,m,m)$ and locate the changes of their stability type. No orbit computed on these families has more than three elliptic pairs.
+
+\medskip\noindent
+\textbf{Keywords:} four-body problem $\cdot$ brake orbits $\cdot$ free-fall orbits $\cdot$ periodic orbits $\cdot$ Floquet multipliers $\cdot$ Krein signature $\cdot$ space-time symmetry $\cdot$ computer-assisted proof
+\end{abstract}
+
+%-------------------------------------------------------------------------------------------------
+\section{Introduction}\label{sec:intro}
+
+A solution of the $N$-body problem that is at rest at one instant retraces its path backwards in time from there. If it comes to rest a second time, it is periodic and oscillates between two rest configurations. Such solutions are called brake orbits or periodic free-fall orbits. They have zero angular momentum. For three bodies they are known in large numbers~\cite{LiLiao2019,Hristov2024}; a recent survey finds hundreds of linearly stable collinear and nearly collinear ones with unequal masses~\cite{Hristov2026}. Chen~\cite{Chen2013} studies periodic brake orbits of the planar isosceles three-body problem. Li and Liao~\cite{LiLiao2026} give a large catalogue of periodic orbits of three bodies in space, about a fifth of them linearly stable; their search does not start from rest. For general $N$, Montgomery~\cite{Montgomery2023} studies how brake orbits fill the Hill region.
+
+Much less is known for four bodies in space. Chen~\cite{Chen2014} proves by shooting arguments that periodic brake orbits exist in the tetrahedral four-body problem with equal masses and in the $n$-pyramidal problem. These solutions pass through collisions (Lemma~\ref{lem:collision}); no initial data, periods or multipliers are given. Delgado and Vidal~\cite{DelgadoVidal1999} study the flow of the tetrahedral problem near total collision. The larger subproblem with the symmetry $D_2$, in which many of our orbits lie, was introduced by Ferrario and Portaluri~\cite{FerrarioPortaluri2008,FerrarioPortaluri2011}. The only published orbit with this symmetry and printed initial data that we found is that of Moore and Nauenberg~\cite{MooreNauenberg2006}. It is not a brake orbit: we recomputed it, and its speed never falls below $\MNSpeed$ times the root mean square. Its scaled period is $T^*=\MNTstar$, about half of the smallest value in our catalogue, $\TstarMin$. Barutello et al.~\cite{Barutello2024} provide software that computes symmetric $n$-body orbits by equivariant optimisation. It includes symmetries of brake type, but we found no four-body brake orbit among its examples. Finally, Montgomery~\cite{Montgomery2019} proves that every bounded zero-angular-momentum solution of the four-body problem is coplanar infinitely often. This applies to all orbits of this paper.
+
+To our knowledge, the orbits reported here are the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions. This statement rests on a search of the literature, not on a proof of priority. Our main results are the following.
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item A catalogue of \NOrbits{} orbits, each verified with 50 digits, and one further orbit below our limit for close approaches (Section~\ref{sec:catalogue}).
+\item A theorem on forced double multipliers (Theorem~\ref{thm:double}) and a proposition on negative multipliers (Proposition~\ref{prop:negative}). Both follow from a symmetry between the two rest points.
+\item The stability changes of two orbits along mass families $(1,1,m,m)$ (Section~\ref{sec:mass}).
+\item A computer-assisted existence proof (CAPD::DynSys) for one orbit of the catalogue, which also shows that it is free of collisions (Section~\ref{sec:proof}).
+\end{enumerate}
+
+\subsection*{Collisions in the tetrahedral and pyramidal subproblems}
+
+Chen's tetrahedral subproblem is the invariant set of equal masses $m$ at
+\begin{equation}\label{eq:tetra}
+r_{1,2}=(\pm a,0,h),\qquad r_{3,4}=(0,\pm b,-h).
+\end{equation}
+In the $3$-pyramidal problem three equal masses form an equilateral triangle and the fourth body lies on its axis.
+
+\begin{lemma}[Unavoidable collisions]\label{lem:collision}
+No periodic solution of the tetrahedral subproblem \eqref{eq:tetra} or of the $3$-pyramidal subproblem is free of collisions. In the first case at least two bodies of a pair collide, in the second at least the three bodies of the triangle.
+\end{lemma}
+\begin{proof}
+In \eqref{eq:tetra} the force of body 2 on body 1 and the forces of bodies 3 and 4 all have an $x$ component towards the axis,
+\begin{equation*}
+a''=-\frac{m}{4a^2}-\frac{2ma}{(a^2+b^2+4h^2)^{3/2}}<0\qquad\text{as long as } a>0 .
+\end{equation*}
+Suppose that a periodic solution has no collision. Then $a$ never vanishes, and we may take $a>0$ for all $t$. Hence $a'$ is strictly decreasing for all $t$, which contradicts periodicity. For the triangle of masses $m$ with radius $\rho$ and the fourth body, of mass $m_0$, at distance $h$ from its plane,
+\begin{equation*}
+\rho''=-\frac{m}{\sqrt3\,\rho^2}-\frac{m_0\,\rho}{(\rho^2+h^2)^{3/2}}<0\qquad\text{as long as }\rho>0,
+\end{equation*}
+and the same argument applies.
+\end{proof}
+
+\begin{remark}\label{rem:dtwo}
+The larger $D_2$ subproblem consists of the configurations $(x,y,z)$, $(x,-y,-z)$, $(-x,y,-z)$, $(-x,-y,z)$ with mutual distances $2\sqrt{y^2+z^2}$, $2\sqrt{x^2+z^2}$ and $2\sqrt{x^2+y^2}$. Here $x''<0$ as long as $x>0$, and likewise for $y$ and $z$. So each coordinate of a periodic solution must pass through zero. A single zero is not a collision: at $x=0$ the four bodies form a planar rectangle. Two coordinates have to vanish together for a collision. This is why the $D_2$ problem can have collisionless brake orbits and the tetrahedral problem cannot.
+\end{remark}
+
+None of our orbits lies in the two subproblems of the lemma. The smallest residual of the required symmetry at a rest point is \ResidualSFour{} (improper fourfold rotation) and \ResidualCThree{} (threefold rotation), in units in which the weighted configuration has norm one.
+
+%-------------------------------------------------------------------------------------------------
+\section{Formulation, symmetries and numerical method}\label{sec:method}
+
+\subsection{Equations and scale-free quantities}
+
+With $G=1$ the equations of motion are $\ddot r_i=\sum_{j\neq i}m_j(r_j-r_i)/|r_j-r_i|^3$, $i=1,\dots,4$. The energy is $E=K-U$. For a solution that starts from rest, $E=-U(r(0))<0$, and the centre of mass can be placed at the origin. If the velocities also vanish at $t=T/2$, the solution has period $T$ and $r(-t)=r(t)$, $r(T/2+t)=r(T/2-t)$.
+
+We measure lengths and speeds in the units
+\begin{equation}\label{eq:R}
+R=\frac{\sum_{i<j}m_im_j}{|E|},\qquad V=\Bigl(\frac{|E|}{\sum_i m_i}\Bigr)^{1/2}.
+\end{equation}
+All values of $d_{\min}/R$, where $d_{\min}$ is the smallest mutual distance on the orbit, refer to this $R$. It is a constant of each orbit. For four unit masses $R=6/|E|$. The period is given as
+\begin{equation}\label{eq:Tinv}
+\Tinv=\frac{TV}{R}=T\Bigl(\frac{|E|}{\sum_i m_i}\Bigr)^{1/2}\frac{|E|}{\sum_{i<j}m_im_j},\qquad T^*=T|E|^{3/2}.
+\end{equation}
+$\Tinv$ does not change under a rescaling of lengths or masses and may be compared between different masses. $T^*$ is the usual quantity for equal masses, and $T^*=12\,\Tinv$ for four unit masses. By the virial theorem the action $S=\int_0^T(K+U)\,dt$ of a collisionless periodic orbit is $3|E|T$, so $S^*=S|E|^{1/2}=3T^*$ carries no further information. As a growth rate we use
+\begin{equation}\label{eq:Lambda}
+\Lambda=\frac{\ln\maxlam}{\Tinv},
+\end{equation}
+where $\lambda$ runs over the Floquet multipliers. Dividing by $T^*$ instead would give a value that depends on the unit of mass.
+
+\subsection{Symmetries}\label{sec:symmetry}
+
+Let $\Sfour$ be the group of permutations of the four bodies. An element $g=(Q,\sigma)$ with $Q\in O(3)$, $\sigma\in\Sfour$ and $m_{\sigma(i)}=m_i$ acts by $(g\,r)_{\sigma(i)}=Q\,r_i$, and on momenta in the same way. The \emph{spatial group} of an orbit contains all $g$ with $g\,r(t)=r(t)$ for all $t$. An orbit is called \emph{self-dual} if some $g$ satisfies
+\begin{equation}\label{eq:selfdual}
+g\,r(t)=r(t+T/2)\qquad\text{for all }t .
+\end{equation}
+The term is due to Hristov et al.~\cite{Hristov2024}, who use it for three-body free-fall orbits. Because a rest configuration determines its orbit, \eqref{eq:selfdual} holds as soon as $g\,r(0)=r(T/2)$. The spatial group together with all $g$ of \eqref{eq:selfdual} is the \emph{space-time group}. We name these groups by their $O(3)$ parts in Schoenflies notation.
+
+Two distinctions matter. First, the point group $S_4$, generated by an improper fourfold rotation, is not the permutation group $\Sfour$. Second, Chen's orbits have the symmetry $D_{2d}$ as a \emph{spatial} group, at every instant. Three orbits of this paper also carry the label $D_{2d}$, but as a \emph{space-time} group: their spatial group is $D_2$, and the remaining four elements act only together with the shift by $T/2$. Lemma~\ref{lem:collision} does not apply to them.
+
+\subsection{Search, polishing and verification}
+
+\paragraph{Search.}
+Equal-mass orbits with spatial group containing $C_2$ were searched from initial shapes $r_{1,2}=(\pm1,0,z_1)$, $r_{3,4}=(\pm x_3,\pm y_3,-z_1)$. The $D_2$ problem was scanned separately, with \NSeeds{} rest shapes followed up to $T^*/2=30$. Local minima of the speed gave \NCandidates{} starting points for a corrector, \NConverged{} of them converged, and these gave $15$ distinct orbits. These numbers describe our effort; we do not claim that the catalogue is complete in any range. Orbits without spatial symmetry were reached by numerical continuation in the masses.
+
+\paragraph{Polishing.}
+Each candidate is corrected without any symmetry assumption. The unknowns are five shape parameters and $T/2$, the residual is the vector of the 12 velocity components at $T/2$ (six independent conditions, since linear and angular momentum vanish). The integrator is a Taylor method~\cite{JorbaZou2005} of order 26 in double-double arithmetic~\cite{HidaLiBailey2001} (about 31 digits).
+
+\paragraph{Verification.}
+An independent program integrates the full 24-dimensional system over the whole period with 50 digits. It uses extrapolation of St\"ormer's rule~\cite{HairerNorsettWanner1993} (order 26) and shares neither the arithmetic nor the method with the Taylor code. An orbit is accepted only if the closure error in position (unit $R$) and velocity (unit $V$) is below \TolClosure{}, the speed at $T/2$ below \TolBrake{}, the relative energy drift below \TolEnergy{}, the offset of the centre of mass below \TolCom{}, and $d_{\min}/R>\TolDmin$. It must also be three-dimensional, and $T$ must be its minimal period. Over the catalogue the largest closure errors are \WorstClosurePos{} and \WorstClosureVel{}, the largest speed at $T/2$ is \WorstBrake{} and the largest energy drift \WorstEnergy{}.
+
+\subsection{Floquet multipliers}\label{sec:floquet}
+
+The monodromy matrix is obtained from the full $24\times24$ variational equations in double-double arithmetic. At a rest point $x(0)$ let
+\begin{equation}\label{eq:N0}
+\mathcal N=\spn\{\text{3 translations, 3 rotations, flow direction}\}.
+\end{equation}
+For a non-collinear configuration these seven vectors are independent. They span an isotropic subspace, because the total momentum and the angular momentum vanish. The reduced space $W=\mathcal N^{\omega}/\mathcal N$, with $\mathcal N^\omega$ the symplectic complement, is symplectic of dimension $24-14=10$. The monodromy matrix acts on $W$ as a symplectic matrix $M$, whose ten eigenvalues form five reciprocal pairs~\cite{MeyerHallOffin2009}. We call a pair \emph{elliptic} if it lies on the unit circle and is not real, and write $k/5$ for the number of elliptic pairs. The spectra from $t=0$ and from $t=T/2$ agree for all orbits. For symmetric $n$-body orbits of cyclic and dihedral type, multipliers were computed by Berti et al.~\cite{Berti2025}.
+
+As an independent check we computed the $24\times24$ matrix a second time by central differences of the 50-digit extrapolation code, without variational equations. This was done for all \NDtwoGBS{} orbits with spatial group $D_2$, for the addendum orbit, and for the \NBifGBS{} verified points of Section~\ref{sec:mass}. It mattered most for the last ones. Their close encounters raise the relative symplectic error of the double-double matrix above our warning level \TolEnergy{} at \NBifWarn{} of the \NBif{} points (largest value \DDSympMax). For the difference matrices the largest error is \GBSSympMax, and the moduli of all multipliers agree with the first computation in every stored digit (relative difference \GBSMaxDiff{} in double precision).
+
+%-------------------------------------------------------------------------------------------------
+\section{The catalogue}\label{sec:catalogue}
+
+\subsection{Overview}
+
+The catalogue has \NOrbits{} orbits: \NEqualMass{} with equal masses and \NUnequalMass{} with masses $1$, $0.9$, $0.8$, $0.7$. It merges \NCertified{} orbits found with the $C_2$ search and by continuation with \NDtwoNew{} further orbits from the $D_2$ scan, which also recovered one of the \NCertified{}. Figure~\ref{fig:landscape} shows all of them, Table~\ref{tab:summary} counts the elliptic pairs, and Table~\ref{tab:catalogue} in the appendix lists every orbit. For equal masses $T^*$ ranges from \TstarMin{} to \TstarMax{}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../solutions/publication_gate/figures/fig1_catalog_landscape.pdf}
+\caption{The \NOrbits{} orbits of the catalogue: largest Floquet multiplier against the scale-invariant period $\Tinv$ of \eqref{eq:Tinv}. The upper axis $T^*=12\,\Tinv$ holds for four unit masses only, that is for all orbits except two of the three with spatial group $C_1$. The fill shows the closest approach $d_{\min}/R$ with $R=\sum_{i<j}m_im_j/|E|$, which is $6/|E|$ for unit masses. Circles mark the orbits with a $T/2$ symmetry of order four, which forces a double multiplier (Theorem~\ref{thm:double}). The diamond is the addendum orbit, which lies below $d_{\min}/R=\TolDmin$ and is not counted in the \NOrbits{}.}
+\label{fig:landscape}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Number of orbits by spatial group and number of elliptic pairs.}
+\label{tab:summary}
+\input{../solutions/publication_gate/tables/summary.tex}
+\end{table}
+
+\emph{All orbits are linearly unstable.} The growth rate $\Lambda$ lies between \LambdaMin{} and \LambdaMax{}, and $\maxlam$ reaches \MaxModLargest{}. Two orbits stand out. The orbit \orbB{} has the smallest largest multiplier of the catalogue, $\maxlam=\MaxModB$, and no elliptic pair. The orbit \orbA{} is a linearly unstable orbit with three of five multiplier pairs on the unit circle and $\maxlam=\MaxModA$. In both cases the largest modulus belongs to a complex quartet.
+
+One further orbit, \orbC{}, meets every condition of the verification except the one on close approaches: $d_{\min}/R=\DminC$. We did not change the limit. The orbit is reported as an addendum (Table~\ref{tab:addendum}) and is never included in the count of \NOrbits{}. It is also a linearly unstable orbit with three of five multiplier pairs on the unit circle, with $\maxlam=\MaxModC$. Figure~\ref{fig:orbits} shows these three orbits, and Table~\ref{tab:initial} gives initial conditions for all orbits with spatial group $D_2$.
+
+\begin{table}[t]
+\centering
+\caption{The addendum orbit below the limit $d_{\min}/R=\TolDmin$. Columns as in Table~\ref{tab:catalogue}.}
+\label{tab:addendum}
+\resizebox{\textwidth}{!}{\input{../solutions/publication_gate/tables/addendum.tex}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../solutions/publication_gate/figures/fig3_flagship_orbits.pdf}
+\caption{Paths of the four bodies over half a period, in orthographic projection. Each orbit is drawn in units of its own $R=\sum_{i<j}m_im_j/|E|=6/|E|$, and all three panels share one scale in these units; the bar of length $0.25\,R$ in (a) holds for (b) and (c) too. The viewing directions differ. All bodies are at rest at the circles ($t=0$) and at the squares ($t=T/2$); the second half of the period retraces the paths. White gaps mark the path that passes behind. Paths that seem to touch without a gap are close approaches, with $d_{\min}/R=\DminA$, \DminB{} and \DminC{}. All three orbits are linearly unstable; $k/5$ is the number of elliptic pairs.}
+\label{fig:orbits}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Initial conditions of the orbits with spatial group $D_2$. Four unit masses start from rest at $(x,y,z)$, $(x,-y,-z)$, $(-x,y,-z)$, $(-x,-y,z)$. The scale is $E=-1$, so the period is $T=T^*$. Integrated again from the 20 digits printed here, the speed at $T/2$ is at most \InitialWorst{} in units of $V$ for all \NInitial{} orbits. The dagger marks the addendum orbit.}
+\label{tab:initial}
+\small
+\input{../solutions/publication_gate/table_initial.tex}
+\end{table}
+
+\subsection{Minimal period, distinctness and shape}
+
+Before writing this paper we integrated all \NAudited{} orbits again and tested three properties.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \emph{Minimal period.} If $T$ were a multiple of the true period, the bodies would rest at an instant inside $(0,T/2)$. The norm of all velocities has no such zero. Its smallest inner minimum over all orbits is $\MinInteriorSpeed\,V$, so \NPrimitive{} of \NAudited{} periods are minimal.
+\item \emph{Distinctness.} We compared all \NPairsAudited{} pairs over $O(3)$, reflections included, over all permutations in $\Sfour$ that respect the masses, and over both rest points. No two orbits agree. For mass-weighted shapes of norm one the closest pair has distance \ClosestProper{} with proper rotations and \ClosestImproper{} with improper ones.
+\item \emph{Three dimensions.} Let $\sigma_1\geq\sigma_2\geq\sigma_3$ be the singular values of the matrix of the four positions about the centre of mass at time $t$. The maximum of $\sigma_3/\sigma_1$ over the orbit lies between \MinMaxFlatness{} and \MaxMaxFlatness{}, so no orbit is planar.
+\end{itemize}
+
+All \NEversion{} orbits pass through coplanar configurations, as Montgomery's theorem~\cite{Montgomery2019} requires. The signed volume of the tetrahedron changes its sign between \MinCrossings{} and \MaxCrossings{} times in half a period: the tetrahedron turns inside out. The first self-dual orbit of Table~\ref{tab:catalogue} is special. One of its two symmetries \eqref{eq:selfdual} is a half turn that fixes every body label, so at $t=T/4$ each body lies on the axis of this half turn, and the four bodies are collinear.
+
+\subsection{Self-dual orbits and chirality}
+
+Table~\ref{tab:symmetry} lists the symmetry types. Of the \NOrbits{} orbits, \NSelf{} are self-dual.
+
+\begin{table}[t]
+\centering
+\caption{Symmetry types of the \NOrbits{} orbits. ``With $T/2$'' is the space-time group of a self-dual orbit, ``order of $g$'' the order of its elements that act with the shift by $T/2$.}
+\label{tab:symmetry}
+\input{../solutions/publication_gate/table_symmetry.tex}
+\end{table}
+
+An orbit is \emph{achiral} if a mirror image of it is the same orbit up to a rotation, a relabelling and a shift in time. We decided this in two ways. The first looks for an element with $\det Q=-1$ in the space-time group and confirms it along the whole orbit. The second uses no rotation: it compares the six mutual distances of the rest configurations under all permutations and asks whether the signed volume changes its sign. The two methods agree for all \NAudited{} orbits. The accepted residuals are at most \ChiralAccepted{}, the smallest rejected one is \ChiralRejected{}. The catalogue has \NChiral{} chiral and \NAchiral{} achiral orbits; the space-time groups of the latter are $C_{2v}$ (\NAchiralCTwov), $C_{2h}$ (\NAchiralCTwoh), $S_4$ (\NAchiralSFour) and $D_{2d}$ (\NAchiralDTwod). The addendum orbit is achiral as well ($D_{2d}$). None of the spatial groups contains a reflection, so in every achiral orbit the mirror image is reached only with the shift by $T/2$. We list one orbit of each mirror pair; if mirror images were counted separately, there would be \NCatalogueOriented{} orbits.
+
+We had expected self-dual orbits to have more elliptic pairs. The data do not support this. Of the \NSelf{} self-dual orbits, \NSelfElliptic{} have at least one elliptic pair, against \NNonSelfElliptic{} of the \NNonSelf{} others (Fisher's exact test, $p=\FisherElliptic$). Complex quartets occur in \NSelfQuartet{} of \NSelf{} against \NNonSelfQuartet{} of \NNonSelf{} orbits ($p=\FisherQuartet$). These are only \NQuartet{} cases, and we asked several questions of the same data, so we regard this as a hint at most.
+
+\subsection{Forced double multipliers}\label{sec:theorem}
+
+What the symmetry does enforce is the multiplicity of multipliers. Let $\varphi_t$ be the flow, $\omega$ the symplectic form and $R_0(q,p)=(q,-p)$, so that $R_0\varphi_tR_0=\varphi_{-t}$ and $R_0$ changes the sign of $\omega$; see \cite{LambRoberts1998} for a survey of systems with time-reversal symmetry. Let $x(t)$ be a collisionless brake orbit with minimal period $T$ and $R_0x(0)=x(0)$, not collinear at $t=0$. Let $g$ be a self-dual symmetry, which acts linearly and symplectically and commutes with $\varphi_t$ and $R_0$. We say that $g$ has order $n$ if this is its order as a linear map of the phase space. The matrix $M$ acts on the reduced space $W$ at $x(0)$ defined after \eqref{eq:N0}.
+
+\begin{theorem}[Forced multiplicity two]\label{thm:double}
+Let $g$ be a self-dual symmetry of order four. Then $g^2$ acts on $W$ as a symplectic involution that commutes with $M$, and $V_-=\ker(g^2+I)$ and $V_+=\ker(g^2-I)$ are symplectic, $M$-invariant and $\omega$-orthogonal with $W=V_+\oplus V_-$. The characteristic polynomial of $M_-=M|_{V_-}$ is the square of a real polynomial,
+\begin{equation}\label{eq:square}
+p_{M_-}(\lambda)=[\tilde q(\lambda)]^2 .
+\end{equation}
+The Jordan blocks of $M_-$ occur in equal pairs. So every multiplier on $V_-$ has even algebraic and even geometric multiplicity, and $\tilde q(M_-)=0$. The dimension of $V_-$ and the algebraic multiplicities of $1$ and $-1$ on $V_-$ are divisible by four.
+\end{theorem}
+\begin{proof}
+\emph{The subspaces.} By \eqref{eq:selfdual}, $g\,x(0)=x(T/2)$ and $g^2x(t)=x(t+T)=x(t)$. So $g^2$ fixes every point of the orbit, while $g$ itself maps the tangent space at $x(0)$ to the one at $x(T/2)$. The derivative of $g^2$ at $x(0)$ is $g^2$. It permutes the generators in \eqref{eq:N0} among their linear combinations, so it preserves $\mathcal N$ and $\mathcal N^\omega$ and acts on $W$ with $(g^2)^2=I$. For $u\in V_-$ and $v\in V_+$ we have $\omega(u,v)=\omega(g^2u,g^2v)=-\omega(u,v)=0$. Hence $W=V_+\oplus V_-$ is an $\omega$-orthogonal sum, and $\omega$ is non-degenerate on both parts.
+
+\emph{The half-period map.} Let $P=D\varphi_{T/2}(x(0))$ and $N=g^{-1}P$, a map of the tangent space at $x(0)$ to itself. It is symplectic. It preserves $\mathcal N$, because $P$ carries translations, rotations and the flow direction at $x(0)$ to those at $x(T/2)$ and $g^{-1}$ carries them back. So $N$ acts on $W$. Since $g^2$ fixes the orbit and commutes with the flow, it commutes with $P$, hence with $N$, and $N$ preserves $V_\pm$. The derivative of $\varphi_{T/2}$ at $x(T/2)=g\,x(0)$ is $gPg^{-1}$. Therefore
+\begin{equation}\label{eq:Msquare}
+M=gPg^{-1}P=g\,(gN)\,g^{-1}(gN)=g^2N^2,\qquad\text{so}\qquad M_-=-N_-^2 .
+\end{equation}
+
+\emph{Reversibility.} The derivative of $\varphi_{-T/2}$ at $x(0)$ is $R_0PR_0$, and $x(-T/2)=x(T/2)$. It is therefore the inverse of $gPg^{-1}$, that is, $R_0PR_0=gP^{-1}g^{-1}$. We insert $P=gN$ and use that $g$ and $R_0$ commute: $gR_0NR_0=gN^{-1}g^{-2}$. Hence $R_0NR_0=g^{-2}N^{-1}$, and on $V_-$
+\begin{equation}\label{eq:reverse}
+R_0N_-R_0^{-1}=-N_-^{-1}.
+\end{equation}
+Here $R_0$ preserves $\mathcal N$ at the rest point $x(0)$ and commutes with $g^2$, so it acts on $V_-$.
+
+\emph{The square.} Put $S=N^{-1}R_0$ on $W$. It is real, changes the sign of $\omega$ and preserves $V_\pm$. From $R_0NR_0=g^{-2}N^{-1}$ and $M=g^2N^2$ it follows that $S^2=g^2$ and $SMS^{-1}=M^{-1}$. Hence on $V_-$
+\begin{equation}\label{eq:kramers}
+S^2=-I,\qquad SM_-S^{-1}=M_-^{-1}.
+\end{equation}
+The bilinear form $\Omega(u,v)=\omega(u,Sv)$ on $V_-$ is non-degenerate. It is antisymmetric, because $\Omega(v,u)=\omega(v,Su)=-\omega(Sv,S^2u)=\omega(Sv,u)=-\Omega(u,v)$. The map $M_-$ is self-adjoint for it:
+\begin{equation*}
+\Omega(M_-u,v)=\omega(u,M_-^{-1}Sv)=\omega(u,SM_-v)=\Omega(u,M_-v).
+\end{equation*}
+For $\lambda\in\mathbb C$ and $j\geq0$ let $K=M_--\lambda I$ and extend $\Omega$ to complex vectors as a bilinear form. Then $\Omega(K^ju,v)$ is antisymmetric in $u$ and $v$, so the rank of $K^j$ is even. The number of Jordan blocks of size $j$ for $\lambda$ is $\operatorname{rank}K^{j-1}-2\operatorname{rank}K^j+\operatorname{rank}K^{j+1}$, which is even too. Let $\tilde q$ be the product of the characteristic polynomials of one block from each pair. It is real because $M_-$ is real, and \eqref{eq:square} holds. No Jordan block is larger than the multiplicity of its eigenvalue in $\tilde q$, so $\tilde q(M_-)=0$.
+
+\emph{Divisibility by four.} Let $V\subset V_-$ be a symplectic subspace of dimension $2j$ with $SV=V$. Since $S$ changes the sign of $\omega$, $\det S|_V=(-1)^j$. Since $S$ is real with $S^2=-I$, its eigenvalues $i$ and $-i$ have the same multiplicity, and $\det S|_V=1$. So $j$ is even. This applies to $V_-$ and, by \eqref{eq:kramers}, to the generalized eigenspaces of $M_-$ for $1$ and for $-1$.
+\end{proof}
+
+\begin{corollary}[Spatial four-body orbits]\label{cor:dim}
+For a collisionless brake orbit of the spatial four-body problem that is not collinear at $t=0$, every self-dual symmetry $g$ of order four satisfies $g^2=R_{180}\otimes(a\,b)(c\,d)$: a rotation by $180^\circ$ that exchanges the bodies in two pairs. Moreover $\dim V_-=4$, $\dim V_+=6$ and
+\begin{equation*}
+\tilde q(\lambda)=\lambda^2-a\lambda+1,\qquad M_-+M_-^{-1}=aI,\qquad a\in\mathbb R .
+\end{equation*}
+So exactly one reciprocal pair $\{\lambda,1/\lambda\}$ of $M_-$ occurs, and it occurs twice. It is elliptic for $|a|<2$, positive for $a\geq2$ and negative for $a\leq-2$. A complex quartet cannot occur in $V_-$.
+\end{corollary}
+\begin{proof}
+Write $g=(Q,\sigma)$. Then $g^2=(Q^2,\sigma^2)$ has order two and $\det Q^2=1$, so $Q^2$ is $I$ or a half turn $R_{180}$. If $Q^2=I$, then $\sigma^2\neq\mathrm{id}$ and $r_{\sigma^2(i)}=r_i$ for some $\sigma^2(i)\neq i$, a collision. So $Q^2=R_{180}$. If $\sigma^2=\mathrm{id}$, all bodies lie on the axis of $R_{180}$ and are collinear, which is excluded. A square of order two in $\Sfour$ is a product $(a\,b)(c\,d)$ of two disjoint transpositions.
+
+The trace of $g^2$ on the configuration space $\mathbb R^3\otimes\mathbb R^4$ is $(-1)\cdot0=0$, so both eigenvalues have multiplicity 6 there and 12 on the phase space. The 14 directions that are removed consist of $\mathcal N$ and a dual copy of it. The half turn acts on translations and on rotations with eigenvalues $1,-1,-1$ and fixes the flow direction. So $\mathcal N$ contains $2+2=4$ odd and $1+1+1=3$ even directions, and the same holds for the dual copy. Hence $\dim V_-=12-8=4$ and $\dim V_+=12-6=6$.
+
+So $\tilde q$ has degree two. If it has a root $\lambda\neq\pm1$, the other root is $1/\lambda$, because $M_-$ is symplectic. If its roots are $\pm1$, they are equal, because the multiplicities of $1$ and $-1$ on $V_-$ are divisible by four. In both cases the product of the roots is 1. This gives the stated form of $\tilde q$, whose roots are real or complex conjugate on the unit circle, and $\tilde q(M_-)=0$ gives $M_-+M_-^{-1}=aI$.
+\end{proof}
+
+Table~\ref{tab:theorem} shows the identities \eqref{eq:Msquare} and \eqref{eq:reverse} for all \NTheorem{} orbits with a symmetry $g$ of order four, seven from the catalogue and the addendum orbit. The largest relative error is \TheoremWorst{}. The same two identities with the opposite sign fail with relative errors of order one, as they should. We also searched for coinciding multipliers in a larger set of \NControl{} orbits, all integrated with 50 digits: the \NAudited{} orbits above and \NControlOther{} orbits from trial continuations in the masses that are not in the catalogue. A double multiplier occurs in exactly \NControlDoublet{} of them, those of Table~\ref{tab:theorem}, and in none without a $g$ of order four. The \NBif{} verified orbits of Section~\ref{sec:mass} have none either.
+
+\begin{table}[t]
+\centering
+\caption{Numerical check of Theorem~\ref{thm:double} and Corollary~\ref{cor:dim}: relative errors of $M_-=-N_-^2$ and $R_0N_-R_0^{-1}=-N_-^{-1}$, worst case over all $g$ of order four, and the double multiplier. The dagger marks the addendum orbit.}
+\label{tab:theorem}
+\small
+\input{../solutions/publication_gate/table_theorem.tex}
+\end{table}
+
+\begin{remark}[Generalization and related results]
+The proof of Theorem~\ref{thm:double} does not use $N=4$ or the Newtonian potential. It needs a Hamiltonian flow that is reversible under $R_0$, a periodic orbit that meets the fixed set of $R_0$ at $t=0$ and $t=T/2$, and a linear symplectic symmetry of order four that commutes with $R_0$ and exchanges these two points. It applies to $N$-body brake orbits for every $N$; only the dimensions in Corollary~\ref{cor:dim} are special to four bodies in space. Relations \eqref{eq:kramers} are those of a time-reversal operator with square $-I$, so the double multipliers are a classical counterpart of Kramers degeneracy in quantum mechanics. Maps that are self-adjoint for a symplectic form are called skew-Hamiltonian; the pairing of their Jordan blocks is known~\cite{Fassbender1999}. Roberts~\cite{Roberts2007} used the symmetries of the figure-eight orbit to factor its monodromy matrix, so that the first twelfth of the orbit decides its linear stability; \eqref{eq:Msquare} is a factorization of this kind over half a period.
+\end{remark}
+
+\begin{remark}[Krein signature]\label{rem:krein}
+An elliptic double multiplier $\lambda\neq\pm1$ of Corollary~\ref{cor:dim} is always Krein-definite. Let $N_-v=\mu v$ with $|\mu|=1$ and $\lambda=-\mu^2$. Since $\mu^2$ is not real, by \eqref{eq:reverse} the four eigenvalues $\pm\mu,\pm\bar\mu$ of $N_-$ are distinct, and $i\omega(\bar v,v)\neq0$. By \eqref{eq:reverse}, $w=R_0\bar v$ is an eigenvector of $N_-$ for $-\mu$, hence also belongs to $\lambda$. Since $R_0$ is real and changes the sign of $\omega$, $i\omega(\bar w,w)=i\omega(R_0v,R_0\bar v)=i\omega(\bar v,v)$. The two members have the same sign, and $\omega(\bar v,w)=0$. If $\lambda$ is not a multiplier on $V_+$ as well, the doublet can split under a small perturbation but cannot leave the unit circle, by Krein's theorem~\cite{MeyerHallOffin2009}. We confirmed equal signs for both elliptic doublets, \orbA{} and \orbC{}.
+\end{remark}
+
+For a symmetry of order two the same calculation restricts negative multipliers.
+
+\begin{proposition}[No simple negative multiplier under an order-two self-dual symmetry]\label{prop:negative}
+Let $g$ be a self-dual symmetry of order two. Then $M=N^2$ with a real matrix $N$, and every negative real multiplier has even algebraic multiplicity. In particular a single pair of multipliers cannot pass from the unit circle through $-1$ to the negative real axis, or back, along a family on which $g$ persists.
+\end{proposition}
+\begin{proof}
+As in \eqref{eq:Msquare}, $M=g^2N^2=N^2$ with $N=g^{-1}P$. For $\lambda=-\alpha^2<0$ the generalized eigenspace of $M$ is the sum of those of $N$ for $i\alpha$ and $-i\alpha$. Because $N$ is real, complex conjugation exchanges the two, and their dimensions are equal. A single pair on the negative real axis would consist of two simple multipliers $\lambda\neq1/\lambda$.
+\end{proof}
+
+\begin{remark}\label{rem:quarter}
+For two degrees of freedom the statement of Proposition~\ref{prop:negative} is due to Frauenfelder and Moreno~\cite{FrauenfelderMoreno2023}: a periodic orbit that is symmetric under two commuting antisymplectic involutions, here $R_0$ and $gR_0$, cannot be negative hyperbolic. The proposition excludes the usual loss or gain of an elliptic pair by period doubling. It does not say that no orbit of period $2T$ can branch off. An elliptic pair may still pass through $-1$ and stay on the circle; $N$ then has the eigenvalues $\pm i$, a $1{:}4$ resonance of the half-period map. We did not meet this case.
+\end{remark}
+
+%-------------------------------------------------------------------------------------------------
+\section{Mass families that break \texorpdfstring{$D_2$}{D2} to \texorpdfstring{$C_2$}{C2}}\label{sec:mass}
+
+\subsection{Set-up}
+
+We follow \orbA{} (space-time group $D_4$) and \orbB{} ($D_{2d}$), the two orbits with the smallest $\maxlam$, to masses $(1,1,m,m)$. One of the three half turns of $D_2$ survives, the one that exchanges the bodies within the two pairs of equal mass. There are two inequivalent choices.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \emph{Direction 1} keeps the half turn $g^2$. The elements of order four are lost, but two self-dual elements of order two survive, with $\det Q=+1$ for \orbA{} and $\det Q=-1$ for \orbB{}. The space-time group becomes $D_2$ and $C_{2v}$, respectively. The splitting $W=V_+\oplus V_-$ by $g^2$ remains, and Proposition~\ref{prop:negative} applies on the whole branch.
+\item \emph{Direction 2} keeps one of the other two half turns. No self-dual symmetry survives.
+\end{itemize}
+In both directions $D_2$ contains elements that exchange the two mass pairs. So $m$ and $1/m$ give the same orbit up to labels and units. We followed a part of the range $m<1$ separately as a test: at one mirror pair on each of the four branches the values of $\lambda+1/\lambda$ agree to \MirrorTrace{} and $\Tinv$ to \MirrorPeriod{}.
+
+The branches were computed by pseudo-arclength continuation~\cite{Keller1977} in double-double arithmetic, again without imposing a symmetry. They contain \NBranchPoints{} points. Critical masses are roots of block invariants of $M$ (Table~\ref{tab:critical}). We verified \NBif{} orbits with $m\neq1$ with 50 digits (Table~\ref{tab:bif}). For the two at $m=1.01$ the polishing program stopped above its own target of $10^{-26}$, at \PolishDirectA{} and \PolishDirectB{}, because of a close encounter. The point computed by the continuation was then given to the verification directly (route ``direct''). The verification and its limits were the same for all orbits.
+
+\begin{table}[t]
+\centering
+\caption{Critical masses on the four branches. Digits are given as far as the error of the root finding supports them.}
+\label{tab:critical}
+\small
+\input{../solutions/publication_gate/tables/critical_masses.tex}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Orbits with masses $(1,1,m,m)$ verified with 50 digits. They are sample points along the four continuation branches of Section~\ref{sec:mass} and are not counted in the catalogue. The last column is the relative symplectic error of the reduced matrix from the independent difference computation.}
+\label{tab:bif}
+\resizebox{\textwidth}{!}{\input{../solutions/publication_gate/tables/bifurcation.tex}}
+\end{table}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.9\textwidth]{../solutions/publication_gate/figures/fig2_bifurcation_T49_T43.pdf}
+\caption{Multipliers along the mass families $(1,1,m,m)$. Upper parts: angle of $\lambda$. Lower parts: modulus of the pairs off the unit circle; positive real pairs (angle 0) appear only there. $k/5$ counts elliptic pairs. \emph{Not drawn in any of the four panels:} the complex quartet of the block $V_+$ (direction 1) or of the block even under the surviving half turn (direction 2). Its modulus is above 90 throughout, and at $m=1$ it is \MaxModA{} for \orbA{} and \MaxModB{} for \orbB{}. Every orbit shown is therefore linearly unstable. Shaded: the elliptic interval named in the panel. (a) The $+$ and the $-$ curve cross at $m\approx\CrossM$ without a collision, because they belong to $V_-$ and $V_+$. (c) The family folds at $m=\mCritDtwodOneFold$ and returns on a second sheet. The two grey curves are the two real pairs of $V_-$ on this sheet, the continuation of the black ones through the fold; they are not the omitted quartet. They end at $m=\SheetEndM$, at the moduli \SheetEndUpper{} and \SheetEndLower{}, only because the computation was stopped there by its time limit. The inset enlarges the elliptic interval; dots are computed orbits. Curves between computed points are cubic interpolations in $m$ of the sum and product of $\lambda+1/\lambda$ over the pairs of a block. At $m=1.335$ the interpolated angle is $\InterpAngle^\circ$, and the verified orbit has $\InterpJudged^\circ$, a difference of $\InterpError$ degrees. The second sheet, the points beyond $m\approx1.4$ in (c) and the even blocks in (b) and (c) are joined by straight lines.}
+\label{fig:bif}
+\end{figure}
+
+\subsection{The orbit \texorpdfstring{\orbA}{T* = \TstarA}}
+
+At $m=1$ this orbit has an elliptic doublet at $\DoubletAngleA^\circ$ in $V_-$, a simple elliptic pair at $\SimpleAngleA^\circ$ in $V_+$ and the complex quartet. Both members of the doublet have Krein sign $+$ (Remark~\ref{rem:krein}), the simple pair has the sign $-$.
+
+\paragraph{Direction 1.}
+The doublet splits into two elliptic pairs (Figure~\ref{fig:bif}a). The lower one reaches $+1$ at $m=\mCritDfourOnePlusOdd$ and becomes real. The orbit thus keeps three elliptic pairs for $\mCritDfourOnePlusOddMirror<m<\mCritDfourOnePlusOdd$. The pair in $V_+$ reaches $+1$ at $m=\mCritDfourOnePlusEven$. Near $m\approx\CrossM$ it meets the remaining pair of $V_-$ at an angle of about $\CrossAngle^\circ$. The two pairs have opposite Krein signs, and in a general family such a meeting creates a complex quartet. Here it cannot, because $g^2$ is still a symmetry and the pairs lie in different eigenspaces of $g^2$. The data confirm this. At the two computed points on either side of the crossing the pair with sign $-$ lies in the six-dimensional block and the one with sign $+$ in the four-dimensional block. The part of $M$ that couples the blocks is at most \CrossCoupling{} relative to $M$. All \NCrossPoints{} computed points between the two $+1$ events have two elliptic pairs. The branch was followed to $m=\EndDirOneA$; the quartet becomes real at $m=\mCritDfourOneQuartetReal$.
+
+\paragraph{Direction 2.}
+The surviving half turn separates the two halves of the doublet. One of them now shares a four-dimensional block with the pair from $\SimpleAngleA^\circ$, which has the opposite sign. The two collide at $m=\mCritDfourTwoKrein$ and leave the unit circle as a complex quartet (Figure~\ref{fig:bif}b), so only one elliptic pair remains. This does not contradict Remark~\ref{rem:krein}: the collision is between one member of the split doublet and another pair, at a finite distance from $m=1$. The branch reaches our limit $d_{\min}/R=\TolDmin$ at $m=\EndDirTwoA$.
+
+\subsection{The orbit \texorpdfstring{\orbB}{T* = \TstarB}}
+
+At $m=1$ there is no elliptic pair. The doublet in $V_-$ is negative, $\lambda=\DoubletB$.
+
+\paragraph{Direction 1.}
+Two self-dual elements of order two survive, so by Proposition~\ref{prop:negative} the doublet cannot split into two simple negative pairs. It turns into a complex quartet at once (Figure~\ref{fig:bif}c). Among the \NBranchPointsDirOneB{} computed points negative multipliers occur only at $m=1$. The quartet reaches the positive real axis at $m=\mCritDtwodOneQuartetReal$. One of the resulting real pairs is elliptic for $\mCritDtwodOnePlusIn<m<\mCritDtwodOnePlusOut$. The smallest $\maxlam$ on the four branches, \MinModBranch{}, occurs at $m=\mCritDtwodOneMinMod$; the gain against $m=1$ is small. The family folds at $m=\mCritDtwodOneFold$, where a pair of $V_+$ becomes elliptic, and returns towards smaller $m$. On this second sheet the two real pairs of $V_-$ continue from the moduli \SheetFoldUpper{} and \SheetFoldLower{} near the fold. The larger one exceeds the quartet of $V_+$ below $m\approx\SheetOvertakeM$ and then determines $\maxlam$. At the last computed point, $m=\SheetEndM$, the two moduli are \SheetEndUpper{} and \SheetEndLower{}, that of the quartet is \SheetEndQuartet{}, and the elliptic pair is near $\SheetEndAngle^\circ$. The continuation stopped there because its time limit was reached. We know of no dynamical reason, and where the sheet ends is open.
+
+\paragraph{Direction 2.}
+No self-dual symmetry survives, and simple negative multipliers are allowed. The doublet splits into two negative pairs in different blocks. One of them passes $-1$ at $m=\mCritDtwodTwoMinus$, a period-doubling point, and becomes elliptic (Figure~\ref{fig:bif}d). The branch reaches $d_{\min}/R=\TolDmin$ at $m=\EndDirTwoB$.
+
+\medskip
+In summary, no computed orbit on the four branches has more than \MaxBranchElliptic{} elliptic pairs. The complex quartet of the even block, or the real pairs into which it decays, is present on all of them and prevents linear stability.
+
+%-------------------------------------------------------------------------------------------------
+\section{A computer-assisted existence proof for one orbit}\label{sec:proof}
+
+The verification of Section~\ref{sec:method} is numerical. For the catalogue orbit with $T^*=\ProvenTstar$ and spatial group $D_2$ we also give a computer-assisted existence proof. Its shortest distance is large compared with that of most $D_2$ orbits, which keeps the enclosures narrow. Let $h=\tfrac12\cdot\ProvenPeriod$ (exact decimal), let $c\in\mathbb R^3$ be the point with 90 decimals given in the data package,
+\begin{equation*}
+c=(\ProvenStartX\ldots,\ \ProvenStartY\ldots,\ \ProvenStartZ\ldots),
+\end{equation*}
+and let $X=c+[-r,r]^3$ with $r=10^{-20}$.
+
+\begin{theorem}[computer-assisted, CAPD::DynSys]\label{thm:existence}
+There is exactly one $(x,y,z)\in X$ such that four unit masses released from rest at $(x,y,z)$, $(x,-y,-z)$, $(-x,y,-z)$, $(-x,-y,z)$ are all at rest again at time $h$. The solution exists for all times, is periodic with minimal period $2h$, and is not planar. All mutual distances stay above $\ProvenDistance$. The energy is $-1$ up to an error below $10^{-19}$, so $R=6/|E|$ is $6$ up to the same order and $d_{\min}/R>\ProvenDistanceR$; the slightly larger value in Table~\ref{tab:catalogue} is the numerical minimum itself.
+\end{theorem}
+\begin{proof}
+By Remark~\ref{rem:dtwo} the four bodies keep the positions $(x,y,z)$, $(x,-y,-z)$, $(-x,y,-z)$, $(-x,-y,z)$, and Newton's equations for them are equivalent to
+\begin{equation}\label{eq:reduced}
+\ddot x=-\frac x4\Bigl(\frac1{(x^2+y^2)^{3/2}}+\frac1{(x^2+z^2)^{3/2}}\Bigr)
+\end{equation}
+and its cyclic permutations. Write $q=(x,y,z)$, and let $F(\xi)=\dot q(h)$ for the solution with $q(0)=\xi$, $\dot q(0)=0$. The computer supplies the following facts, with interval arithmetic that encloses all rounding and truncation errors.
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item[(a)] For all $\xi\in X$ the solution exists on $[0,h]$, and at every time in $[0,h]$ the sums $x^2+y^2$, $x^2+z^2$, $y^2+z^2$ exceed positive bounds that give the distance in the theorem.
+\item[(b)] Let $[F(c)]$ and $[DF(X)]$ be the enclosures of $F(c)$ and of $DF$ on $X$, and $Y$ the numerical inverse of the midpoint of $[DF(X)]$. The set $K=c-Y[F(c)]+(I-Y[DF(X)])(X-c)$ lies in the interior of $X$; more precisely $|K-c|_\infty<\ProvenImage$.
+\item[(c)] For all $\xi\in X$ one fixed coordinate keeps its sign on $[0,t_1]$, one keeps its sign on $[t_2,h]$, and for $t_1\leq t\leq t_2$ some component of $\dot q(t)$ is not zero.
+\item[(d)] The enclosure of $q(h)$ for $\xi\in X$ does not meet $X$, and $xyz\neq0$ on $X$.
+\end{enumerate}
+In (a) and (c) the enclosures cover whole subintervals of time that together fill $[0,h]$, not only the end points of the integration steps.
+
+\emph{Existence and uniqueness.} Let $G(\xi)=\xi-YF(\xi)$. By the mean value theorem $G(\xi)-G(\eta)=(I-YA)(\xi-\eta)$ with some matrix $A\in[DF(X)]$ for $\xi,\eta\in X$, so $G(X)\subset K\subset X$ by (b), and Brouwer's theorem gives a fixed point $\xi^*$. Because $K$ lies in the interior of $X$, $\|I-YA\|_\infty<1$ for every such $A$. So $Y$ is invertible, $F(\xi^*)=0$, and there is no second zero in $X$. This is Krawczyk's test.
+
+\emph{Periodicity.} The equations do not change under $t\mapsto-t$. A solution at rest at $0$ and at $h$ is therefore even about both times, exists for all $t$ and satisfies $q(t+2h)=q(-t)=q(t)$. The bounds of (a) hold for all times.
+
+\emph{Minimal period.} By \eqref{eq:reduced}, $\ddot x$ has the sign opposite to $x$. While a coordinate keeps its sign, its velocity is strictly monotone. Since $\dot q(0)=\dot q(h)=0$, (c) implies $\dot q\neq0$ on $(0,h)$. If the minimal period were $2h/k$ with an integer $k\geq3$, the velocity would vanish at $2h/k<h$. If it were $h$, then $q(h)=q(0)\in X$, against (d).
+
+\emph{Not planar.} The four bodies lie in a plane only if $xyz=0$, which (d) excludes at $t=0$.
+\end{proof}
+
+Facts (a) to (d) were computed with the validated integrator of the library CAPD, version 6.0.0~\cite{Kapela2021}, with 200 bits. The same program finds that the box $X$, shifted by $10r$ in each coordinate, contains no solution, as it should. We repeated the computation with a Taylor integrator of our own in the ball arithmetic of Arb~\cite{Johansson2017}, which confirms (a) to (d), and with a second one that uses only integer arithmetic, which confirms (b). The three programs and their outputs are in the folder \texttt{existence\_proof} of the data package. The theorem says nothing about stability. The Floquet multipliers of this orbit, like all others in this paper, are numerical results.
+
+%-------------------------------------------------------------------------------------------------
+\section{Limitations, reproducibility and future work}\label{sec:end}
+
+\paragraph{Limitations.}
+Existence is proved for one orbit only (Theorem~\ref{thm:existence}). This paper is an unrefereed preprint, and no outside expert has reviewed that proof yet. The reduction argument and the CAPD driver code are included in full in the data package for such a review. The other orbits, all Floquet multipliers and the mass families are numerical results. The catalogue is not complete. We know one further orbit with equal masses, $T^*=\TstarExtra$, that passes the same verification and has \NExtraElliptic{} elliptic pairs. It was met on a mass family that folds and returns to $m=1$, after the $C_2$ part of the catalogue had been fixed, and is not listed. Its initial conditions are in the data package (file \texttt{orbits/A\_T55\_h34\_return1.json} of the folder \texttt{stability\_hunt}). The catalogue is also biased towards orbits with the spatial symmetry $C_2$ or $D_2$, because the searches started from such shapes. The limit $d_{\min}/R>\TolDmin$ is a choice, not a bound set by the integrator, which adapts its step and needed no regularization for \orbC{}. It excludes the orbit \orbC{} and ends two of the four mass branches, although the families go on. Statements about the branches hold for the computed ranges and point spacing. Only masses $(1,1,m,m)$ were studied systematically. The statistical comparison in Section~\ref{sec:catalogue} rests on few orbits.
+
+\paragraph{Reproducibility.}
+The data package contains the initial conditions of all orbits with 32 significant digits, the programs, the audit results and a stand-alone verifier. SHA-256 checksums fix the files. The verifier, \texttt{verify\_standalone.py}, needs only Python and the library mpmath. It integrates the 75 orbits of the catalogue, the addendum and Table~\ref{tab:bif} again with a separate Taylor code of order 30 in 50 digits, and compares the results with the printed tables. During the work a single script recomputed the verification, the pairwise comparison and the spectra from the orbit files, and generated or checked every table and every measured number of this paper. It is included for inspection, but it also needs compiled programs that are not part of the package. The interval computations of Section~\ref{sec:proof} are separate; the script \texttt{capd\_setup\_and\_run.sh} downloads and builds CAPD on Ubuntu and repeats them. The package is archived at Zenodo, \href{https://doi.org/10.5281/zenodo.25804209}{doi:10.5281/zenodo.25804209}, and is also available at \url{https://github.com/ardafianchetto/spatial-4body-brake-orbits}.
+
+\paragraph{Future work.}
+Four questions are open. Where does the second sheet of the family from \orbB{} end? What are the orbits of period $2T$ that should branch off at $m=\mCritDtwodTwoMinus$, and those at the $+1$ events? What happens when the masses are split in a general way, so that no symmetry is left? And is there a linearly stable orbit, with five elliptic pairs, in this problem? We found none, neither in the catalogue nor on the mass families.
+
+\paragraph{Use of AI tools.}
+The author set the goals of the project, directed the work and reviewed the results. AI tools (Claude, Gemini) were used for programming, for the numerical work and for preparing the text. The author takes full responsibility for the content.
+
+\bibliographystyle{abbrvnat}
+\bibliography{references}
+
+%-------------------------------------------------------------------------------------------------
+\clearpage
+\appendix
+\section{List of orbits}\label{sec:appendix}
+
+Table~\ref{tab:catalogue} lists all \NOrbits{} orbits by increasing $\Tinv$. ``Spatial'' is the spatial group, ``with $T/2$'' the space-time group of a self-dual orbit. The two orbits whose names begin with \texttt{asym} have the masses $1$, $0.9$, $0.8$, $0.7$; their $T^*$ is not comparable with that of the others.
+
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\setlength{\extrarowheight}{0.6pt}
+\setlength{\LTcapwidth}{\textwidth}
+\input{../solutions/publication_gate/tables/main_catalogue.tex}
+}
+
+\end{document}
