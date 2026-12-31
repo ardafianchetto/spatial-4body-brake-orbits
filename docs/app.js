@@ -26,7 +26,7 @@ const scientific = x => {
   const [a, e] = x.toExponential(2).split('e');
   return `${a} × 10<sup>${e.replace('+', '').replace('-', '−')}</sup>`;
 };
-const multiplier = x => x < 1e5 ? x.toPrecision(4) : scientific(x);
+const multiplier = x => x === 1 ? '1' : x < 1e5 ? x.toPrecision(4) : scientific(x);
 const T_INV = '<var>T</var><sub>inv</sub>';
 
 const key = o => o.equal_masses ? `<var>T</var>* ${o.T_star.toFixed(2)}` : `${T_INV} ${o.T_inv.toFixed(3)}`;
@@ -56,8 +56,9 @@ function showFacts(o) {
     ['max |λ|', multiplier(o.max_mod)],
   ];
   $('data').innerHTML = rows.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
-  $('brief').innerHTML = `linearly unstable, max |λ| ${multiplier(o.max_mod)}`;
+  $('brief').innerHTML = `linearly ${o.elliptic_pairs === 5 ? 'stable' : 'unstable'}, max |λ| ${multiplier(o.max_mod)}`;
   $('file-name').textContent = o.name;
+  $('file-place').textContent = o.doi ? `Zenodo archive ${o.doi}` : 'GitHub repository';
 }
 
 // Height in the chart, 0 (top) ... 100: logarithmic from 1 R down to 1e-4 R.
@@ -68,7 +69,7 @@ function showChart(o, D) {
   for (let j = 0; j < D.time.length; j++) path += `${j ? 'L' : 'M'}${(1000 * D.time[j]).toFixed(2)} ${height(D.near[j]).toFixed(2)}`;
   $('curve').setAttribute('d', path);
   $('lowest').innerHTML = scientific(o.d_min_norm);
-  $('lowest').style.left = `${100 * D.closest}%`;
+  $('lowest').style.left = `max(2.3rem, ${100 * D.closest}%)`;  // clear of the scale
   $('lowest').style.top = `${height(o.d_min_norm)}%`;
   $('lowest').classList.toggle('below', height(o.d_min_norm) < 75);
 }
@@ -344,6 +345,7 @@ function createStage(canvas) {
     content = new THREE.Group();
     scene.add(content);
     const heaviest = Math.max(...orbit.masses);
+    const disc = m => { const r = Math.cbrt(m / heaviest); return BODY * Math.max(r, 0.5 + r / 4); };  // light bodies stay visible
     bodies = colors.map((hex, b) => {
       const color = new THREE.Color(hex), pale = color.clone().lerp(ground, dark ? 0.6 : 0.32), half = D.path[b].subarray(0, 3 * (D.half + 1));
       const mesh = material => {
@@ -355,7 +357,7 @@ function createStage(canvas) {
       light.visible = dark;
       content.add(light);
       return {
-        color, pale, size: BODY * Math.cbrt(orbit.masses[b] / heaviest),
+        color, pale, size: disc(orbit.masses[b]),
         gap: fatLine(half, null, { color: ground, linewidth: GAP_WIDTH }, 0),
         path: fatLine(half, null, { color: pale, linewidth: PATH_WIDTH }, 1),
         trail: fatLine(new Float32Array(3 * (D.longest + 3)), new Float32Array(3 * (D.longest + 3)), { linewidth: TRAIL_WIDTH }, 2),

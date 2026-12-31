@@ -217,6 +217,7 @@ pre { margin: .7rem 0; padding: .8rem 1rem; overflow-x: auto; background: var(--
   .orbits { padding-block: .1rem .5rem; }
   #orbits { display: flex; align-items: center; gap: .4rem; margin: 0 -1rem; padding: .2rem 1rem; overflow-x: auto; scrollbar-width: none; }
   #orbits p { flex: none; width: min-content; margin: 0; line-height: 1.2; }
+  #orbits p:first-child { min-width: 6.4rem; }
   #orbits p:not(:first-child) { margin-left: .5rem; min-width: 5rem; }
   #orbits label { flex: none; display: flex; flex-wrap: wrap; gap: 0 .5rem; width: 7.6rem; margin: 0; padding: .3rem .6rem; background: var(--control); border: 1px solid var(--rule); line-height: 1.3; }
   #orbits label:has(:checked) { border-color: var(--ink); }
