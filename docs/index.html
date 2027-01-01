@@ -5,11 +5,11 @@
 <title>Four bodies fall, and come to rest again</title>
 <meta name="claude:search" content="Scroll-driven 3D showcase of periodic brake orbits of four bodies in space. It renders real computed orbits as long-exposure light trails, plays 68 of them on one clock, compares a stable with an unstable orbit by live integration, and shows how the results were checked. English and Turkish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="68 computed brake orbits of four bodies in space and one that is linearly stable, drawn as long exposures.">
+<meta name="description" content="Let four bodies go and they almost never all stop again. Arda Dirice found 68 motions where they do: to our knowledge, the first in 3D without a collision.">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Four bodies fall, and come to rest again">
-<meta property="og:description" content="68 computed brake orbits of four bodies in space and one that is linearly stable, drawn as long exposures.">
+<meta property="og:description" content="Let four bodies go and they almost never all stop again. Arda Dirice found 68 motions where they do: to our knowledge, the first in 3D without a collision.">
 <meta property="og:url" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/">
 <meta property="og:image" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/cover.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,9 +18,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script>document.documentElement.lang = (() => { try { return localStorage.getItem('lang'); } catch {} })() ?? (navigator.language.startsWith('tr') ? 'tr' : 'en');</script>
-<script type="module" src="app.js?v=2"></script>
+<script type="module" src="app.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#catalogue"><span lang="en">Skip to the catalogue</span><span lang="tr">Kataloğa geç</span></a>
@@ -47,10 +47,10 @@
   <div class="stage" data-drag="hero">
     <div id="title">
       <h1><span class="heard" lang="en">Four bodies fall, and come to rest again.</span><span class="heard" lang="tr">Dört cisim düşüyor ve yeniden duruyor.</span><span lang="en" aria-hidden="true"><i><b>F</b><b>o</b><b>u</b><b>r</b><b>&nbsp;</b><b>b</b><b>o</b><b>d</b><b>i</b><b>e</b><b>s</b></i><i><b>f</b><b>a</b><b>l</b><b>l</b><b>,</b><b>&nbsp;</b><b>a</b><b>n</b><b>d</b><b>&nbsp;</b><b>c</b><b>o</b><b>m</b><b>e</b></i><i><b>t</b><b>o</b><b>&nbsp;</b><b>r</b><b>e</b><b>s</b><b>t</b><b>&nbsp;</b><b>a</b><b>g</b><b>a</b><b>i</b><b>n</b><b>.</b></i></span><span lang="tr" aria-hidden="true"><i><b>D</b><b>ö</b><b>r</b><b>t</b><b>&nbsp;</b><b>c</b><b>i</b><b>s</b><b>i</b><b>m</b></i><i><b>d</b><b>ü</b><b>ş</b><b>ü</b><b>y</b><b>o</b><b>r</b><b>&nbsp;</b><b>v</b><b>e</b></i><i><b>y</b><b>e</b><b>n</b><b>i</b><b>d</b><b>e</b><b>n</b></i><i><b>d</b><b>u</b><b>r</b><b>u</b><b>y</b><b>o</b><b>r</b><b>.</b></i></span></h1>
-      <p><span lang="en">Let go in empty space, they fall towards each other, pass without colliding and stop together at one instant. I computed 68 such orbits. One more, with unequal masses, is linearly stable.</span>
-         <span lang="tr">Boşlukta bırakılınca birbirlerine doğru düşer, çarpışmadan geçer ve aynı anda dururlar. Böyle 68 yörünge hesapladım. Kütleleri farklı olan bir başkası ise doğrusal olarak kararlı.</span></p>
+      <p><span lang="en">Let four bodies go in empty space and, as a rule, they never all stop together again. I found 68 motions where they do. To my knowledge, these are the first in three dimensions without a collision.</span>
+         <span lang="tr">Dört cismi boşlukta bırakırsan, genellikle bir daha hep birlikte durmazlar. Ben durdukları 68 hareket buldum. Bildiğim kadarıyla bunlar, üç boyutta ve çarpışmasız ilk örnekler.</span></p>
       <div class="foot">
-        <p class="by">Arda Dirice</p>
+        <p class="by"><span lang="en">Discovered by</span><span lang="tr">Keşfeden</span> <b>Arda Dirice</b></p>
         <p class="hint"><i></i><span lang="en">Scroll to move time</span><span lang="tr">Kaydır, zaman ilerlesin</span></p>
       </div>
     </div>
@@ -89,10 +89,10 @@
 
 <section id="catalogue">
   <div class="head">
-    <h2><span lang="en">68 orbits on one clock</span><span lang="tr">Tek saatte 68 yörünge</span></h2>
+    <h2><span lang="en">68 discoveries on one clock</span><span lang="tr">Tek saatte 68 keşif</span></h2>
     <div>
-      <p><span lang="en">Every period is stretched to the same length here, so all 272 bodies come to rest at the same moment. To our knowledge, these are the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions. Pick one to open it full screen.</span>
-         <span lang="tr">Burada bütün periyotlar aynı süreye getirildi, böylece 272 cismin hepsi aynı anda duruyor. Bildiğimiz kadarıyla bunlar, uzaysal dört cisim probleminin sayısal başlangıç koşullarıyla verilen ilk çarpışmasız periyodik fren yörüngeleri. Birini seçince tam ekran açılır.</span></p>
+      <p><span lang="en">A motion that starts at rest and comes to rest again is called a brake orbit. To our knowledge, nobody had published one for four bodies in three dimensions that avoids collisions and comes with the numbers to start it. Here are 68. They all run at the same pace, so all 272 bodies stop at the same moment. Pick one to open it full screen.</span>
+         <span lang="tr">Durgun başlayıp yeniden duran harekete fren yörüngesi denir. Bildiğimiz kadarıyla daha önce kimse dört cisim için üç boyutta, çarpışmasız ve başlangıç sayılarıyla birlikte bir örnek yayımlamamıştı. Burada 68 tane var. Hepsi aynı tempoda oynuyor, böylece 272 cisim aynı anda duruyor. Birini seçince tam ekran açılır.</span></p>
       <fieldset id="sort">
         <legend><span lang="en">Sort by</span><span lang="tr">Sırala</span></legend>
         <label><input type="radio" name="sort" value="Ti" checked><span><span lang="en">Period</span><span lang="tr">Periyot</span></span></label>
@@ -109,8 +109,8 @@
   <div class="stage">
     <div class="head">
       <h2><span lang="en">The same nudge, two outcomes</span><span lang="tr">Aynı dürtme, iki sonuç</span></h2>
-      <p><span lang="en">Ten copies of each orbit start slightly off. The catalogue orbit scatters them. The other one, found later, keeps them together, as long as the nudge is small: at 1/100 it breaks too. Your browser is solving the equations of motion as you watch.</span>
-         <span lang="tr">Her yörüngenin on kopyası biraz kaymış başlıyor. Katalog yörüngesi onları dağıtıyor. Sonradan bulunan diğeri bir arada tutuyor, ama yalnızca dürtme küçükse: 1/100’de o da dağılıyor. Hareket denklemlerini şu anda senin tarayıcın çözüyor.</span></p>
+      <p><span lang="en">Ten copies of each orbit start slightly off. The catalogue orbit scatters them. The other one, which I found later, keeps them together when the nudge is very small. Mathematicians call this linear stability. At 1/100 it breaks too. Your browser is solving the equations of motion as you watch.</span>
+         <span lang="tr">Her yörüngenin on kopyası biraz kaymış başlıyor. Katalog yörüngesi onları dağıtıyor. Sonradan bulduğum diğeri, dürtme çok küçükse bir arada tutuyor. Matematikte buna doğrusal kararlılık denir. 1/100’de o da dağılıyor. Hareket denklemlerini şu anda senin tarayıcın çözüyor.</span></p>
     </div>
     <div class="pair">
       <div class="view" id="loose" data-drag="loose"><p><b><span lang="en">Unstable</span><span lang="tr">Kararsız</span></b> <span lang="en">four equal masses</span><span lang="tr">dört eşit kütle</span></p></div>
