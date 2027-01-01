@@ -5,7 +5,8 @@ Data, programs and paper for a numerical catalogue of 68 periodic orbits of the 
 - Paper: [paper/main.pdf](paper/main.pdf)
 - DOI: [10.5281/zenodo.25804209](https://doi.org/10.5281/zenodo.25804209)
 - Repository: https://github.com/ardafianchetto/spatial-4body-brake-orbits
-- 3D view of seven orbits in the browser: https://ardafianchetto.github.io/spatial-4body-brake-orbits/ (six from this catalogue, and a linearly stable one from a second preprint, [10.5281/zenodo.25844056](https://doi.org/10.5281/zenodo.25844056))
+- Showcase in the browser: https://ardafianchetto.github.io/spatial-4body-brake-orbits/ (animated view of all 68 orbits, and of a linearly stable one from a second preprint, [10.5281/zenodo.25844056](https://doi.org/10.5281/zenodo.25844056))
+- 3D viewer with measurements for seven of these orbits: https://ardafianchetto.github.io/spatial-4body-brake-orbits/viewer/
 
 ## Check the orbits yourself
 
