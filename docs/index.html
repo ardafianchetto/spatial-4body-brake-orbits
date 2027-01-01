@@ -2,173 +2,224 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Brake orbits of the spatial four-body problem</title>
-<meta name="description" content="To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions. Six of them in 3D, and a linearly stable orbit from a second preprint.">
-<meta name="theme-color" content="#0e1114">
+<title>Four bodies fall, and come to rest again</title>
+<meta name="claude:search" content="Scroll-driven 3D showcase of periodic brake orbits of four bodies in space. It renders real computed orbits as long-exposure light trails, plays 68 of them on one clock, compares a stable with an unstable orbit by live integration, and shows how the results were checked. English and Turkish.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="68 computed brake orbits of four bodies in space and one that is linearly stable, drawn as long exposures.">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Brake orbits of four bodies in space">
-<meta property="og:description" content="To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions. Six of them in 3D, and a linearly stable orbit from a second preprint.">
+<meta property="og:title" content="Four bodies fall, and come to rest again">
+<meta property="og:description" content="68 computed brake orbits of four bodies in space and one that is linearly stable, drawn as long exposures.">
 <meta property="og:url" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/">
-<meta property="og:image" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/cover.png">
+<meta property="og:image" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Four numbered bodies on curved paths against a black sky, with circles and squares at the points where they rest">
+<meta property="og:image:alt" content="Light trails of four bodies on a black sky, brightest where the bodies come to rest">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js"}}</script>
+<script>document.documentElement.lang = (() => { try { return localStorage.getItem('lang'); } catch {} })() ?? (navigator.language.startsWith('tr') ? 'tr' : 'en');</script>
 <script type="module" src="app.js"></script>
 </head>
 <body>
-<canvas id="scene" tabindex="0" role="application" aria-label="3D view of the orbit. Arrow keys rotate, plus and minus zoom, R resets the view."></canvas>
+<a class="skip" href="#catalogue"><span lang="en">Skip to the catalogue</span><span lang="tr">Kataloğa geç</span></a>
+<canvas id="sky" aria-hidden="true"></canvas>
 
-<main id="layout">
-  <div class="panel">
-  <header class="intro">
-    <h1>Brake orbits of four bodies in space</h1>
-    <p class="author">Arda Dirice</p>
-    <p class="claim">To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions.</p>
-    <p class="explain">All four bodies start at rest, fall under their mutual gravity, and stop again after half a period. Then they retrace their paths.</p>
-  </header>
-
-  <nav class="links" aria-label="Paper and data">
-    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits/blob/main/paper/main.pdf">Paper</a>
-    <a href="https://doi.org/10.5281/zenodo.25804209">DOI</a>
-    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits">GitHub</a>
-    <button type="button" id="open-about">About and cite</button>
+<header id="bar">
+  <nav>
+    <a href="#orbit"><span lang="en">Orbit</span><span lang="tr">Yörünge</span></a>
+    <a href="#catalogue"><span lang="en">Catalogue</span><span lang="tr">Katalog</span></a>
+    <a href="#stability"><span lang="en">Stability</span><span lang="tr">Kararlılık</span></a>
+    <a href="#models"><span lang="en">Models</span><span lang="tr">Modeller</span></a>
+    <a href="#evidence"><span lang="en">Evidence</span><span lang="tr">Kanıt</span></a>
+    <a href="#papers"><span lang="en">Papers</span><span lang="tr">Makaleler</span></a>
   </nav>
+  <div>
+    <button type="button" id="pause" aria-pressed="false"><span lang="en">Pause motion</span><span lang="tr">Hareketi durdur</span></button>
+    <button type="button" id="language"><span lang="en">Türkçe</span><span lang="tr">English</span></button>
+  </div>
+</header>
 
-  <fieldset class="orbits">
-    <legend>Orbit</legend>
-    <div class="columns" aria-hidden="true"><span>Orbit</span><span>Symmetry</span><span>Elliptic pairs</span><span>max |λ|</span></div>
-    <div id="orbits"></div>
-    <p class="unstable">The first orbit is linearly stable (<a href="https://doi.org/10.5281/zenodo.25844056">preprint</a>). The other six are linearly unstable.</p>
-  </fieldset>
+<main>
+<section id="orbit" class="night">
+  <div class="stage" data-drag="hero">
+    <div id="title">
+      <h1><span class="heard" lang="en">Four bodies fall, and come to rest again.</span><span class="heard" lang="tr">Dört cisim düşüyor ve yeniden duruyor.</span><span lang="en" aria-hidden="true"><i><b>F</b><b>o</b><b>u</b><b>r</b><b>&nbsp;</b><b>b</b><b>o</b><b>d</b><b>i</b><b>e</b><b>s</b></i><i><b>f</b><b>a</b><b>l</b><b>l</b><b>,</b><b>&nbsp;</b><b>a</b><b>n</b><b>d</b><b>&nbsp;</b><b>c</b><b>o</b><b>m</b><b>e</b></i><i><b>t</b><b>o</b><b>&nbsp;</b><b>r</b><b>e</b><b>s</b><b>t</b><b>&nbsp;</b><b>a</b><b>g</b><b>a</b><b>i</b><b>n</b><b>.</b></i></span><span lang="tr" aria-hidden="true"><i><b>D</b><b>ö</b><b>r</b><b>t</b><b>&nbsp;</b><b>c</b><b>i</b><b>s</b><b>i</b><b>m</b></i><i><b>d</b><b>ü</b><b>ş</b><b>ü</b><b>y</b><b>o</b><b>r</b><b>&nbsp;</b><b>v</b><b>e</b></i><i><b>y</b><b>e</b><b>n</b><b>i</b><b>d</b><b>e</b><b>n</b></i><i><b>d</b><b>u</b><b>r</b><b>u</b><b>y</b><b>o</b><b>r</b><b>.</b></i></span></h1>
+      <p><span lang="en">Let go in empty space, they fall towards each other, pass without colliding and stop together at one instant. I computed 68 such orbits. One more, with unequal masses, is linearly stable.</span>
+         <span lang="tr">Boşlukta bırakılınca birbirlerine doğru düşer, çarpışmadan geçer ve aynı anda dururlar. Böyle 68 yörünge hesapladım. Kütleleri farklı olan bir başkası ise doğrusal olarak kararlı.</span></p>
+      <p class="by">Arda Dirice</p>
+    </div>
 
-  <details class="facts" id="facts">
-    <summary>Orbit data <span id="brief"></span></summary>
-    <dl id="data"></dl>
-    <p class="note">Verified with 50-digit arithmetic. The animation is a visualization, not a verification.</p>
-  </details>
+    <div class="said" data-from="0.1" data-to="0.235">
+      <h2><span lang="en">They start at rest</span><span lang="tr">Hareketsiz başlarlar</span></h2>
+      <p><span lang="en">Nothing pushes them. Only their own gravity acts. As in a long-exposure photograph, light builds up where a body lingers.</span>
+         <span lang="tr">Onları iten bir şey yok, yalnızca kendi kütleçekimleri etkili. Uzun pozlamalı bir fotoğrafta olduğu gibi, cisim nerede oyalanırsa ışık orada birikir.</span></p>
+    </div>
+    <div class="said" data-from="0.27" data-to="0.53">
+      <h2><span lang="en">This looks like a collision</span><span lang="tr">Çarpışma gibi görünüyor</span></h2>
+      <p><span lang="en">It is a near miss. If the closest bodies had started 1 km apart, they would pass each other here at 16 cm.</span>
+         <span lang="tr">Aslında kıl payı geçiş. En yakın iki cisim 1 km arayla başlasaydı, burada birbirlerinin 16 cm yanından geçerlerdi.</span></p>
+      <p class="zoom"><output id="zoom"></output></p>
+    </div>
+    <div class="said" data-from="0.63" data-to="0.755">
+      <h2><span lang="en">All four stop at once</span><span lang="tr">Dördü birden duruyor</span></h2>
+      <p><span lang="en">Half a period has passed. For an ordinary starting position this moment never comes.</span>
+         <span lang="tr">Yarım periyot geçti. Sıradan bir başlangıç konumunda bu an hiç gelmez.</span></p>
+    </div>
+    <div class="said" data-from="0.785" data-to="0.97">
+      <h2><span lang="en">Then back the same way</span><span lang="tr">Sonra aynı yoldan geri</span></h2>
+      <p><span lang="en">From rest, the motion can only run in reverse. Each body retraces its path to where it started, and the fall begins again.</span>
+         <span lang="tr">Duran bir sistem ancak hareketini tersine oynatabilir. Her cisim izini sürerek başladığı yere döner ve düşüş yeniden başlar.</span></p>
+    </div>
+
+    <div id="clock" aria-hidden="true">
+      <i></i>
+      <b style="left:0"><span lang="en">rest</span><span lang="tr">duruş</span></b>
+      <b id="pass"><span lang="en">near miss</span><span lang="tr">kıl payı</span></b>
+      <b style="left:50%"><span lang="en">rest</span><span lang="tr">duruş</span></b>
+      <b style="left:100%"><span lang="en">rest</span><span lang="tr">duruş</span></b>
+    </div>
+  </div>
+</section>
+
+<section id="catalogue">
+  <div class="head">
+    <h2><span lang="en">68 orbits on one clock</span><span lang="tr">Tek saatte 68 yörünge</span></h2>
+    <div>
+      <p><span lang="en">Every period is stretched to the same length here, so all 272 bodies come to rest at the same moment. To our knowledge, these are the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions.</span>
+         <span lang="tr">Burada bütün periyotlar aynı süreye getirildi, böylece 272 cismin hepsi aynı anda duruyor. Bildiğimiz kadarıyla bunlar, uzaysal dört cisim probleminin sayısal başlangıç koşullarıyla verilen ilk çarpışmasız periyodik fren yörüngeleri.</span></p>
+      <fieldset id="sort">
+        <legend><span lang="en">Sort by</span><span lang="tr">Sırala</span></legend>
+        <label><input type="radio" name="sort" value="Ti" checked><span><span lang="en">Period</span><span lang="tr">Periyot</span></span></label>
+        <label><input type="radio" name="sort" value="d"><span><span lang="en">Closest pass</span><span lang="tr">En yakın geçiş</span></span></label>
+        <label><input type="radio" name="sort" value="mod"><span><span lang="en">Error growth</span><span lang="tr">Hata büyümesi</span></span></label>
+      </fieldset>
+    </div>
+  </div>
+  <div id="sheet" aria-live="off"></div>
+  <p class="note" id="sortnote"></p>
+</section>
+
+<section id="stability" class="night">
+  <div class="stage">
+    <div class="head">
+      <h2><span lang="en">The same nudge, two outcomes</span><span lang="tr">Aynı dürtme, iki sonuç</span></h2>
+      <p><span lang="en">Ten copies of each orbit start slightly off. The catalogue orbit scatters them. The other one, found later, keeps them together, as long as the nudge is small: at 1/100 it breaks too. Your browser is solving the equations of motion as you watch.</span>
+         <span lang="tr">Her yörüngenin on kopyası biraz kaymış başlıyor. Katalog yörüngesi onları dağıtıyor. Sonradan bulunan diğeri bir arada tutuyor, ama yalnızca dürtme küçükse: 1/100’de o da dağılıyor. Hareket denklemlerini şu anda senin tarayıcın çözüyor.</span></p>
+    </div>
+    <div class="pair">
+      <div class="view" id="loose" data-drag="loose"><p><b><span lang="en">Unstable</span><span lang="tr">Kararsız</span></b> <span lang="en">four equal masses</span><span lang="tr">dört eşit kütle</span></p></div>
+      <div class="view" id="tight" data-drag="tight"><p><b><span lang="en">Linearly stable</span><span lang="tr">Doğrusal kararlı</span></b> <span lang="en">masses</span><span lang="tr">kütleler</span> 1000 : 51 : 33 : 4</p></div>
+    </div>
+    <div class="growth">
+      <div class="chart">
+        <p id="charttitle"></p>
+        <svg id="growth" role="img"></svg>
+      </div>
+      <div class="controls">
+        <fieldset id="nudge">
+          <legend><span lang="en">Nudge, as a share of the orbit’s radius</span><span lang="tr">Dürtme, yörünge yarıçapının oranı olarak</span></legend>
+          <label><input type="radio" name="nudge" value="0.0001" checked><span>1/<span class="n">10000</span></span></label>
+          <label><input type="radio" name="nudge" value="0.001"><span>1/<span class="n">1000</span></span></label>
+          <label><input type="radio" name="nudge" value="0.01"><span>1/100</span></label>
+        </fieldset>
+        <button type="button" id="again"><span lang="en">Nudge again</span><span lang="tr">Yeniden dürt</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="models">
+  <canvas id="case" data-drag="models" aria-hidden="true"></canvas>
+  <div class="text">
+    <h2><span lang="en">Orbits in metal</span><span lang="tr">Metalden yörüngeler</span></h2>
+    <p><span lang="en">Mathematicians used to build curves in brass and wire to understand them. Each rail here is the computed path of one body, and the balls run on it with the computed timing. Drag to turn the model.</span>
+       <span lang="tr">Matematikçiler eğrileri anlamak için pirinçten ve telden modeller yapardı. Buradaki her ray bir cismin hesaplanmış yolu. Toplar da rayda hesaplanan zamanlamayla kayıyor. Modeli çevirmek için sürükle.</span></p>
+    <fieldset id="pick">
+      <legend><span lang="en">In the case</span><span lang="tr">Vitrindeki yörünge</span></legend>
+      <label><input type="radio" name="model" value="0" checked><span><span lang="en">The near miss</span><span lang="tr">Kıl payı geçen</span></span></label>
+      <label><input type="radio" name="model" value="1"><span><span lang="en">Slowest error growth</span><span lang="tr">Hatası en yavaş büyüyen</span></span></label>
+      <label><input type="radio" name="model" value="2"><span><span lang="en">Longest period</span><span lang="tr">En uzun periyotlu</span></span></label>
+      <label><input type="radio" name="model" value="3"><span><span lang="en">Linearly stable</span><span lang="tr">Doğrusal kararlı</span></span></label>
+    </fieldset>
+    <button type="button" id="stl"><span lang="en">Download for 3D printing (STL)</span><span lang="tr">3B baskı için indir (STL)</span></button>
+    <p class="note"><span lang="en">About 120 mm across. The rails are thicker than the gaps between the paths, so they join where bodies pass closely.</span>
+       <span lang="tr">Yaklaşık 120 mm çapında. Raylar yollar arasındaki boşluktan kalın olduğu için yakın geçişlerde birbirine kaynar.</span></p>
+  </div>
+</section>
+
+<section id="evidence" class="plate">
+  <div class="first">
+    <div class="text">
+      <h2><span lang="en">Measured on the negative</span><span lang="tr">Ölçüm negatifte yapılır</span></h2>
+      <p><span lang="en">Astronomers measured positions on glass negatives, black stars on a clear plate. Here is the stable orbit on such a plate. After one full period every body should be back where it was let go. How close does it come?</span>
+         <span lang="tr">Gökbilimciler konumları cam negatiflerde, saydam plaka üzerindeki siyah yıldızlarda ölçerdi. Kararlı yörünge burada böyle bir plakada. Tam bir periyot sonra her cismin bırakıldığı yere dönmüş olması gerekir. Peki ne kadar yakına dönüyor?</span></p>
+    </div>
+    <div class="view" id="negative" data-drag="negative"></div>
   </div>
 
-  <div id="view">
-    <p id="rest" aria-hidden="true"><b>All four bodies at rest</b><span id="rest-time"></span></p>
-    <div id="labels" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i></div>
-    <svg id="axes" viewBox="-42 -42 84 84" aria-hidden="true">
-      <defs><marker id="tip" viewBox="0 0 8 6" refX="7" refY="3" markerWidth="8" markerHeight="6" orient="auto"><path d="M0 0 8 3 0 6Z"/></marker></defs>
-      <line/><line/><line/><text>x</text><text>y</text><text>z</text>
-    </svg>
-    <div id="scale" aria-hidden="true"></div>
-    <button type="button" id="theme" aria-label="White background" title="White background"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2v16a8 8 0 0 1 0-16Z"/></svg></button>
-    <p id="message" role="status">Loading the 3D view…</p>
-    <noscript><p class="static">This page needs JavaScript for the 3D view. The orbits and the paper are in the <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits">GitHub repository</a>.</p></noscript>
+  <div class="digits">
+    <h3><span lang="en">The first 25 decimals of all twelve coordinates agree</span><span lang="tr">On iki koordinatın hepsinde ilk 25 ondalık aynı</span></h3>
+    <div id="digits" role="img"></div>
+    <p class="note"><span lang="en">Black: identical at the start and after one period. Red: what the 50-digit integration gives after one period, where it differs.</span>
+       <span lang="tr">Siyah: başlangıçta ve bir periyot sonra aynı olan basamaklar. Kırmızı: 50 basamaklı hesabın bir periyot sonra verdiği, farklı basamaklar.</span></p>
   </div>
 
-  <section class="transport" id="transport" aria-label="Playback">
-    <div class="reading"><span>Distance of the closest pair</span> <output id="now-d"></output><output id="now-t"></output></div>
-    <div class="chart">
-      <span class="tick" style="--at:0">1 <var>R</var></span><span class="tick" style="--at:.5">10<sup>−2</sup></span><span class="tick" style="--at:1">10<sup>−4</sup></span>
-      <div class="plot">
-        <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path class="rule" d="M0 0V100M500 0V100M1000 0V100M0 50H1000M0 100H1000"/><path id="curve"/></svg>
-        <span id="lowest" aria-hidden="true"></span>
-        <i id="dot"></i>
-        <input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-label="Time within one period">
-      </div>
-      <div class="times" aria-hidden="true"><span><var>t</var> = 0</span><span><var>T</var>/2</span><span><var>T</var></span></div>
+  <div class="claims">
+    <div>
+      <h3><span lang="en">What has been checked</span><span lang="tr">Neler denetlendi</span></h3>
+      <ul>
+        <li><span lang="en">Every orbit was integrated over a full period in 50-digit arithmetic, with no symmetry assumed.</span><span lang="tr">Her yörünge 50 basamaklı aritmetikle, simetri varsayılmadan, tam bir periyot boyunca hesaplandı.</span></li>
+        <li><span lang="en">A second program that shares no code with the first repeated the check.</span><span lang="tr">İlkiyle hiç ortak kodu olmayan ikinci bir program denetimi tekrarladı.</span></li>
+        <li><span lang="en">For the stable orbit, a computer-assisted proof shows that it exists, has no collision, is not flat and is linearly stable. The interval computation was done in two coordinate systems.</span><span lang="tr">Kararlı yörünge için bilgisayar destekli bir kanıt, onun var olduğunu, çarpışma içermediğini, düzlemsel olmadığını ve doğrusal olarak kararlı olduğunu gösteriyor. Aralık hesabı iki ayrı koordinat sisteminde yapıldı.</span></li>
+      </ul>
     </div>
-    <div class="controls">
-      <button type="button" id="play">Play</button>
-      <div class="jumps" role="group" aria-label="Go to">
-        <button type="button" data-go="start"><i class="ring"></i>Rest at <var>t</var> = 0</button>
-        <button type="button" data-go="closest">Closest pass</button>
-        <button type="button" data-go="half"><i class="square"></i>Rest at <var>T</var>/2</button>
-      </div>
-      <label class="speed">Speed
-        <select id="speed">
-          <option value="0.0625">1/16×</option><option value="0.125">1/8×</option><option value="0.25">1/4×</option><option value="0.5">1/2×</option>
-          <option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
-        </select>
-      </label>
-      <button type="button" id="reset">Reset view</button>
+    <div>
+      <h3><span lang="en">What remains open</span><span lang="tr">Neler açık</span></h3>
+      <ul>
+        <li><span lang="en">The proof has not been refereed, and no independent expert has checked it yet.</span><span lang="tr">Kanıt hakem denetiminden geçmedi ve henüz bağımsız bir uzman tarafından incelenmedi.</span></li>
+        <li><span lang="en">Linear stability covers very small disturbances. Nothing is claimed for all times.</span><span lang="tr">Doğrusal kararlılık çok küçük bozulmalar için geçerlidir. Sonsuza kadar kararlılık iddia edilmiyor.</span></li>
+        <li><span lang="en">The bodies are points. Their closest passes are so tight that real bodies would have to be very small.</span><span lang="tr">Cisimler noktasal. En yakın geçişler o kadar dar ki gerçek cisimlerin çok küçük olması gerekirdi.</span></li>
+        <li><span lang="en">Chen proved in 2014 that such orbits exist with collisions. New here are collisionless ones with numbers to start from.</span><span lang="tr">Chen 2014’te bu tür yörüngelerin çarpışmalı olanlarının varlığını kanıtladı. Burada yeni olan, çarpışmasız ve başlangıç sayıları verilmiş yörüngeler.</span></li>
+      </ul>
     </div>
-  </section>
+  </div>
+
+  <div class="papers" id="papers">
+    <h2><span lang="en">Read and repeat it</span><span lang="tr">Oku, kendin de hesapla</span></h2>
+    <div class="list">
+      <a href="https://doi.org/10.5281/zenodo.25804209"><b><span lang="en">Catalogue of 68 orbits</span><span lang="tr">68 yörüngelik katalog</span></b><span><span lang="en">Preprint, data and programs</span><span lang="tr">Ön baskı, veriler ve programlar</span></span><span>doi 10.5281/zenodo.25804209</span></a>
+      <a href="https://doi.org/10.5281/zenodo.25844056"><b><span lang="en">The linearly stable orbit</span><span lang="tr">Doğrusal kararlı yörünge</span></b><span><span lang="en">Preprint and proof files</span><span lang="tr">Ön baskı ve kanıt dosyaları</span></span><span>doi 10.5281/zenodo.25844056</span></a>
+      <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits"><b><span lang="en">Source code</span><span lang="tr">Kaynak kodu</span></b><span><span lang="en">Initial conditions and verifier</span><span lang="tr">Başlangıç koşulları ve doğrulayıcı</span></span><span>GitHub</span></a>
+      <a href="viewer/"><b><span lang="en">3D viewer with measurements</span><span lang="tr">Ölçümlü 3B görüntüleyici</span></b><span><span lang="en">Seven orbits, distances, BibTeX</span><span lang="tr">Yedi yörünge, uzaklıklar, BibTeX</span></span><span lang="en">In English</span><span lang="tr">İngilizce</span></a>
+    </div>
+    <footer>
+      <p>Arda Dirice, <a href="https://orcid.org/0009-0001-6356-2911">ORCID 0009-0001-6356-2911</a></p>
+      <p><span lang="en">The pictures are drawn from computed orbits and are not themselves a verification. Body sizes are not to scale, and the background stars are decoration. Data and papers CC BY 4.0, programs MIT. Uses <a href="vendor/LICENSE">three.js</a> (MIT) and the typeface <a href="fonts/OFL.txt">Archivo</a> (OFL).</span>
+         <span lang="tr">Görüntüler hesaplanmış yörüngelerden çizilir, tek başına doğrulama sayılmaz. Cisim boyutları ölçekli değildir, arka plandaki yıldızlar süstür. Veriler ve makaleler CC BY 4.0, programlar MIT. <a href="vendor/LICENSE">three.js</a> (MIT) ve <a href="fonts/OFL.txt">Archivo</a> yazı tipi (OFL) kullanılmıştır.</span></p>
+    </footer>
+  </div>
+</section>
 </main>
-<script>
-// app.js marks the page as started. Without that mark the browser could not run it, so say why.
-addEventListener('load', () => {
-  if (document.documentElement.dataset.started) return;
-  for (const id of ['facts', 'transport', 'open-about']) document.getElementById(id).hidden = true;
-  document.getElementById('message').textContent = !location.protocol.startsWith('http')
-    ? 'This page was opened directly as a file, and browsers do not run its 3D code that way. Open it through a web server instead.'
-    : 'The 3D view did not start. Reload the page, or try a current version of Chrome, Edge, Firefox or Safari.';
-});
-</script>
 
-<dialog id="about" aria-labelledby="about-title">
-  <form method="dialog"><button>Close</button></form>
-  <h2 id="about-title">About these orbits</h2>
-  <p class="lead">To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions.</p>
-  <p>A brake orbit starts with every body at rest and comes to a complete stop again after half a period. Chen (2014) proved the existence of such orbits with collisions in the tetrahedral subproblem. The orbits on this page have no collisions.</p>
-  <p>Six orbits come from the catalogue. The first one in the list, with masses in the ratio 1000 : 51 : 33 : 4, comes from a second preprint. That preprint gives a computer-assisted proof that the orbit exists, has no collisions and is linearly stable. To our knowledge, it is the first linearly stable periodic brake orbit reported for four bodies in space. The proof has not been refereed, and no independent expert has checked it yet.</p>
-  <p class="more">
-    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits/blob/main/paper/main.pdf">Read the catalogue paper (PDF)</a>
-    <a href="https://doi.org/10.5281/zenodo.25804209">Catalogue data, DOI 10.5281/zenodo.25804209</a>
-    <a href="https://doi.org/10.5281/zenodo.25844056">Stable orbit: preprint and proof files, DOI 10.5281/zenodo.25844056</a>
-    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits">Orbits and programs on GitHub</a>
-  </p>
-
-  <h3>How they were checked</h3>
-  <p>Each orbit was verified with 50-digit arithmetic over a full period, with no symmetry assumed. The six catalogue orbits are linearly unstable: a small disturbance grows by a factor of about max |λ| in every period.</p>
-  <p>For the stable orbit, very small disturbances do not grow exponentially. This holds to first order only. Nothing is claimed about stability for all times.</p>
-
-  <h3>What the animation shows</h3>
-  <p>The animation is a visualization, not a verification. It joins samples of a high-precision integration of the first half period. The second half is the same motion run backwards, which is exact because all bodies are at rest at <var>T</var>/2. Playback holds for a moment at both rest points.</p>
-  <p>Circles mark the rest positions at <var>t</var> = 0, squares those at <var>t</var> = <var>T</var>/2, as in Figure 2 of the catalogue paper. A gap marks the path that passes behind. Where two paths meet without a gap, they are close to each other in space.</p>
-  <p>The bodies are point masses. Their discs keep a fixed size on the screen, so in a close pass the discs overlap although the points do not touch. A heavier body has a larger disc, but the sizes are not to scale. The curve at the bottom shows how close the two nearest bodies are, on a logarithmic scale.</p>
-  <p>On the black background a body glows more the faster it moves. The stars are decoration and show no real sky.</p>
-
-  <h3>What the numbers mean</h3>
-  <dl class="terms">
-    <dt><var>T</var></dt><dd>Period in the units of the orbit file, with <var>G</var> = 1.</dd>
-    <dt><var>T</var><sub>inv</sub></dt><dd>Period that does not depend on the choice of units: <var>T</var> <var>V</var> / <var>R</var> with <var>V</var> = (|<var>E</var>| / Σ<var>m<sub>i</sub></var>)<sup>1/2</sup>. Use it to compare orbits with different masses.</dd>
-    <dt><var>T</var>*</dt><dd><var>T</var> |<var>E</var>|<sup>3/2</sup>, given for equal masses only.</dd>
-    <dt><var>d</var><sub>min</sub> / <var>R</var></dt><dd>Smallest distance between two bodies, in units of <var>R</var> = Σ <var>m<sub>i</sub>m<sub>j</sub></var> / |<var>E</var>|.</dd>
-    <dt>Symmetry</dt><dd>Group that maps the motion to itself at every instant, and the larger group that includes a shift in time by <var>T</var>/2, if there is one.</dd>
-    <dt>Elliptic pairs</dt><dd>How many of the five nontrivial pairs of Floquet multipliers (λ, 1/λ) lie on the unit circle.</dd>
-    <dt>max |λ|</dt><dd>Largest modulus of a multiplier. It is 1 for the stable orbit and above 1 for the others.</dd>
-  </dl>
-
-  <h3>Data file</h3>
-  <p>The orbit you are viewing is called <code id="file-name"></code> in the <span id="file-place">GitHub repository</span>.</p>
-
-  <h3>Cite</h3>
-  <p>Arda Dirice, <a href="https://orcid.org/0009-0001-6356-2911">ORCID 0009-0001-6356-2911</a></p>
-  <pre id="bibtex" tabindex="0" aria-label="BibTeX entries">@misc{dirice2026brake,
-  author    = {Dirice, Arda},
-  title     = {Collisionless periodic brake orbits of the spatial four-body
-               problem: a numerical catalogue, forced double {Floquet}
-               multipliers, and symmetry-breaking mass families},
-  year      = {2026},
-  version   = {1.0.0},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25804209}
-}
-
-@misc{dirice2026stable,
-  author    = {Dirice, Arda},
-  title     = {A linearly stable brake orbit of the spatial four-body
-               problem: a computer-assisted proof},
-  year      = {2026},
-  version   = {1.0.0},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25844056}
-}</pre>
-  <button type="button" id="copy">Copy BibTeX</button>
-
-  <h3>Licenses</h3>
-  <p>Orbit data and paper: CC BY 4.0. Programs: MIT. The 3D view uses <a href="vendor/three/LICENSE">three.js (MIT)</a>. This page sets no cookies and loads nothing from other servers.</p>
+<dialog id="viewer" aria-labelledby="v-name">
+  <div id="v-canvas" data-drag="viewer"></div>
+  <div class="v-text">
+    <h2 id="v-name" tabindex="-1"></h2>
+    <dl id="v-facts"></dl>
+  </div>
+  <div class="v-controls">
+    <button type="button" id="v-prev"><span lang="en">Previous</span><span lang="tr">Önceki</span></button>
+    <button type="button" id="v-play"></button>
+    <input type="range" id="v-time" min="0" max="1" step="0.0005" value="0">
+    <button type="button" id="v-next"><span lang="en">Next</span><span lang="tr">Sonraki</span></button>
+  </div>
+  <button type="button" id="v-close"><span lang="en">Close</span><span lang="tr">Kapat</span></button>
 </dialog>
+
+<p id="message" role="status" hidden></p>
+<script>if (location.protocol === 'file:') { const m = document.getElementById('message'); m.hidden = false; m.textContent = document.documentElement.lang === 'tr' ? 'Bu sayfa dosya olarak açılınca çalışmaz. Bir web sunucusu üzerinden aç.' : 'This page does not run when opened as a file. Open it through a web server.'; }</script>
+<noscript><p id="message">This page needs JavaScript. The orbits are on GitHub: github.com/ardafianchetto/spatial-4body-brake-orbits</p></noscript>
 </body>
 </html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brake orbits of the spatial four-body problem</title>
+<meta name="description" content="To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions. Six of them in 3D, and a linearly stable orbit from a second preprint.">
+<meta name="theme-color" content="#0e1114">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brake orbits of four bodies in space">
+<meta property="og:description" content="To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions. Six of them in 3D, and a linearly stable orbit from a second preprint.">
+<meta property="og:url" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/viewer/">
+<meta property="og:image" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/viewer/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Four numbered bodies on curved paths against a black sky, with circles and squares at the points where they rest">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js"}}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<canvas id="scene" tabindex="0" role="application" aria-label="3D view of the orbit. Arrow keys rotate, plus and minus zoom, R resets the view."></canvas>
+
+<main id="layout">
+  <div class="panel">
+  <header class="intro">
+    <h1>Brake orbits of four bodies in space</h1>
+    <p class="author">Arda Dirice</p>
+    <p class="claim">To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions.</p>
+    <p class="explain">All four bodies start at rest, fall under their mutual gravity, and stop again after half a period. Then they retrace their paths.</p>
+  </header>
+
+  <nav class="links" aria-label="Paper and data">
+    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits/blob/main/paper/main.pdf">Paper</a>
+    <a href="https://doi.org/10.5281/zenodo.25804209">DOI</a>
+    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits">GitHub</a>
+    <button type="button" id="open-about">About and cite</button>
+  </nav>
+
+  <fieldset class="orbits">
+    <legend>Orbit</legend>
+    <div class="columns" aria-hidden="true"><span>Orbit</span><span>Symmetry</span><span>Elliptic pairs</span><span>max |λ|</span></div>
+    <div id="orbits"></div>
+    <p class="unstable">The first orbit is linearly stable (<a href="https://doi.org/10.5281/zenodo.25844056">preprint</a>). The other six are linearly unstable.</p>
+  </fieldset>
+
+  <details class="facts" id="facts">
+    <summary>Orbit data <span id="brief"></span></summary>
+    <dl id="data"></dl>
+    <p class="note">Verified with 50-digit arithmetic. The animation is a visualization, not a verification.</p>
+  </details>
+  </div>
+
+  <div id="view">
+    <p id="rest" aria-hidden="true"><b>All four bodies at rest</b><span id="rest-time"></span></p>
+    <div id="labels" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i></div>
+    <svg id="axes" viewBox="-42 -42 84 84" aria-hidden="true">
+      <defs><marker id="tip" viewBox="0 0 8 6" refX="7" refY="3" markerWidth="8" markerHeight="6" orient="auto"><path d="M0 0 8 3 0 6Z"/></marker></defs>
+      <line/><line/><line/><text>x</text><text>y</text><text>z</text>
+    </svg>
+    <div id="scale" aria-hidden="true"></div>
+    <button type="button" id="theme" aria-label="White background" title="White background"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2v16a8 8 0 0 1 0-16Z"/></svg></button>
+    <p id="message" role="status">Loading the 3D view…</p>
+    <noscript><p class="static">This page needs JavaScript for the 3D view. The orbits and the paper are in the <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits">GitHub repository</a>.</p></noscript>
+  </div>
+
+  <section class="transport" id="transport" aria-label="Playback">
+    <div class="reading"><span>Distance of the closest pair</span> <output id="now-d"></output><output id="now-t"></output></div>
+    <div class="chart">
+      <span class="tick" style="--at:0">1 <var>R</var></span><span class="tick" style="--at:.5">10<sup>−2</sup></span><span class="tick" style="--at:1">10<sup>−4</sup></span>
+      <div class="plot">
+        <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path class="rule" d="M0 0V100M500 0V100M1000 0V100M0 50H1000M0 100H1000"/><path id="curve"/></svg>
+        <span id="lowest" aria-hidden="true"></span>
+        <i id="dot"></i>
+        <input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-label="Time within one period">
+      </div>
+      <div class="times" aria-hidden="true"><span><var>t</var> = 0</span><span><var>T</var>/2</span><span><var>T</var></span></div>
+    </div>
+    <div class="controls">
+      <button type="button" id="play">Play</button>
+      <div class="jumps" role="group" aria-label="Go to">
+        <button type="button" data-go="start"><i class="ring"></i>Rest at <var>t</var> = 0</button>
+        <button type="button" data-go="closest">Closest pass</button>
+        <button type="button" data-go="half"><i class="square"></i>Rest at <var>T</var>/2</button>
+      </div>
+      <label class="speed">Speed
+        <select id="speed">
+          <option value="0.0625">1/16×</option><option value="0.125">1/8×</option><option value="0.25">1/4×</option><option value="0.5">1/2×</option>
+          <option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+        </select>
+      </label>
+      <button type="button" id="reset">Reset view</button>
+    </div>
+  </section>
+</main>
+<script>
+// app.js marks the page as started. Without that mark the browser could not run it, so say why.
+addEventListener('load', () => {
+  if (document.documentElement.dataset.started) return;
+  for (const id of ['facts', 'transport', 'open-about']) document.getElementById(id).hidden = true;
+  document.getElementById('message').textContent = !location.protocol.startsWith('http')
+    ? 'This page was opened directly as a file, and browsers do not run its 3D code that way. Open it through a web server instead.'
+    : 'The 3D view did not start. Reload the page, or try a current version of Chrome, Edge, Firefox or Safari.';
+});
+</script>
+
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button>Close</button></form>
+  <h2 id="about-title">About these orbits</h2>
+  <p class="lead">To our knowledge, the first collisionless periodic brake orbits of the spatial four-body problem with numerical initial conditions.</p>
+  <p>A brake orbit starts with every body at rest and comes to a complete stop again after half a period. Chen (2014) proved the existence of such orbits with collisions in the tetrahedral subproblem. The orbits on this page have no collisions.</p>
+  <p>Six orbits come from the catalogue. The first one in the list, with masses in the ratio 1000 : 51 : 33 : 4, comes from a second preprint. That preprint gives a computer-assisted proof that the orbit exists, has no collisions and is linearly stable. To our knowledge, it is the first linearly stable periodic brake orbit reported for four bodies in space. The proof has not been refereed, and no independent expert has checked it yet.</p>
+  <p class="more">
+    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits/blob/main/paper/main.pdf">Read the catalogue paper (PDF)</a>
+    <a href="https://doi.org/10.5281/zenodo.25804209">Catalogue data, DOI 10.5281/zenodo.25804209</a>
+    <a href="https://doi.org/10.5281/zenodo.25844056">Stable orbit: preprint and proof files, DOI 10.5281/zenodo.25844056</a>
+    <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits">Orbits and programs on GitHub</a>
+  </p>
+
+  <h3>How they were checked</h3>
+  <p>Each orbit was verified with 50-digit arithmetic over a full period, with no symmetry assumed. The six catalogue orbits are linearly unstable: a small disturbance grows by a factor of about max |λ| in every period.</p>
+  <p>For the stable orbit, very small disturbances do not grow exponentially. This holds to first order only. Nothing is claimed about stability for all times.</p>
+
+  <h3>What the animation shows</h3>
+  <p>The animation is a visualization, not a verification. It joins samples of a high-precision integration of the first half period. The second half is the same motion run backwards, which is exact because all bodies are at rest at <var>T</var>/2. Playback holds for a moment at both rest points.</p>
+  <p>Circles mark the rest positions at <var>t</var> = 0, squares those at <var>t</var> = <var>T</var>/2, as in Figure 2 of the catalogue paper. A gap marks the path that passes behind. Where two paths meet without a gap, they are close to each other in space.</p>
+  <p>The bodies are point masses. Their discs keep a fixed size on the screen, so in a close pass the discs overlap although the points do not touch. A heavier body has a larger disc, but the sizes are not to scale. The curve at the bottom shows how close the two nearest bodies are, on a logarithmic scale.</p>
+  <p>On the black background a body glows more the faster it moves. The stars are decoration and show no real sky.</p>
+
+  <h3>What the numbers mean</h3>
+  <dl class="terms">
+    <dt><var>T</var></dt><dd>Period in the units of the orbit file, with <var>G</var> = 1.</dd>
+    <dt><var>T</var><sub>inv</sub></dt><dd>Period that does not depend on the choice of units: <var>T</var> <var>V</var> / <var>R</var> with <var>V</var> = (|<var>E</var>| / Σ<var>m<sub>i</sub></var>)<sup>1/2</sup>. Use it to compare orbits with different masses.</dd>
+    <dt><var>T</var>*</dt><dd><var>T</var> |<var>E</var>|<sup>3/2</sup>, given for equal masses only.</dd>
+    <dt><var>d</var><sub>min</sub> / <var>R</var></dt><dd>Smallest distance between two bodies, in units of <var>R</var> = Σ <var>m<sub>i</sub>m<sub>j</sub></var> / |<var>E</var>|.</dd>
+    <dt>Symmetry</dt><dd>Group that maps the motion to itself at every instant, and the larger group that includes a shift in time by <var>T</var>/2, if there is one.</dd>
+    <dt>Elliptic pairs</dt><dd>How many of the five nontrivial pairs of Floquet multipliers (λ, 1/λ) lie on the unit circle.</dd>
+    <dt>max |λ|</dt><dd>Largest modulus of a multiplier. It is 1 for the stable orbit and above 1 for the others.</dd>
+  </dl>
+
+  <h3>Data file</h3>
+  <p>The orbit you are viewing is called <code id="file-name"></code> in the <span id="file-place">GitHub repository</span>.</p>
+
+  <h3>Cite</h3>
+  <p>Arda Dirice, <a href="https://orcid.org/0009-0001-6356-2911">ORCID 0009-0001-6356-2911</a></p>
+  <pre id="bibtex" tabindex="0" aria-label="BibTeX entries">@misc{dirice2026brake,
+  author    = {Dirice, Arda},
+  title     = {Collisionless periodic brake orbits of the spatial four-body
+               problem: a numerical catalogue, forced double {Floquet}
+               multipliers, and symmetry-breaking mass families},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25804209}
+}
+
+@misc{dirice2026stable,
+  author    = {Dirice, Arda},
+  title     = {A linearly stable brake orbit of the spatial four-body
+               problem: a computer-assisted proof},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25844056}
+}</pre>
+  <button type="button" id="copy">Copy BibTeX</button>
+
+  <h3>Licenses</h3>
+  <p>Orbit data and paper: CC BY 4.0. Programs: MIT. The 3D view uses <a href="vendor/three/LICENSE">three.js (MIT)</a>. This page sets no cookies and loads nothing from other servers.</p>
+</dialog>
+</body>
+</html>
