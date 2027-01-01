@@ -1,15 +1,15 @@
 import { decode, at, nearest, Trace, Film, aim, stars, lights, LIGHT, THREE } from './film.js';
 import { Motion, system } from './gravity.js';
-import { Gallery } from './sculpture.js';
+import { Gallery } from './sculpture.js?v=2';
 
 const $ = id => document.getElementById(id), root = document.documentElement;
 const TEXT = {
   en: { times: 'Magnified {n} times', play: 'Play', pause: 'Pause', time: 'Time within one period', masses: 'Masses', equal: 'four equal', period: 'Period, in scaled units', pass: 'Closest pass, in units of R', grow: 'Growth of a small error per period', fold: '{n} times', sym: 'Symmetry', none: 'none', orbit: 'Orbit {i} of 68', open: 'Open orbit {i}',
     Ti: 'Under each picture: the period in units that do not depend on the choice of scale.', d: 'Under each picture: the smallest distance between two bodies in units of R, a length set by the masses and the energy.', mod: 'Under each picture: how many times a small error grows in one period, to first order. Above 1 the orbit is unstable, and all 68 are.',
-    chart: 'Distance of the farthest copy from the true orbit at every stop, in orbit radii', after: 'periods', loose: 'unstable', tight: 'stable', digits: 'Coordinates of the four bodies at the start and after one period', failed: 'The 3D view could not start. Try a current version of Chrome, Edge, Firefox or Safari.', data: 'The orbit data did not load. Check the connection and reload the page.', moving: 'Pause motion' },
+    chart: 'Distance of the farthest copy from the true orbit at every stop, in orbit radii', after: 'periods', loose: 'unstable', tight: 'stable', digits: 'Coordinates of the four bodies at the start and after one period', failed: 'The 3D view could not start. Try a current version of Chrome, Edge, Firefox or Safari.', data: 'The orbit data did not load. Check the connection and reload the page.', menu: 'Menu', shut: 'Close' },
   tr: { times: '{n} kat büyütüldü', play: 'Oynat', pause: 'Durdur', time: 'Bir periyot içindeki zaman', masses: 'Kütleler', equal: 'dördü eşit', period: 'Periyot, ölçekten bağımsız birimle', pass: 'En yakın geçiş, R biriminde', grow: 'Küçük bir hatanın bir periyotta büyümesi', fold: '{n} kat', sym: 'Simetri', none: 'yok', orbit: '68 yörüngeden {i}.', open: '{i}. yörüngeyi aç',
     Ti: 'Her görüntünün altında: ölçek seçimine bağlı olmayan birimle periyot.', d: 'Her görüntünün altında: iki cisim arasındaki en küçük uzaklık. Birimi R, kütlelerin ve enerjinin belirlediği bir uzunluk.', mod: 'Her görüntünün altında: küçük bir hatanın bir periyotta, ilk mertebede, kaç kat büyüdüğü. 1’in üstü kararsız demek; 68’inin hepsi öyle.',
-    chart: 'Her duruşta en uzak kopyanın gerçek yörüngeden uzaklığı, yörünge yarıçapı cinsinden', after: 'periyot', loose: 'kararsız', tight: 'kararlı', digits: 'Dört cismin başlangıçtaki ve bir periyot sonraki koordinatları', failed: '3B görüntü başlatılamadı. Chrome, Edge, Firefox veya Safari’nin güncel bir sürümünü dene.', data: 'Yörünge verileri yüklenemedi. Bağlantını denetleyip sayfayı yenile.', moving: 'Hareketi durdur' },
+    chart: 'Her duruşta en uzak kopyanın gerçek yörüngeden uzaklığı, yörünge yarıçapı cinsinden', after: 'periyot', loose: 'kararsız', tight: 'kararlı', digits: 'Dört cismin başlangıçtaki ve bir periyot sonraki koordinatları', failed: '3B görüntü başlatılamadı. Chrome, Edge, Firefox veya Safari’nin güncel bir sürümünü dene.', data: 'Yörünge verileri yüklenemedi. Bağlantını denetleyip sayfayı yenile.', menu: 'Menü', shut: 'Kapat' },
 };
 const lang = () => root.lang === 'tr' ? 'tr' : 'en';
 const say = (key, o = {}) => TEXT[lang()][key].replace(/{(\w+)}/g, (_, k) => o[k]);
@@ -17,7 +17,7 @@ const number = (x, digits = 0) => x.toLocaleString(lang(), { minimumFractionDigi
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const ramp = (x, a, b) => clamp((x - a) / (b - a));
 const smooth = x => x * x * (3 - 2 * x);
-const calm = matchMedia('(prefers-reduced-motion: reduce)'), narrow = matchMedia('(max-width: 800px)');
+const calm = matchMedia('(prefers-reduced-motion: reduce)'), narrow = matchMedia('(max-width: 800px) and (max-aspect-ratio: 5/4)');
 
 let paused = calm.matches, clock = 0, failed = false;
 function message(key) { $('message').textContent = say(key); $('message').hidden = false; }
@@ -39,20 +39,29 @@ async function load(file) {
   return answer.json();
 }
 
+let touched = false;                                   // a visitor who already moved is not moved again
+for (const type of ['pointerdown', 'wheel', 'keydown']) addEventListener(type, () => { touched = true; }, { once: true, passive: true });
+
 async function start() {
+  $('sheet').innerHTML = '<i></i>'.repeat(68);         // keeps the place of the pictures while they load
   try {
     const [[a, b], digits] = await Promise.all([load('data/first.json'), load('data/digits.json')]);
     hero = new Trace(decode(a), { body: 78, sun: 27 });
     stable = new Trace(decode(b), { body: 70, sun: 30 });
     showDigits(digits);
+    if (location.hash && !touched) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   } catch (e) { console.error(e); message('data'); return; }
   close = closest(hero.orbit);
   $('pass').style.left = `${100 * close.t}%`;
   nudgeAll();
   requestAnimationFrame(frame);
   try {
-    makeSheet((await load('data/orbits.json')).map(decode));
-    if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+    const orbits = await load('data/orbits.json');
+    for (let i = 0; i < orbits.length; i++) {            // a few at a time, so that a slow phone keeps moving
+      orbits[i] = decode(orbits[i]);
+      if (i % 3 === 2) await new Promise(r => setTimeout(r));
+    }
+    makeSheet(orbits);
   } catch (e) { console.error(e); message('data'); }
 }
 
@@ -99,8 +108,10 @@ function story(s) {                                    // s: 0 ... 1 through the
 const said = [...document.querySelectorAll('.said')].map(e => ({ e, from: +e.dataset.from, to: +e.dataset.to }));
 let lastZoom = '';
 
-function heroView(box, W, H) {
-  const s = clamp(-box.top / (box.height - H)), a = story(s), small = narrow.matches;
+const stage = document.querySelector('#orbit .stage');
+
+function heroView(box, W, H) {                         // the height of the stage and of the canvas do not change when a phone hides its address bar
+  const s = clamp(-box.top / (box.height - stage.offsetHeight)), a = story(s), small = narrow.matches, low = clamp((760 - H) / 200);
   for (const q of said) q.e.classList.toggle('on', s >= q.from && s < q.to);
   $('title').style.opacity = a.title;
   $('title').style.visibility = a.title > 0 ? 'visible' : 'hidden';
@@ -118,7 +129,7 @@ function heroView(box, W, H) {
     prepare() {
       hero.heads.userData.time = clock + 40 * s;
       hero.set(a.phase, { gain: a.gain, base: 0.26 * (1 + 2.2 * deep), tail: Math.max(0.035 * a.zoom ** -1.5, 2e-6), onset: 0.0015 * a.zoom ** -1.6, fresh: 1.25 + deep });
-      aim(cam.hero, hero.orbit, { aspect: W / H, yaw: swing + turn.hero[0], pitch: turn.hero[1], zoom: a.zoom * (small ? 1.06 : 0.95), look, x: small ? 0 : 0.36 * (1 - 0.2 * toward), y: small ? 0.34 : 0.04 });
+      aim(cam.hero, hero.orbit, { aspect: W / H, yaw: swing + turn.hero[0], pitch: turn.hero[1], zoom: a.zoom * (small ? 1.06 - 0.28 * low : 0.95), look, x: small ? 0 : 0.36 * (1 - 0.2 * toward), y: small ? 0.34 + 0.1 * low : 0.04 });
     },
   };
 }
@@ -146,7 +157,7 @@ function pullTitle(a, W, H) {
 // ------------------------------------------------------------------ models in the display case
 
 const MODELS = ['d2_m1_T49.56357649_d0.00012', 'd2_m1_T43.32138176_d0.00023', 'c2_m1_T55.38606029_d0.01143', 'orbit_1000_51_33_4'];
-const stacked = matchMedia('(max-width: 900px)'), show = { gallery: null, index: 0, yaw: 0, phase: 0, near: false };
+const stacked = matchMedia('(max-width: 900px) and (max-aspect-ratio: 5/4)'), show = { gallery: null, index: 0, yaw: 0, phase: 0, near: false };
 new IntersectionObserver(([e]) => { show.near = e.isIntersecting; }, { rootMargin: '60%' }).observe($('models'));
 const modelOrbit = i => i === 0 ? hero.orbit : i === 3 ? stable.orbit : cells.find(c => c.orbit.id === MODELS[i])?.orbit;
 
@@ -157,7 +168,7 @@ function drawGallery(dt) {
   if (!o) return;                                      // the catalogue is still loading
   if (show.gallery.orbit !== o) show.gallery.show(o);
   if (!paused) { show.yaw += dt * 0.16; show.phase = (show.phase + dt / 20) % 1; }
-  show.gallery.render({ width: W, height: H, ratio: Math.min(devicePixelRatio, phone ? 2 : 1.75), phase: show.phase, yaw: show.yaw - 1.4 * turn.models[0], pitch: clamp(-turn.models[1], -0.15, 0.9), x: phone ? 0 : 0.43, y: phone ? 0.3 : 0.0, zoom: phone ? Math.min(1, 1.5 * W / H) : Math.min(1.0, 0.56 * W / H) });
+  show.gallery.render({ width: W, height: H, ratio: sharpness(), phase: show.phase, yaw: show.yaw - 1.4 * turn.models[0], pitch: clamp(-turn.models[1], -0.15, 0.9), x: phone ? 0 : 0.43, y: phone ? 0.3 : 0.0, zoom: phone ? Math.min(1, 1.5 * W / H) : Math.min(1.0, 0.56 * W / H) });
 }
 $('pick').onchange = e => { show.index = +e.target.value; show.phase = 0; };
 $('stl').onclick = () => {
@@ -166,7 +177,7 @@ $('stl').onclick = () => {
   a.href = URL.createObjectURL(show.gallery.stl());
   a.download = `${MODELS[show.index]}_120mm.stl`;
   a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
 };
 
 // ------------------------------------------------------------------ the same nudge, two outcomes
@@ -209,7 +220,8 @@ class Swarm {
 
   go(t) {
     const truth = at(this.trace.orbit, t, new Array(12)), heads = this.heads.geometry.attributes.position, r = this.trace.orbit.r;
-    const pos = this.lines.geometry.attributes.position, col = this.lines.geometry.attributes.color;
+    const pos = this.lines.geometry.attributes.position, col = this.lines.geometry.attributes.color, P = pos.array, C = col.array;
+    const points = narrow.matches ? 110 : TRAIL_POINTS;
     let far = 0, k = 0;
     this.copies.forEach((c, n) => {
       const m = c.motion;
@@ -222,18 +234,18 @@ class Swarm {
       let drop = 0;
       while (drop < c.past.length - 2 && c.past[drop + 1].t < t - HISTORY) drop++;
       if (drop) c.past.splice(0, drop);
-      const end = c.past.findIndex(p => p.t > t), list = [...(end < 0 ? c.past : c.past.slice(0, end)), { t, x: c.now }], skip = Math.max(1, Math.ceil((list.length - 1) / TRAIL_POINTS));
+      const end = c.past.findIndex(p => p.t > t), list = [...(end < 0 ? c.past : c.past.slice(0, end)), { t, x: c.now }], skip = Math.max(1, Math.ceil((list.length - 1) / points));
       for (let b = 0; b < 4; b++) {
         heads.setXYZ(4 * n + b, c.now[3 * b], c.now[3 * b + 1], c.now[3 * b + 2]);
         far = Math.max(far, Math.hypot(c.now[3 * b] - truth[3 * b], c.now[3 * b + 1] - truth[3 * b + 1], c.now[3 * b + 2] - truth[3 * b + 2]) / r);
         for (let i = list.length - 1; i > 0; i -= skip) {
           const p = list[i], q = list[Math.max(0, i - skip)], f = clamp(1 - (t - p.t) / HISTORY) ** 1.5 * 0.5;
-          pos.setXYZ(k, p.x[3 * b], p.x[3 * b + 1], p.x[3 * b + 2]); col.setXYZ(k++, ...LIGHT[b].map(a => a * f));
-          pos.setXYZ(k, q.x[3 * b], q.x[3 * b + 1], q.x[3 * b + 2]); col.setXYZ(k++, ...LIGHT[b].map(a => a * f));
+          for (let j = 0; j < 3; j++) { P[k + j] = p.x[3 * b + j]; P[k + 3 + j] = q.x[3 * b + j]; C[k + j] = C[k + 3 + j] = LIGHT[b][j] * f; }
+          k += 6;
         }
       }
     });
-    this.lines.geometry.setDrawRange(0, k);
+    this.lines.geometry.setDrawRange(0, k / 3);
     heads.needsUpdate = pos.needsUpdate = col.needsUpdate = true;
     return far;
   }
@@ -257,8 +269,9 @@ function fateViews(box, H, dt) {
   const running = !paused || forced;
   if (running && lap < LAPS && box.top < H * 0.5) {
     lap = Math.min(LAPS, lap + dt / LAP);
+    const stops = loose.apart.length;
     loose.advance(lap); tight.advance(lap);
-    drawGrowth();
+    if (loose.apart.length !== stops) drawGrowth();
   } else if (running && lap >= LAPS && !calm.matches && (over += dt) > 5) nudgeAll();
   return [['loose', loose, hero], ['tight', tight, stable]].map(([id, swarm, trace]) => {
     const r = $(id).getBoundingClientRect();
@@ -326,6 +339,7 @@ let cells = [], sheetFilm = null, hovered = null, sheetAt = 0;
 const seen = new Set(), watcher = new IntersectionObserver(list => list.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)), { rootMargin: '80px' });
 
 function makeSheet(orbits) {
+  $('sheet').textContent = '';
   cells = orbits.map(orbit => {
     const e = document.createElement('button'), canvas = document.createElement('canvas'), label = document.createElement('span');
     e.type = 'button';
@@ -405,7 +419,7 @@ function openViewer(i) {
   if (calm.matches) view.phase = 1;
   turn.viewer = [0, 0];
   $('v-canvas').append(sheetFilm.renderer.domElement);
-  if (!viewer.open) { viewer.showModal(); $('v-name').focus({ preventScroll: true }); }
+  if (!viewer.open) { place = scrollY; history.scrollRestoration = 'manual'; history.pushState({ orbit: true }, ''); viewer.showModal(); $('v-name').focus({ preventScroll: true }); }
   describe();
 }
 function describe() {
@@ -421,14 +435,14 @@ function describe() {
 function drawViewer(dt) {
   const box = $('v-canvas'), W = box.clientWidth, H = box.clientHeight;
   if (view.playing) { view.phase += dt / 22; if (view.phase > 1.04) view.phase = 0; $('v-time').value = Math.min(1, view.phase); }
-  sheetFilm.resize(W, H, Math.min(devicePixelRatio, 2));
-  const phone = narrow.matches;
+  sheetFilm.resize(W, H, Math.min(devicePixelRatio, 2 * quality));
+  const phone = narrow.matches, top = phone ? Math.max(0, $('v-facts').getBoundingClientRect().bottom - 12) : 0, high = phone ? $('v-time').getBoundingClientRect().top - top : H;  // on a phone between the facts and the controls
   sheetFilm.expose([{
-    camera: view.camera, scenes: [sky, view.trace.scene], x: 0, y: 0, w: W, h: H, width: phone ? 2.6 : 3.6, scale: phone ? 0.75 : 1,
+    camera: view.camera, scenes: [sky, view.trace.scene], x: 0, y: top, w: W, h: high, width: phone ? 2.6 : 3.6, scale: phone ? 0.75 : 1,
     prepare() {
       view.trace.heads.userData.time = clock;
       view.trace.set(Math.min(1, view.phase), {});
-      aim(view.camera, view.trace.orbit, { aspect: W / H, yaw: turn.viewer[0] + (view.playing ? 0.1 * Math.sin(clock / 7) : 0), pitch: turn.viewer[1], zoom: 0.95, x: phone ? 0 : 0.1, y: phone ? -0.06 : 0.04 });
+      aim(view.camera, view.trace.orbit, { aspect: W / high, yaw: turn.viewer[0] + (view.playing ? 0.1 * Math.sin(clock / 7) : 0), pitch: turn.viewer[1], zoom: 0.95, x: phone ? 0 : H < 500 ? 0.34 : 0.1, y: phone ? 0 : 0.04 });
     },
   }]);
 }
@@ -442,7 +456,16 @@ viewer.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') openViewer(view.index - 1);
   if (e.key === 'ArrowRight') openViewer(view.index + 1);
 });
-viewer.addEventListener('close', () => { sheetFilm.renderer.domElement.remove(); cells[view.index]?.e.focus({ preventScroll: true }); });
+if (history.state?.orbit) history.replaceState(null, '');  // after a reload
+let place = 0;
+addEventListener('popstate', () => {
+  if (viewer.open) viewer.close();
+  if (history.scrollRestoration === 'manual') {  // an address with a section name would pull the page there
+    scrollTo(0, place);
+    requestAnimationFrame(() => requestAnimationFrame(() => { scrollTo(0, place); history.scrollRestoration = 'auto'; }));
+  }
+});  // the back button closes the orbit, not the page
+viewer.addEventListener('close', () => { if (history.state?.orbit) history.back(); sheetFilm.renderer.domElement.remove(); cells[view.index]?.e.focus({ preventScroll: true }); });
 
 // ------------------------------------------------------------------ dragging, language, pause
 
@@ -453,7 +476,7 @@ document.querySelectorAll('[data-drag]').forEach(e => {
   e.addEventListener('pointermove', p => {
     if (!last) return;
     angle()[0] -= (p.clientX - last[0]) * 0.006;
-    angle()[1] = clamp(angle()[1] - (p.clientY - last[1]) * 0.006, -1.4, 1.4);
+    if (p.pointerType !== 'touch' || e.dataset.drag === 'viewer') angle()[1] = clamp(angle()[1] - (p.clientY - last[1]) * 0.006, -1.4, 1.4);
     last = [p.clientX, p.clientY];
   });
   for (const end of ['pointerup', 'pointercancel']) e.addEventListener(end, () => { last = null; e.classList.remove('held'); });
@@ -465,12 +488,25 @@ function localise() {
   $('digits').setAttribute('aria-label', say('digits'));
   if (cells.length) { sortSheet(false); describe(); }
   if (loose) drawGrowth();
+  showMenu(menu.open);
 }
 $('language').onclick = () => {
   root.lang = lang() === 'tr' ? 'en' : 'tr';
   try { localStorage.setItem('lang', root.lang); } catch { /* private mode */ }
   localise();
 };
+const menu = { open: false };
+function showMenu(open) {
+  menu.open = open;
+  $('menu').textContent = say(open ? 'shut' : 'menu');
+  $('menu').setAttribute('aria-expanded', open);
+  $('bar').classList.toggle('open', open);
+}
+$('menu').onclick = () => showMenu(!menu.open);
+$('sections').onclick = e => { if (e.target.closest('a')) showMenu(false); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { showMenu(false); $('menu').focus(); } });
+matchMedia('(max-width: 800px)').onchange = () => showMenu(false);
+
 function showPause() {
   $('pause').setAttribute('aria-pressed', paused);
   $('pause').innerHTML = paused ? '<span lang="en">Resume motion</span><span lang="tr">Hareketi sürdür</span>' : '<span lang="en">Pause motion</span><span lang="tr">Hareketi durdur</span>';
@@ -478,11 +514,23 @@ function showPause() {
 $('pause').onclick = () => { paused = !paused; forced = false; showPause(); };
 showPause();
 localise();
+addEventListener('resize', () => { if (loose) drawGrowth(); });
 
 // ------------------------------------------------------------------ frames
 
+let quality = 1, slow = 0, counted = 0;                // fewer pixels where most frames take longer than 36 ms
+function sharpness() { return Math.max(0.8, Math.min(devicePixelRatio, narrow.matches || stacked.matches ? 2 : 1.75) * quality); }
+function pace(ms) {
+  if (ms > 400) return;                                // the page was in the background
+  slow += ms > 36; counted++;
+  if (counted < 50) return;
+  if (slow > 30 && quality > 0.45) quality *= 0.8;
+  slow = counted = 0;
+}
+
 let last = 0;
 function frame(now) {
+  pace(now - last);
   const dt = Math.min(0.05, (now - last) / 1000);
   last = now;
   if (!paused) clock += dt;
@@ -490,12 +538,12 @@ function frame(now) {
   else {
     const W = $('sky').clientWidth, H = $('sky').clientHeight, view = innerHeight;
     const [orbit, catalogue, fate, models, plate] = ['orbit', 'catalogue', 'stability', 'models', 'evidence'].map(id => $(id).getBoundingClientRect());
-    $('bar').className = plate.top < 30 ? (plate.top < -0.1 * view ? 'ink solid' : 'ink') : catalogue.top < 30 && catalogue.bottom > 60 ? 'sheet' : models.top < -0.5 * view && models.bottom > 30 ? 'case' : '';
-    const hidden = [catalogue, models].some(r => r.top <= 0 && r.bottom >= view);
+    $('bar').className = menu.open ? 'open' : plate.top < 30 ? (plate.top < -0.1 * view ? 'ink solid' : 'ink') : catalogue.top < 30 && catalogue.bottom > 60 ? 'sheet' : models.top < -0.5 * view && models.bottom > 30 ? 'case' : '';
+    const hidden = menu.open || [catalogue, models].some(r => r.top <= 0 && r.bottom >= view) || (narrow.matches && $('first').getBoundingClientRect().bottom <= 0);
     if (!hidden) {
-      film.resize(W, H, Math.min(devicePixelRatio, narrow.matches ? 2 : 1.75));
+      film.resize(W, H, sharpness());
       const views = [], edge = plate.top;
-      if (orbit.bottom > 0) { hero.heads.visible = true; views.push(heroView(orbit, W, view)); }
+      if (orbit.bottom > 0) { hero.heads.visible = true; views.push(heroView(orbit, W, H)); }
       if (fate.bottom > 0 && fate.top < view) views.push(...fateViews(fate, view, dt).map(v => ({ ...v, to: edge })));
       if (edge < view) views.push(plateView(edge));
       film.expose(views, { edge });

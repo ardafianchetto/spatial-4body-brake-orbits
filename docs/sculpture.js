@@ -48,6 +48,7 @@ export class Gallery {
     r.shadowMap.type = THREE.PCFSoftShadowMap;
     this.scene = new THREE.Scene();
     this.scene.environment = studio(r);
+    canvas.addEventListener('webglcontextrestored', () => { this.scene.environment = studio(r); });  // phones drop graphics memory in the background
     this.camera = new THREE.PerspectiveCamera(26, 1, 0.1, 30);
     const key = new THREE.SpotLight(0xfff1e0, 26, 8, 0.34, 0.7, 2);
     key.position.set(-0.9, 3.2, 1.4); key.target.position.set(0, -0.6, 0);
