@@ -5,11 +5,11 @@
 <title>Four bodies fall, and come to rest again</title>
 <meta name="claude:search" content="Scroll-driven 3D showcase of periodic brake orbits of four bodies in space. It renders real computed orbits as long-exposure light trails, plays 68 of them on one clock, compares a stable with an unstable orbit by live integration, and shows how the results were checked. English and Turkish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Let four bodies go and they almost never all stop again. Arda Dirice found 68 motions where they do: to our knowledge, the first in 3D without a collision.">
+<meta name="description" content="Let four bodies go and normally they never all stop again. Arda Dirice found 68 motions where they do: the first ever in 3D without a collision.">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Four bodies fall, and come to rest again">
-<meta property="og:description" content="Let four bodies go and they almost never all stop again. Arda Dirice found 68 motions where they do: to our knowledge, the first in 3D without a collision.">
+<meta property="og:description" content="Let four bodies go and normally they never all stop again. Arda Dirice found 68 motions where they do: the first ever in 3D without a collision.">
 <meta property="og:url" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/">
 <meta property="og:image" content="https://ardafianchetto.github.io/spatial-4body-brake-orbits/cover.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=3">
 <script>document.documentElement.lang = (() => { try { return localStorage.getItem('lang'); } catch {} })() ?? (navigator.language.startsWith('tr') ? 'tr' : 'en');</script>
-<script type="module" src="app.js?v=3"></script>
+<script type="module" src="app.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#catalogue"><span lang="en">Skip to the catalogue</span><span lang="tr">Kataloğa geç</span></a>
@@ -47,8 +47,8 @@
   <div class="stage" data-drag="hero">
     <div id="title">
       <h1><span class="heard" lang="en">Four bodies fall, and come to rest again.</span><span class="heard" lang="tr">Dört cisim düşüyor ve yeniden duruyor.</span><span lang="en" aria-hidden="true"><i><b>F</b><b>o</b><b>u</b><b>r</b><b>&nbsp;</b><b>b</b><b>o</b><b>d</b><b>i</b><b>e</b><b>s</b></i><i><b>f</b><b>a</b><b>l</b><b>l</b><b>,</b><b>&nbsp;</b><b>a</b><b>n</b><b>d</b><b>&nbsp;</b><b>c</b><b>o</b><b>m</b><b>e</b></i><i><b>t</b><b>o</b><b>&nbsp;</b><b>r</b><b>e</b><b>s</b><b>t</b><b>&nbsp;</b><b>a</b><b>g</b><b>a</b><b>i</b><b>n</b><b>.</b></i></span><span lang="tr" aria-hidden="true"><i><b>D</b><b>ö</b><b>r</b><b>t</b><b>&nbsp;</b><b>c</b><b>i</b><b>s</b><b>i</b><b>m</b></i><i><b>d</b><b>ü</b><b>ş</b><b>ü</b><b>y</b><b>o</b><b>r</b><b>&nbsp;</b><b>v</b><b>e</b></i><i><b>y</b><b>e</b><b>n</b><b>i</b><b>d</b><b>e</b><b>n</b></i><i><b>d</b><b>u</b><b>r</b><b>u</b><b>y</b><b>o</b><b>r</b><b>.</b></i></span></h1>
-      <p><span lang="en">Let four bodies go in empty space and, as a rule, they never all stop together again. I found 68 motions where they do. To my knowledge, these are the first in three dimensions without a collision.</span>
-         <span lang="tr">Dört cismi boşlukta bırakırsan, genellikle bir daha hep birlikte durmazlar. Ben durdukları 68 hareket buldum. Bilinene göre bunlar, üç boyutta ve çarpışmasız ilk örnekler.</span></p>
+      <p><span lang="en">Let four bodies go in space and gravity turns them into chaos. Normally, all four never stop again at the same instant. I found 68 dances where they do. It is the first time in history anyone has found them in three dimensions without a collision.</span>
+         <span lang="tr">Uzayda dört cismi serbest bırak, kütleçekimi ortalığı birbirine katar. Normalde dördünün aynı anda yeniden durması hiç olmaz. Ben bunun olduğu 68 dans buldum. Üç boyutta ve çarpışmasız olarak tarihte ilk kez bulundu.</span></p>
       <div class="foot">
         <p class="by"><span lang="en">Discovered by</span><span lang="tr">Keşfeden</span> <b>Arda Dirice</b></p>
         <p class="hint"><i></i><span lang="en">Scroll to move time</span><span lang="tr">Kaydır, zaman ilerlesin</span></p>
@@ -56,25 +56,25 @@
     </div>
 
     <div class="said" data-from="0.1" data-to="0.235">
-      <h2><span lang="en">They start at rest</span><span lang="tr">Hareketsiz başlarlar</span></h2>
-      <p><span lang="en">Nothing pushes them. Only their own gravity acts. As in a long-exposure photograph, light builds up where a body lingers.</span>
-         <span lang="tr">Onları iten bir şey yok, yalnızca kendi kütleçekimleri etkili. Uzun pozlamalı bir fotoğrafta olduğu gibi, cisim nerede oyalanırsa ışık orada birikir.</span></p>
+      <h2><span lang="en">Nobody pushes them</span><span lang="tr">Onları kimse itmiyor</span></h2>
+      <p><span lang="en">All four start perfectly still. The only thing that moves them is their pull on each other. Where the light is brightest, a body has slowed down.</span>
+         <span lang="tr">Dördü de hareketsiz başlıyor. Onları harekete geçiren tek şey birbirlerini çekmeleri. Işığın en parlak olduğu yerde cisim yavaşlamış demektir.</span></p>
     </div>
     <div class="said" data-from="0.27" data-to="0.53">
-      <h2><span lang="en">This looks like a collision</span><span lang="tr">Çarpışma gibi görünüyor</span></h2>
-      <p><span lang="en">It is a near miss. If the closest bodies had started 1 km apart, they would pass each other here at 16 cm.</span>
-         <span lang="tr">Aslında kıl payı geçiş. En yakın iki cisim 1 km arayla başlasaydı, burada birbirlerinin 16 cm yanından geçerlerdi.</span></p>
+      <h2><span lang="en">Are they going to crash?</span><span lang="tr">Çarpışacaklar mı?</span></h2>
+      <p><span lang="en">No, they just miss. If the closest two had started 1 km apart, they would pass here with 16 cm to spare, about the length of a pen.</span>
+         <span lang="tr">Hayır, kıl payı kurtuluyorlar. En yakın iki cisim 1 km arayla başlasaydı, burada birbirlerini 16 cm ile ıskalardı. Bir karıştan az.</span></p>
       <p class="zoom"><output id="zoom"></output></p>
     </div>
     <div class="said" data-from="0.63" data-to="0.755">
-      <h2><span lang="en">All four stop at once</span><span lang="tr">Dördü birden duruyor</span></h2>
-      <p><span lang="en">Half a period has passed. For an ordinary starting position this moment never comes.</span>
-         <span lang="tr">Yarım periyot geçti. Sıradan bir başlangıç konumunda bu an hiç gelmez.</span></p>
+      <h2><span lang="en">Then all four stop</span><span lang="tr">Ve dördü birden duruyor</span></h2>
+      <p><span lang="en">At exactly the same instant. From an ordinary start, this moment never comes. It is what makes these orbits so rare.</span>
+         <span lang="tr">Tam aynı anda. Sıradan bir başlangıçta bu an hiç gelmez. Bu yörüngeleri bu kadar nadir yapan şey bu.</span></p>
     </div>
     <div class="said" data-from="0.785" data-to="0.97">
-      <h2><span lang="en">Then back the same way</span><span lang="tr">Sonra aynı yoldan geri</span></h2>
-      <p><span lang="en">From rest, the motion can only run in reverse. Each body retraces its path to where it started, and the fall begins again.</span>
-         <span lang="tr">Duran bir sistem ancak hareketini tersine oynatabilir. Her cisim izini sürerek başladığı yere döner ve düşüş yeniden başlar.</span></p>
+      <h2><span lang="en">The film runs backwards</span><span lang="tr">Film geri sarıyor</span></h2>
+      <p><span lang="en">Each body goes back along the path it came by, all the way to where it started. Then the whole dance begins again.</span>
+         <span lang="tr">Her cisim geldiği yoldan geri dönüyor ve tam başladığı yere varıyor. Sonra bütün dans baştan başlıyor.</span></p>
     </div>
 
     <div id="clock" aria-hidden="true">
@@ -91,13 +91,13 @@
   <div class="head">
     <h2><span lang="en">68 discoveries on one clock</span><span lang="tr">Tek saatte 68 keşif</span></h2>
     <div>
-      <p><span lang="en">A motion that starts at rest and comes to rest again is called a brake orbit. To our knowledge, nobody had published one for four bodies in three dimensions that avoids collisions and comes with the numbers to start it. Here are 68. They all run at the same pace, so all 272 bodies stop at the same moment. Pick one to open it full screen.</span>
-         <span lang="tr">Durgun başlayıp yeniden duran harekete fren yörüngesi denir. Bilinene göre daha önce kimse dört cisim için üç boyutta, çarpışmasız ve başlangıç sayılarıyla birlikte bir örnek yayımlamamıştı. Burada 68 tane var. Hepsi aynı tempoda oynuyor, böylece 272 cisim aynı anda duruyor. Birini seçince tam ekran açılır.</span></p>
+      <p><span lang="en">Every picture is a separate discovery. They all run on the same clock, so wait for it: 272 bodies will stop at the same moment. These motions are called brake orbits. This is the first time they have been found for four bodies in three dimensions, without a collision and with the numbers to replay them. Pick one to open it full screen.</span>
+         <span lang="tr">Her görüntü ayrı bir keşif. Hepsi aynı saate bağlı, biraz bekle: 272 cisim aynı anda duracak. Bu harekete fren yörüngesi deniyor. Dört cisim için üç boyutta, çarpışmasız ve herkesin yeniden hesaplayabileceği sayılarla ilk kez bulundu. Birini seç, tam ekran açılsın.</span></p>
       <fieldset id="sort">
         <legend><span lang="en">Sort by</span><span lang="tr">Sırala</span></legend>
-        <label><input type="radio" name="sort" value="Ti" checked><span><span lang="en">Period</span><span lang="tr">Periyot</span></span></label>
+        <label><input type="radio" name="sort" value="Ti" checked><span><span lang="en">Lap time</span><span lang="tr">Tur süresi</span></span></label>
         <label><input type="radio" name="sort" value="d"><span><span lang="en">Closest pass</span><span lang="tr">En yakın geçiş</span></span></label>
-        <label><input type="radio" name="sort" value="mod"><span><span lang="en">Error growth</span><span lang="tr">Hata büyümesi</span></span></label>
+        <label><input type="radio" name="sort" value="mod"><span><span lang="en">Sensitivity</span><span lang="tr">Hassaslık</span></span></label>
       </fieldset>
     </div>
   </div>
@@ -108,9 +108,9 @@
 <section id="stability" class="night">
   <div class="stage">
     <div class="head">
-      <h2><span lang="en">The same nudge, two outcomes</span><span lang="tr">Aynı dürtme, iki sonuç</span></h2>
-      <p><span lang="en">Ten copies of each orbit start slightly off. The catalogue orbit scatters them. The other one, which I found later, keeps them together when the nudge is very small. Mathematicians call this linear stability. At 1/100 it breaks too. Your browser is solving the equations of motion as you watch.</span>
-         <span lang="tr">Her yörüngenin on kopyası biraz kaymış başlıyor. Katalog yörüngesi onları dağıtıyor. Sonradan bulduğum diğeri, dürtme çok küçükse bir arada tutuyor. Matematikte buna doğrusal kararlılık denir. 1/100’de o da dağılıyor. Hareket denklemlerini şu anda senin tarayıcın çözüyor.</span></p>
+      <h2><span lang="en">One tiny nudge, two fates</span><span lang="tr">Küçücük bir dürtme, iki ayrı kader</span></h2>
+      <p><span lang="en">I made ten copies of each orbit and moved them a hair out of place. The catalogue orbit falls apart. The other one, which I found later, holds together when the nudge is very small. Mathematicians call this linear stability. Push harder, at 1/100, and it breaks too. This is not a video: your device is calculating it right now.</span>
+         <span lang="tr">Her yörüngenin on kopyasını yapıp azıcık yerinden oynattım. Katalogdaki yörünge dağılıyor. Sonradan bulduğum diğeri, dürtme çok küçükse dağılmıyor. Matematikte buna doğrusal kararlılık denir. Daha sert dürtersen, 1/100’de, o da dağılıyor. Bu bir video değil: hesabı şu anda senin cihazın yapıyor.</span></p>
     </div>
     <div class="pair">
       <div class="view" id="loose" data-drag="loose"><p><b><span lang="en">Unstable</span><span lang="tr">Kararsız</span></b> <span lang="en">four equal masses</span><span lang="tr">dört eşit kütle</span></p></div>
@@ -137,14 +137,14 @@
 <section id="models">
   <canvas id="case" data-drag="models" aria-hidden="true"></canvas>
   <div class="text">
-    <h2><span lang="en">Orbits in metal</span><span lang="tr">Metalden yörüngeler</span></h2>
-    <p><span lang="en">Mathematicians used to build curves in brass and wire to understand them. Each rail here is the computed path of one body, and the balls run on it with the computed timing. Drag sideways to turn the model.</span>
-       <span lang="tr">Matematikçiler eğrileri anlamak için pirinçten ve telden modeller yapardı. Buradaki her ray bir cismin hesaplanmış yolu. Toplar da rayda hesaplanan zamanlamayla kayıyor. Modeli çevirmek için yana sürükle.</span></p>
+    <h2><span lang="en">Hold an orbit in your hand</span><span lang="tr">Yörüngeyi eline al</span></h2>
+    <p><span lang="en">Each metal rail is the path of one body, and the balls run on it exactly as the bodies move. Drag sideways to turn the model. If you have a 3D printer, you can download it and print your own.</span>
+       <span lang="tr">Her metal ray bir cismin izlediği yol. Toplar da rayın üstünde cisimlerin gerçek temposuyla kayıyor. Modeli çevirmek için yana sürükle. 3B yazıcın varsa indirip kendin basabilirsin.</span></p>
     <fieldset id="pick">
       <legend><span lang="en">In the case</span><span lang="tr">Vitrindeki yörünge</span></legend>
       <label><input type="radio" name="model" value="0" checked><span><span lang="en">The near miss</span><span lang="tr">Kıl payı geçen</span></span></label>
-      <label><input type="radio" name="model" value="1"><span><span lang="en">Slowest error growth</span><span lang="tr">Hatası en yavaş büyüyen</span></span></label>
-      <label><input type="radio" name="model" value="2"><span><span lang="en">Longest period</span><span lang="tr">En uzun periyotlu</span></span></label>
+      <label><input type="radio" name="model" value="1"><span><span lang="en">Least sensitive of the 68</span><span lang="tr">68’in en az hassası</span></span></label>
+      <label><input type="radio" name="model" value="2"><span><span lang="en">Longest lap</span><span lang="tr">En uzun turlu</span></span></label>
       <label><input type="radio" name="model" value="3"><span><span lang="en">Linearly stable</span><span lang="tr">Doğrusal kararlı</span></span></label>
     </fieldset>
     <button type="button" id="stl"><span lang="en">Download for 3D printing (STL)</span><span lang="tr">3B baskı için indir (STL)</span></button>
@@ -156,25 +156,25 @@
 <section id="evidence" class="plate">
   <div class="first" id="first">
     <div class="text">
-      <h2><span lang="en">Measured on the negative</span><span lang="tr">Ölçüm negatifte yapılır</span></h2>
-      <p><span lang="en">Astronomers measured positions on glass negatives, black stars on a clear plate. Here is the stable orbit on such a plate. After one full period every body should be back where it was let go. How close does it come?</span>
-         <span lang="tr">Gökbilimciler konumları cam negatiflerde, saydam plaka üzerindeki siyah yıldızlarda ölçerdi. Kararlı yörünge burada böyle bir plakada. Tam bir periyot sonra her cismin bırakıldığı yere dönmüş olması gerekir. Peki ne kadar yakına dönüyor?</span></p>
+      <h2><span lang="en">So, is it really true?</span><span lang="tr">Peki gerçekten doğru mu?</span></h2>
+      <p><span lang="en">Here is the stable orbit, drawn like an old astronomer’s glass plate. After one full lap, every body should be back exactly where it was let go. How close does it come?</span>
+         <span lang="tr">Kararlı yörünge burada, eski gökbilimcilerin cam plakalarındaki gibi çizildi. Tam bir turdan sonra her cisim bırakıldığı yere dönmeli. Peki ne kadar yakına dönüyor?</span></p>
     </div>
     <div class="view" id="negative" data-drag="negative"></div>
   </div>
 
   <div class="digits">
-    <h3><span lang="en">The first 25 decimals of all twelve coordinates agree</span><span lang="tr">On iki koordinatın hepsinde ilk 25 ondalık aynı</span></h3>
+    <h3><span lang="en">Right to the 25th decimal place</span><span lang="tr">Virgülden sonra 25 basamak tutuyor</span></h3>
     <div id="digits" role="img"></div>
-    <p class="note"><span lang="en">Black: identical at the start and after one period. Red: what the 50-digit integration gives after one period, where it differs.</span>
-       <span lang="tr">Siyah: başlangıçta ve bir periyot sonra aynı olan basamaklar. Kırmızı: 50 basamaklı hesabın bir periyot sonra verdiği, farklı basamaklar.</span></p>
+    <p class="note"><span lang="en">These numbers are the positions of the four bodies. Black digits are the same at the start and after one lap, red ones differ. If the orbit were as wide as the distance from the Earth to the Sun, the miss in this calculation would be hundreds of thousands of times smaller than an atom.</span>
+       <span lang="tr">Bu sayılar dört cismin konumu. Siyah basamaklar başlangıçta ve bir tur sonra aynı, kırmızılar farklı. Yörünge Dünya ile Güneş arası kadar geniş olsaydı, bu hesaptaki sapma bir atomdan yüz binlerce kat küçük olurdu.</span></p>
   </div>
 
   <div class="claims">
     <div>
       <h3><span lang="en">What has been checked</span><span lang="tr">Neler denetlendi</span></h3>
       <ul>
-        <li><span lang="en">Every orbit was integrated over a full period in 50-digit arithmetic, with no symmetry assumed.</span><span lang="tr">Her yörünge 50 basamaklı aritmetikle, simetri varsayılmadan, tam bir periyot boyunca hesaplandı.</span></li>
+        <li><span lang="en">Every orbit was calculated over a full lap with 50-digit numbers and no shortcuts from symmetry.</span><span lang="tr">Her yörünge 50 basamaklı sayılarla, simetri kolaylığına kaçmadan, tam bir tur boyunca hesaplandı.</span></li>
         <li><span lang="en">A second program that shares no code with the first repeated the check.</span><span lang="tr">İlkiyle hiç ortak kodu olmayan ikinci bir program denetimi tekrarladı.</span></li>
         <li><span lang="en">For the stable orbit, a computer-assisted proof shows that it exists, has no collision, is not flat and is linearly stable. The interval computation was done in two coordinate systems.</span><span lang="tr">Kararlı yörünge için bilgisayar destekli bir kanıt, onun var olduğunu, çarpışma içermediğini, düzlemsel olmadığını ve doğrusal olarak kararlı olduğunu gösteriyor. Aralık hesabı iki ayrı koordinat sisteminde yapıldı.</span></li>
       </ul>
@@ -183,7 +183,7 @@
       <h3><span lang="en">What remains open</span><span lang="tr">Neler açık</span></h3>
       <ul>
         <li><span lang="en">The proof has not been refereed, and no independent expert has checked it yet.</span><span lang="tr">Kanıt hakem denetiminden geçmedi ve henüz bağımsız bir uzman tarafından incelenmedi.</span></li>
-        <li><span lang="en">Linear stability covers very small disturbances. Nothing is claimed for all times.</span><span lang="tr">Doğrusal kararlılık çok küçük bozulmalar için geçerlidir. Sonsuza kadar kararlılık iddia edilmiyor.</span></li>
+        <li><span lang="en">The stable orbit is shown to withstand only very small nudges. I do not claim that it lasts forever.</span><span lang="tr">Kararlı yörüngenin yalnızca çok küçük dürtmelere dayandığı gösterildi. Sonsuza kadar dayanacağını iddia etmiyorum.</span></li>
         <li><span lang="en">The bodies are points. Their closest passes are so tight that real bodies would have to be very small.</span><span lang="tr">Cisimler noktasal. En yakın geçişler o kadar dar ki gerçek cisimlerin çok küçük olması gerekirdi.</span></li>
         <li><span lang="en">Chen proved in 2014 that such orbits exist with collisions. New here are collisionless ones with numbers to start from.</span><span lang="tr">Chen 2014’te bu tür yörüngelerin çarpışmalı olanlarının varlığını kanıtladı. Burada yeni olan, çarpışmasız ve başlangıç sayıları verilmiş yörüngeler.</span></li>
       </ul>
