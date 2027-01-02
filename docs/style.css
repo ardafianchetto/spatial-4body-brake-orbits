@@ -224,7 +224,7 @@ input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border: 0; bord
 }
 @media (max-height: 500px) and (min-aspect-ratio: 5/4) { /* phones held sideways */
   #title, .said { bottom: 26px; max-width: 52vw; }
-  #title h1 { font-size: min(5.6vw, 11.5vh); }
+  #title h1 { font-size: min(5.6vw, 9.5vh); }
   #title p, .said p { margin-top: 10px; font-size: 15px; line-height: 1.4; }
   #title .foot { margin-top: 8px; } #title .foot p { font-size: 15px; }
   .said { bottom: 78px; max-width: 46vw; }
