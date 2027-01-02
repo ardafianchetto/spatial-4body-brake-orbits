@@ -20,7 +20,7 @@
 <link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=4">
 <script>document.documentElement.lang = (() => { try { return localStorage.getItem('lang'); } catch {} })() ?? (navigator.language.startsWith('tr') ? 'tr' : 'en');</script>
-<script type="module" src="app.js?v=4"></script>
+<script type="module" src="app.js?v=5"></script>
 </head>
 <body>
 <a class="skip" href="#catalogue"><span lang="en">Skip to the catalogue</span><span lang="tr">Kataloğa geç</span></a>
@@ -109,8 +109,8 @@
   <div class="stage">
     <div class="head">
       <h2><span lang="en">One tiny nudge, two fates</span><span lang="tr">Küçücük bir dürtme, iki ayrı kader</span></h2>
-      <p><span lang="en">I made ten copies of each orbit and moved them a hair out of place. The catalogue orbit falls apart. The other one, which I found later, holds together when the nudge is very small. Mathematicians call this linear stability. Push harder, at 1/100, and it breaks too. This is not a video: your device is calculating it right now.</span>
-         <span lang="tr">Her yörüngenin on kopyasını yapıp azıcık yerinden oynattım. Katalogdaki yörünge dağılıyor. Sonradan bulduğum diğeri, dürtme çok küçükse dağılmıyor. Matematikte buna doğrusal kararlılık denir. Daha sert dürtersen, 1/100’de, o da dağılıyor. Bu bir video değil: hesabı şu anda senin cihazın yapıyor.</span></p>
+      <p><span lang="en">I took two orbits, made ten copies of each and moved them a hair out of place. The one from the catalogue of 68 falls apart. The other one, which I found later, holds together when the nudge is very small. Mathematicians call this linear stability. Push harder, at 1/100, and it breaks too. This is not a video: your device is calculating it right now.</span>
+         <span lang="tr">İki yörüngenin onar kopyasını yapıp azıcık yerinden oynattım. 68’lik katalogdan olan dağılıyor, matematikte buna kararsız denir. Sonradan bulduğum diğeri, dürtme çok küçükse dağılmıyor, buna da doğrusal kararlı denir. Daha sert dürtersen, 1/100’de, o da dağılıyor. Bu bir video değil: hesabı şu anda senin cihazın yapıyor.</span></p>
     </div>
     <div class="pair">
       <div class="view" id="loose" data-drag="loose"><p><b><span lang="en">Unstable</span><span lang="tr">Kararsız</span></b> <span lang="en">four equal masses</span><span lang="tr">dört eşit kütle</span></p></div>
@@ -123,7 +123,7 @@
       </div>
       <div class="controls">
         <fieldset id="nudge">
-          <legend><span lang="en">Nudge, as a share of the orbit’s radius</span><span lang="tr">Dürtme, yörünge yarıçapının oranı olarak</span></legend>
+          <legend><span lang="en">Nudge, as a share of the orbit’s radius</span><span lang="tr">Dürtmenin büyüklüğü, yörünge yarıçapına oranla</span></legend>
           <label><input type="radio" name="nudge" value="0.0001" checked><span>1/<span class="n">10000</span></span></label>
           <label><input type="radio" name="nudge" value="0.001"><span>1/<span class="n">1000</span></span></label>
           <label><input type="radio" name="nudge" value="0.01"><span>1/100</span></label>
@@ -138,8 +138,8 @@
   <canvas id="case" data-drag="models" aria-hidden="true"></canvas>
   <div class="text">
     <h2><span lang="en">Hold an orbit in your hand</span><span lang="tr">Yörüngeyi eline al</span></h2>
-    <p><span lang="en">Each metal rail is the path of one body, and the balls run on it exactly as the bodies move. Drag sideways to turn the model. If you have a 3D printer, you can download it and print your own.</span>
-       <span lang="tr">Her metal ray bir cismin izlediği yol. Toplar da rayın üstünde cisimlerin gerçek temposuyla kayıyor. Modeli çevirmek için yana sürükle. 3B yazıcın varsa indirip kendin basabilirsin.</span></p>
+    <p><span lang="en">Each metal rail is the path of one body, and the balls run on it exactly as the bodies move. Drag sideways to turn the model. If you have a 3D printer, you can download it and try printing your own.</span>
+       <span lang="tr">Her metal ray bir cismin izlediği yol. Toplar da rayın üstünde cisimlerin hesaplanan temposuyla kayıyor. Modeli çevirmek için yana sürükle. 3B yazıcın varsa indirip kendin basmayı deneyebilirsin.</span></p>
     <fieldset id="pick">
       <legend><span lang="en">In the case</span><span lang="tr">Vitrindeki yörünge</span></legend>
       <label><input type="radio" name="model" value="0" checked><span><span lang="en">The near miss</span><span lang="tr">Kıl payı geçen</span></span></label>
@@ -149,7 +149,7 @@
     </fieldset>
     <button type="button" id="stl"><span lang="en">Download for 3D printing (STL)</span><span lang="tr">3B baskı için indir (STL)</span></button>
     <p class="note"><span lang="en">About 120 mm across. The rails are thicker than the gaps between the paths, so they join where bodies pass closely.</span>
-       <span lang="tr">Yaklaşık 120 mm çapında. Raylar yollar arasındaki boşluktan kalın olduğu için yakın geçişlerde birbirine kaynar.</span></p>
+       <span lang="tr">Yaklaşık 120 mm çapında. Raylar yollar arasındaki boşluktan kalın olduğu için yakın geçişlerde birleşiyor.</span></p>
   </div>
 </section>
 
@@ -174,17 +174,17 @@
     <div>
       <h3><span lang="en">What has been checked</span><span lang="tr">Neler denetlendi</span></h3>
       <ul>
-        <li><span lang="en">Every orbit was calculated over a full lap with 50-digit numbers and no shortcuts from symmetry.</span><span lang="tr">Her yörünge 50 basamaklı sayılarla, simetri kolaylığına kaçmadan, tam bir tur boyunca hesaplandı.</span></li>
+        <li><span lang="en">Every orbit was calculated over a full lap with 50-digit numbers and no shortcuts from symmetry.</span><span lang="tr">Her yörünge tam bir tur boyunca, 50 basamaklı sayılarla ve hiçbir simetri varsayılmadan hesaplandı.</span></li>
         <li><span lang="en">A second program that shares no code with the first repeated the check.</span><span lang="tr">İlkiyle hiç ortak kodu olmayan ikinci bir program denetimi tekrarladı.</span></li>
-        <li><span lang="en">For the stable orbit, a computer-assisted proof shows that it exists, has no collision, is not flat and is linearly stable. The interval computation was done in two coordinate systems.</span><span lang="tr">Kararlı yörünge için bilgisayar destekli bir kanıt, onun var olduğunu, çarpışma içermediğini, düzlemsel olmadığını ve doğrusal olarak kararlı olduğunu gösteriyor. Aralık hesabı iki ayrı koordinat sisteminde yapıldı.</span></li>
+        <li><span lang="en">For the stable orbit, a computer-assisted proof shows that it exists, has no collision, is not flat and is linearly stable. The computation behind it was done in two coordinate systems.</span><span lang="tr">Kararlı yörünge için bilgisayar destekli bir kanıt, onun var olduğunu, çarpışma içermediğini, tek bir düzlemde kalmadığını ve doğrusal olarak kararlı olduğunu gösteriyor. Kanıtın hesabı iki ayrı koordinat sisteminde yapıldı.</span></li>
       </ul>
     </div>
     <div>
-      <h3><span lang="en">What remains open</span><span lang="tr">Neler açık</span></h3>
+      <h3><span lang="en">What remains open</span><span lang="tr">Neler henüz kesin değil</span></h3>
       <ul>
         <li><span lang="en">The proof has not been refereed, and no independent expert has checked it yet.</span><span lang="tr">Kanıt hakem denetiminden geçmedi ve henüz bağımsız bir uzman tarafından incelenmedi.</span></li>
         <li><span lang="en">The stable orbit is shown to withstand only very small nudges. I do not claim that it lasts forever.</span><span lang="tr">Kararlı yörüngenin yalnızca çok küçük dürtmelere dayandığı gösterildi. Sonsuza kadar dayanacağını iddia etmiyorum.</span></li>
-        <li><span lang="en">The bodies are points. Their closest passes are so tight that real bodies would have to be very small.</span><span lang="tr">Cisimler noktasal. En yakın geçişler o kadar dar ki gerçek cisimlerin çok küçük olması gerekirdi.</span></li>
+        <li><span lang="en">In the calculation, the bodies are points. Their closest passes are so tight that real bodies would have to be very small.</span><span lang="tr">Hesapta cisimler birer nokta. En yakın geçişler o kadar dar ki gerçek cisimlerin çok küçük olması gerekirdi.</span></li>
         <li><span lang="en">Chen proved in 2014 that such orbits exist with collisions. New here are collisionless ones with numbers to start from.</span><span lang="tr">Chen 2014’te bu tür yörüngelerin çarpışmalı olanlarının varlığını kanıtladı. Burada yeni olan, çarpışmasız ve başlangıç sayıları verilmiş yörüngeler.</span></li>
       </ul>
     </div>
@@ -193,8 +193,8 @@
   <div class="papers" id="papers">
     <h2><span lang="en">Read and repeat it</span><span lang="tr">Oku, kendin de hesapla</span></h2>
     <div class="list">
-      <a href="https://doi.org/10.5281/zenodo.25804209"><b><span lang="en">Catalogue of 68 orbits</span><span lang="tr">68 yörüngelik katalog</span></b><span><span lang="en">Preprint, data and programs</span><span lang="tr">Ön baskı, veriler ve programlar</span></span><span>doi 10.5281/zenodo.25804209</span></a>
-      <a href="https://doi.org/10.5281/zenodo.25844056"><b><span lang="en">The linearly stable orbit</span><span lang="tr">Doğrusal kararlı yörünge</span></b><span><span lang="en">Preprint and proof files</span><span lang="tr">Ön baskı ve kanıt dosyaları</span></span><span>doi 10.5281/zenodo.25844056</span></a>
+      <a href="https://doi.org/10.5281/zenodo.25804209"><b><span lang="en">Catalogue of 68 orbits</span><span lang="tr">68 yörüngelik katalog</span></b><span><span lang="en">Preprint, data and programs</span><span lang="tr">Makalenin ön yayını, veriler ve programlar</span></span><span>doi 10.5281/zenodo.25804209</span></a>
+      <a href="https://doi.org/10.5281/zenodo.25844056"><b><span lang="en">The linearly stable orbit</span><span lang="tr">Doğrusal kararlı yörünge</span></b><span><span lang="en">Preprint and proof files</span><span lang="tr">Makalenin ön yayını ve kanıt dosyaları</span></span><span>doi 10.5281/zenodo.25844056</span></a>
       <a href="https://github.com/ardafianchetto/spatial-4body-brake-orbits"><b><span lang="en">Source code</span><span lang="tr">Kaynak kodu</span></b><span><span lang="en">Initial conditions and verifier</span><span lang="tr">Başlangıç koşulları ve doğrulayıcı</span></span><span>GitHub</span></a>
       <a href="viewer/"><b><span lang="en">3D viewer with measurements</span><span lang="tr">Ölçümlü 3B görüntüleyici</span></b><span><span lang="en">Seven orbits, distances, BibTeX</span><span lang="tr">Yedi yörünge, uzaklıklar, BibTeX</span></span><span lang="en">In English</span><span lang="tr">İngilizce</span></a>
     </div>
